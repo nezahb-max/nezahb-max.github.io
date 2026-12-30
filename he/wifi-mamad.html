@@ -27,7 +27,7 @@
 <meta name="author" content="ד&quot;ר נצח בלל (Dr. Nezah Balal)">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TechArticle","headline":"קליטת Wi-Fi בממ״ד: דלת פתוחה מול דלת סגורה, סימולציית COMSOL של דירה","description":"סימולציה אלקטרומגנטית של Wi-Fi בתדר 2.44 GHz בדירה עם ממ״ד, דלת פתוחה ודלת סגורה, עם חומרי בנייה לפי ITU-R P.2040-4.","about":["קליטת Wi-Fi בממ״ד","התפשטות גלים בתוך מבנים","סימולציה אלקטרומגנטית","COMSOL Multiphysics","בטון מזוין"],"author":{"@id":"https://nezahb-max.github.io/#person"},"inLanguage":"he","datePublished":"2026-10-02","dateModified":"2026-11-12","url":"https://nezahb-max.github.io/he/wifi-mamad.html","mainEntityOfPage":"https://nezahb-max.github.io/he/wifi-mamad.html","citation":["https://www.itu.int/rec/R-REC-P.2040/en"],"image":[{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-apartment-safe-room-comsol.gif","caption":"חזיתות גל של Wi-Fi בתדר 2.44 GHz בדירה עם ממ״ד, דלת הממ״ד פתוחה, סימולציית COMSOL"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-apartment-field-db-door-closed-vs-open-he.jpg","caption":"עוצמת השדה בדירה, דלת הממ״ד סגורה ופתוחה: בממ״ד 34 dB ו־14 dB מתחת לרמת הייחוס"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-apartment-floorplan-materials-he.png","caption":"תוכנית הדירה במודל לפי חומרים, כולל דלת הממ״ד ומוטות הזיון"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-safe-room-mesh-rebar-comsol.png","caption":"רשת האלמנטים של COMSOL בפינת הממ״ד, עם עידון סביב מוטות הזיון"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-safe-room-entrance-ez-comsol.gif","caption":"השדה החשמלי הרגעי בכניסה לממ״ד, דלת פתוחה, אנימציה מתוך COMSOL"}]}
+{"@context":"https://schema.org","@type":"TechArticle","headline":"קליטת Wi-Fi בממ״ד: דלת פתוחה מול דלת סגורה, סימולציית COMSOL של דירה","description":"סימולציה אלקטרומגנטית של Wi-Fi בתדר 2.44 GHz בדירה עם ממ״ד, דלת פתוחה ודלת סגורה, עם חומרי בנייה לפי ITU-R P.2040-4.","about":["קליטת Wi-Fi בממ״ד","התפשטות גלים בתוך מבנים","סימולציה אלקטרומגנטית","COMSOL Multiphysics","בטון מזוין"],"author":{"@id":"https://nezahb-max.github.io/#person"},"inLanguage":"he","datePublished":"2026-10-02","dateModified":"2026-12-30","url":"https://nezahb-max.github.io/he/wifi-mamad.html","mainEntityOfPage":"https://nezahb-max.github.io/he/wifi-mamad.html","citation":["https://www.itu.int/rec/R-REC-P.2040/en"],"image":[{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-apartment-safe-room-comsol.gif","caption":"חזיתות גל של Wi-Fi בתדר 2.44 GHz בדירה עם ממ״ד, דלת הממ״ד פתוחה, סימולציית COMSOL"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-apartment-field-db-door-closed-vs-open-he.jpg","caption":"עוצמת השדה בדירה, דלת הממ״ד סגורה ופתוחה: בממ״ד 34 dB ו־14 dB מתחת לרמת הייחוס"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-apartment-floorplan-materials-he.png","caption":"תוכנית הדירה במודל לפי חומרים, כולל דלת הממ״ד ומוטות הזיון"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-safe-room-mesh-rebar-comsol.png","caption":"רשת האלמנטים של COMSOL בפינת הממ״ד, עם עידון סביב מוטות הזיון"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-safe-room-entrance-ez-comsol.gif","caption":"השדה החשמלי הרגעי בכניסה לממ״ד, דלת פתוחה, אנימציה מתוך COMSOL"}]}
 </script>
 </head>
 <body>
@@ -35,7 +35,6 @@
   <a class="home" href="index.html">ד״ר נצח בלל</a>
   <a href="accelerators.html">מאיצים</a>
   <a href="magnetics.html">מגנטיות יישומית</a>
-  <a href="particle-dynamics.html">דינמיקת חלקיקים</a>
   <a href="antennas.html">אנטנות</a>
   <a href="radar.html">מכ״ם</a>
   <a href="simulations.html">סימולציות</a>
@@ -116,23 +115,21 @@
   </figure>
 
   <h2>אימות ומגבלות</h2>
-  <p>כדי לבדוק את מידול הבטון ואת כלל הרשת בתוך קיר, פתרתי ב‑COMSOL גם לוח בטון בודד בעובי 25 ס״מ תחת גל
-    מישורי והשוויתי לפתרון האנליטי (מטריצת מעבר): ב־2.44 GHz ההעברה היא 18.02 dB מתחת לגל הפוגע
-    בסימולציה ו־18.03 dB בחישוב, ובתחום 1 עד 6 GHz ההפרש המרבי הוא 0.021 dB.</p>
+  <p>כדי לבדוק את מודל הבטון ואת צפיפות הרשת בקיר, חישבתי ב‑COMSOL גם פגיעה של גל מישורי
+    בלוח בטון בעובי 25 ס״מ והשוויתי לפתרון האנליטי (מטריצת מעבר): ב־2.44 GHz ההעברה היא 18.02 dB מתחת לגל הפוגע
+    בסימולציה ו־18.03 dB בפתרון האנליטי, ובתחום 1 עד 6 GHz ההפרש המרבי הוא 0.021 dB.</p>
   <figure>
     <img src="../assets/sim/wifi-concrete-slab-validation-comsol-vs-analytic.png" width="1040" height="624" decoding="async" loading="lazy" alt="גרף השוואה בין COMSOL לפתרון אנליטי עבור העברה והחזרה של גל דרך לוח בטון בעובי 25 ס״מ בתחום 1 עד 6 GHz. נקודות הסימולציה יושבות על הקווים האנליטיים.">
     <figcaption>העברה והחזרה דרך לוח בטון בעובי 25 ס״מ: COMSOL (נקודות) מול פתרון אנליטי (קווים).</figcaption>
   </figure>
   <p>המודל הוא חתך אופקי דו־ממדי: הקירות, הדלתות ומוטות הזיון אינסופיים לגובה, נקודת הגישה היא מקור קווי,
-    ואין מסלולים דרך הרצפה והתקרה. דלת ההדף מיוצגת כלוח פלדה רציף, בלי מרווחים סביב המשקוף. לכן הרמות
-    המוחלטות וההפרשים בין החדרים הם הערכה של המודל הדו־ממדי, וההצללה, ההנחתה בקירות ובדלת והמעבר דרך
-    הפתחים הם החלק המשמעותי פיזיקלית.</p>
+    ואין מסלולים דרך הרצפה והתקרה. דלת ההדף מיוצגת כלוח פלדה רציף, בלי מרווחים סביב המשקוף. הרמות בדף הן של המודל הדו־ממדי.</p>
 
   <p class="back"><a href="simulations.html">→ כל הסימולציות</a> · <a href="index.html">כל תחומי המחקר</a></p>
 </main>
 
 <footer><div class="wrap">© <span id="y">2026</span> ד״ר נצח בלל ·
-  <a href="https://orcid.org/0000-0003-4382-4053">ORCID</a> · קליטת Wi-Fi בממ״ד, סימולציית COMSOL. · עודכן ב־12 בנובמבר 2026 · <a href="privacy.html">פרטיות</a>
+  <a href="https://orcid.org/0000-0003-4382-4053">ORCID</a> · קליטת Wi-Fi בממ״ד, סימולציית COMSOL. · עודכן ב־30 בדצמבר 2026 · <a href="privacy.html">פרטיות</a>
 </div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->

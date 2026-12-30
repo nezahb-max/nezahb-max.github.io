@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>מאיצי IFEL קומפקטיים ב־COMSOL | ד״ר נצח בלל</title>
-<meta name="description" content="מאיץ חלקיקים קומפקטי בגרדיאנט האצה גבוה, במנגנון לייזר אלקטרונים חופשיים הפוך (IFEL): גל טרה־הרץ ואונדולטור סלילי שהפסיעה והשדה שלו משתנים לאורכו מעניקים לאלקטרון תוספת אנרגיה בסדר גודל של MeV לאורך סנטימטרים. מודל ב‑COMSOL Multiphysics.">
-<meta name="keywords" content="מאיץ חלקיקים קומפקטי, מאיץ קומפקטי, גרדיאנט האצה, האצה בגרדיאנט גבוה, לייזר אלקטרונים חופשיים, לייזר אלקטרונים חופשיים הפוך, IFEL, אונדולטור סלילי, האצה בגלי טרה־הרץ, מאיץ מיואונים, מתנגש מיואונים, האצה מהירה, דינמיקת אלומות, COMSOL, קומסול, נצח בלל">
+<meta name="description" content="האצה קומפקטית בלייזר אלקטרונים חופשיים הפוך (IFEL): באונדולטור סלילי שהפסיעה והשדה שלו משתנים לאורכו, גל טרה־הרץ מוסיף לאלקטרון 1.77 MeV לאורך כ־22 ס״מ. מודל ב‑COMSOL Multiphysics.">
+<meta name="keywords" content="מאיץ חלקיקים קומפקטי, מאיץ קומפקטי, לייזר אלקטרונים חופשיים, לייזר אלקטרונים חופשיים הפוך, IFEL, אונדולטור סלילי, האצה בגלי טרה־הרץ, דינמיקת אלומות, COMSOL, קומסול, נצח בלל">
 <link rel="canonical" href="https://nezahb-max.github.io/he/accelerators.html">
 <link rel="alternate" hreflang="en" href="https://nezahb-max.github.io/accelerators.html">
 <link rel="alternate" hreflang="he" href="https://nezahb-max.github.io/he/accelerators.html">
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/accelerators.html">
 <meta property="og:title" content="מאיצי IFEL קומפקטיים ב־COMSOL">
-<meta property="og:description" content="האצה קומפקטית בגרדיאנט גבוה בלייזר אלקטרונים חופשיים הפוך (IFEL): אונדולטור סלילי עם פסיעה ושדה משתנים, גל טרה־הרץ ותוספת אנרגיה בסדר גודל של MeV לאורך סנטימטרים, במודל COMSOL.">
+<meta property="og:description" content="האצה קומפקטית בלייזר אלקטרונים חופשיים הפוך (IFEL): אונדולטור סלילי עם פסיעה ושדה משתנים, גל טרה־הרץ ותוספת אנרגיה של 1.77 MeV לאורך כ־22 ס״מ, במודל COMSOL.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://nezahb-max.github.io/he/accelerators.html">
 <meta property="og:image" content="https://nezahb-max.github.io/assets/og/og-accelerators.jpg">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="he_IL"><meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="מאיצי IFEL קומפקטיים ב־COMSOL">
-<meta name="twitter:description" content="האצה קומפקטית בגרדיאנט גבוה בלייזר אלקטרונים חופשיים הפוך (IFEL): אונדולטור סלילי עם פסיעה ושדה משתנים, גל טרה־הרץ ותוספת אנרגיה בסדר גודל של MeV לאורך סנטימטרים, במודל COMSOL.">
+<meta name="twitter:description" content="האצה קומפקטית בלייזר אלקטרונים חופשיים הפוך (IFEL): אונדולטור סלילי עם פסיעה ושדה משתנים, גל טרה־הרץ ותוספת אנרגיה של 1.77 MeV לאורך כ־22 ס״מ, במודל COMSOL.">
 <meta name="twitter:image" content="https://nezahb-max.github.io/assets/og/og-accelerators.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -27,7 +27,7 @@
 <meta name="author" content="ד&quot;ר נצח בלל (Dr. Nezah Balal)">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TechArticle","headline":"האצת חלקיקים קומפקטית במנגנון לייזר אלקטרונים חופשיים הפוך (IFEL)","description":"מאיץ חלקיקים קומפקטי בגרדיאנט האצה גבוה: גל טרה־הרץ בקיטוב מעגלי ואונדולטור סלילי שהפסיעה והשדה שלו משתנים לאורכו מאיצים אלקטרון יחסותי מ־1.20 ל־2.97 MeV, במודל COMSOL Multiphysics.","about":["מאיץ חלקיקים קומפקטי","האצה בגרדיאנט גבוה","גרדיאנט האצה","לייזר אלקטרונים חופשיים הפוך","אונדולטור סלילי","האצה בגלי טרה־הרץ","האצה מהירה","מאיצי מיואונים","מתנגש מיואונים"],"author":{"@id":"https://nezahb-max.github.io/#person"},"url":"https://nezahb-max.github.io/he/accelerators.html","mainEntityOfPage":"https://nezahb-max.github.io/he/accelerators.html","image":"https://nezahb-max.github.io/assets/ifel-compact-accelerator-poster.jpg","citation":["https://doi.org/10.1063/5.0199053","https://doi.org/10.1063/5.0060778","https://doi.org/10.1103/PhysRevAccelBeams.20.122401","https://doi.org/10.1063/1.4934495","https://doi.org/10.1109/TPS.2014.2381293"],"inLanguage":"he","dateModified":"2026-11-12"}
+{"@context":"https://schema.org","@type":"TechArticle","headline":"האצת חלקיקים קומפקטית במנגנון לייזר אלקטרונים חופשיים הפוך (IFEL)","description":"מאיץ חלקיקים קומפקטי: גל טרה־הרץ בקיטוב מעגלי ואונדולטור סלילי שהפסיעה והשדה שלו משתנים לאורכו מאיצים אלקטרון יחסותי מ־1.20 ל־2.97 MeV, במודל COMSOL Multiphysics.","about":["מאיץ חלקיקים קומפקטי","לייזר אלקטרונים חופשיים הפוך","אונדולטור סלילי","האצה בגלי טרה־הרץ"],"author":{"@id":"https://nezahb-max.github.io/#person"},"url":"https://nezahb-max.github.io/he/accelerators.html","mainEntityOfPage":"https://nezahb-max.github.io/he/accelerators.html","image":"https://nezahb-max.github.io/assets/ifel-compact-accelerator-poster.jpg","citation":["https://doi.org/10.1063/5.0199053","https://doi.org/10.1063/5.0060778","https://doi.org/10.1103/PhysRevAccelBeams.20.122401","https://doi.org/10.1063/1.4934495","https://doi.org/10.1109/TPS.2014.2381293"],"inLanguage":"he","dateModified":"2026-12-30"}
 </script>
 </head>
 <body>
@@ -35,7 +35,6 @@
   <a class="home" href="index.html">ד״ר נצח בלל</a>
   <a href="accelerators.html">מאיצים</a>
   <a href="magnetics.html">מגנטיות יישומית</a>
-  <a href="particle-dynamics.html">דינמיקת חלקיקים</a>
   <a href="antennas.html">אנטנות</a>
   <a href="radar.html">מכ״ם</a>
   <a href="simulations.html">סימולציות</a>
@@ -47,13 +46,13 @@
   <p class="sub">מאיצים קומפקטיים · התקני אלקטרונים חופשיים</p>
   <h1>מאיץ חלקיקים קומפקטי בשיטת IFEL</h1>
   <p class="lead">ב<strong>לייזר אלקטרונים חופשיים הפוך (IFEL)</strong>, גל אלקטרומגנטי מעביר אנרגיה
-    לאלומת אלקטרונים יחסותית בתוך אונדולטור סלילי. גרדיאנט האצה גבוה מאפשר לאלומה לצבור אנרגיה
-    לאורך מקטע של סנטימטרים ספורים.</p>
+    לאלומת אלקטרונים יחסותית בתוך אונדולטור סלילי. במודל המוצג אלקטרון צובר
+    <bdi dir="ltr">1.77 MeV</bdi> לאורך כ־22 ס״מ, בממוצע <bdi dir="ltr">8.1 MV/m</bdi>.</p>
 
   <figure>
     <video autoplay muted loop playsinline poster="../assets/ifel-compact-accelerator-poster.jpg" width="1100" height="618" aria-label="סימולציית COMSOL של האצה קומפקטית בלייזר אלקטרונים חופשיים הפוך (IFEL): אלקטרון יחסותי באונדולטור סלילי שהפסיעה והשדה שלו משתנים לאורכו מואץ בגל טרה־הרץ בקיטוב מעגלי, ואנרגייתו עולה מ־1.2 ל־2.97 MeV."><source src="../assets/ifel-compact-accelerator.mp4" type="video/mp4"></video>
     <figcaption>האצת IFEL במודל COMSOL Multiphysics: אלקטרון יחסותי באונדולטור סלילי, מואץ בגל טרה־הרץ בקיטוב
-      מעגלי. האנרגיה הקינטית עולה מ־1.20 ל־2.97 MeV. השינוי ההדרגתי בפסיעה ובשדה לאורך האונדולטור, המותאם
+      מעגלי. האנרגיה הקינטית עולה מ־1.20 ל־<bdi dir="ltr">2.97 MeV</bdi>. השינוי ההדרגתי בפסיעה ובשדה לאורך האונדולטור, המותאם
       לתנאי התהודה, שומר את האלקטרון בפאזה עם הגל.</figcaption>
   </figure>
   <p><a class="cta" href="videos/ifel-compact-accelerator.html">צפייה באנימציית האצת IFEL ←</a></p>
@@ -67,19 +66,15 @@
     השומר על תנאי התהודה.</p>
 
   <h2>חישוב מסלול האלקטרון ב־COMSOL</h2>
-  <p>המסלול מחושב ב‑COMSOL Multiphysics ממשוואת התנועה היחסותית המלאה תחת כוח לורנץ, בצימוד
-    בין השדה של האונדולטור הסלילי לגל הטרה־הרץ. התוצאות כוללות את מסלול האלקטרון בתלת־ממד, את
-    עקומת תוספת האנרגיה לאורך מקטע האינטראקציה ואת פרופיל השינוי ההדרגתי הנדרש להאצה נעולת
-    פאזה. אלה נתוני הקלט לקביעת המידות של שלב האצה במאיץ קומפקטי.</p>
+  <p>המסלול מחושב ב‑COMSOL Multiphysics ממשוואת התנועה היחסותית המלאה תחת כוח לורנץ, בשדה הכולל
+    של האונדולטור הסלילי וגל הטרה־הרץ. התוצאות הן מסלול האלקטרון בתלת־ממד, עקומת
+    תוספת האנרגיה לאורך מקטע האינטראקציה ופרופיל השינוי ההדרגתי השומר על התאמת הפאזה.</p>
 
-  <h2>תוספת האנרגיה ליחידת אורך</h2>
-  <p><strong>גרדיאנט ההאצה</strong> הוא תוספת האנרגיה ליחידת אורך. ככל שהגרדיאנט גבוה יותר, אפשר
-    להגיע לאותה תוספת אנרגיה במקטע קצר יותר. האצה מהירה חשובה בתכנון מתנגש מיואונים, מכיוון שזמן
-    החיים של מיואונים נמדד במיקרו־שניות.</p>
+  
 
-  <div class="tags"><span class="tag">מאיץ קומפקטי</span><span class="tag">האצה בגרדיאנט גבוה</span>
+  <div class="tags"><span class="tag">מאיץ קומפקטי</span>
     <span class="tag">לייזר אלקטרונים חופשיים הפוך</span><span class="tag">אונדולטור סלילי</span><span class="tag">גל טרה־הרץ</span>
-    <span class="tag">מאיצי מיואונים</span><span class="tag">האצה מהירה</span>
+    
     <span class="tag">דינמיקה של אלומות יחסותיות</span><span class="tag">COMSOL</span></div>
 
   <h2 id="publications">פרסומים על מאיצים ולייזרי אלקטרונים חופשיים</h2>
@@ -105,10 +100,9 @@
       <em>IEEE Transactions on Plasma Science</em> 43, 532-538 (2015).
       <a href="https://doi.org/10.1109/TPS.2014.2381293">doi:10.1109/TPS.2014.2381293</a></span></li>
   </ul>
-  <p>תכנוני האונדולטורים שעליהם נשענת העבודה מפורטים ב<a href="magnetics.html">דף המגנטיות היישומית</a>,
-    והפיזיקה של כליאת אלקטרונים שבבסיסה נבחנת ב<a href="particle-dynamics.html">דף דינמיקת החלקיקים</a>.
-    מודלים של קליסטרון ושל שפופרת גל נע מוצגים ב<a href="radiation-sources.html">דף מקורות קרינת המיקרוגל</a>,
-    ודוגמאות COMSOL נוספות מרוכזות ב<a href="simulations.html">דף הסימולציות</a>.</p>
+  <p>תכנון אונדולטורים ממגנטים קבועים מתואר ב<a href="magnetics.html">דף המגנטיות היישומית</a>,
+    מודל של קליסטרון ב<a href="radiation-sources.html">דף מקורות קרינת המיקרוגל</a>,
+    ודוגמאות COMSOL נוספות ב<a href="simulations.html">דף הסימולציות</a>.</p>
 
   <section class="capabilities" aria-labelledby="accelerator-capabilities">
     <h2 id="accelerator-capabilities">שיטות לחישוב ולבדיקה של מאיצים</h2>
@@ -129,7 +123,7 @@
 </main>
 
 <footer><div class="wrap">© <span id="y">2026</span> ד״ר נצח בלל ·
-  <a href="https://orcid.org/0000-0003-4382-4053">ORCID</a> · מאיצים קומפקטיים ו‑IFEL. · עודכן ב־12 בנובמבר 2026 · <a href="privacy.html">פרטיות</a>
+  <a href="https://orcid.org/0000-0003-4382-4053">ORCID</a> · מאיצים קומפקטיים ו‑IFEL. · עודכן ב־30 בדצמבר 2026 · <a href="privacy.html">פרטיות</a>
 </div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->

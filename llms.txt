@@ -6,11 +6,10 @@
 > millimeter-wave (94 GHz, W-band) and micro-Doppler radar, contactless human
 > sensing (speech-related vibration, fall detection, limb motion), radar target
 > classification with machine learning, antenna design, applied magnetics and
-> permanent-magnet undulators, and compact high-gradient particle accelerators.
-> Hebrew name: נצח בלל. Note: "Y. Balal" (Yael Balal) is a different researcher.
+> permanent-magnet undulators, and compact particle accelerators.
+> Hebrew name: נצח בלל.
 
-Dr. Balal holds a PhD in Electrical Engineering (terahertz generation in
-free-electron devices) and is an IEEE Senior Member. Contact: nezahb@ariel.ac.il.
+Dr. Balal holds a PhD in Electrical Engineering and is an IEEE Senior Member. Contact: nezahb@ariel.ac.il.
 
 ## Identity and profiles
 
@@ -44,13 +43,11 @@ free-electron devices) and is an IEEE Senior Member. Contact: nezahb@ariel.ac.il
   magnetostatic field maps, harmonics, tolerance studies and gaussmeter field mapping.
 - [Compact accelerators & IFEL](https://nezahb-max.github.io/accelerators.html):
   inverse free-electron-laser acceleration with tapered helical undulators, modeled
-  in COMSOL, MeV-scale energy gain over centimeters at high acceleration gradient.
+  in COMSOL: an electron gains 1.77 MeV over about 22 cm.
 - [Microwave radiation sources](https://nezahb-max.github.io/radiation-sources.html):
   COMSOL models of an X-band klystron (re-entrant cavity, velocity-modulation bunching
-  validated against ballistic theory, Pierce gun, output cavity into WR-90) and a 6-18 GHz
-  helix traveling-wave tube (Floquet dispersion, slow wave along a finite helix).
-- [Magnetic-mirror traps & particle dynamics](https://nezahb-max.github.io/particle-dynamics.html):
-  electron confinement between two magnetic lenses with a live interactive simulation.
+  validated against ballistic theory, Pierce gun, output cavity into WR-90) and the design of
+  a 3D-printed four-cavity model at 4.9 GHz.
 - [Electromagnetic simulations](https://nezahb-max.github.io/simulations.html): gallery
   of COMSOL models with field animations for antennas, radar and indoor Wi-Fi.
 - [Wi-Fi in an apartment with a safe room](https://nezahb-max.github.io/wifi-safe-room.html):
@@ -62,7 +59,7 @@ free-electron devices) and is an IEEE Senior Member. Contact: nezahb@ariel.ac.il
   https://nezahb-max.github.io/he/radar.html, https://nezahb-max.github.io/he/antennas.html,
   https://nezahb-max.github.io/he/magnetics.html,
   https://nezahb-max.github.io/he/accelerators.html (מאיצי חלקיקים קומפקטיים ו־IFEL),
-  https://nezahb-max.github.io/he/particle-dynamics.html (מלכודות מראה מגנטיות ודינמיקת חלקיקים),
+  https://nezahb-max.github.io/he/radiation-sources.html (מקורות קרינת מיקרוגל: קליסטרון),
   https://nezahb-max.github.io/he/simulations.html (סימולציות אלקטרומגנטיות),
   https://nezahb-max.github.io/he/wifi-mamad.html (Wi-Fi בדירה עם ממ"ד).
 
@@ -95,6 +92,9 @@ free-electron devices) and is an IEEE Senior Member. Contact: nezahb@ariel.ac.il
 - Michael A, Balal N. 3D-Printed Circular Horn Antenna with Dielectric Lens for
   Focused RF Energy Delivery. Electronics 14, 3191 (2025).
   https://doi.org/10.3390/electronics14163191
+- Balal N, Shlomo H, Balal Y. Design and Manufacturing of Ka-Band Horn Antennas Using 3D
+  Printing: An Expanded Study with Enhanced Comparative Analysis. PIERS-Spring 2025, pp. 1-5.
+  https://doi.org/10.1109/PIERS-Spring66516.2025.11276221
 - Balal N, Michael A. 3D-Printed Rectangular-to-Circular Waveguide Mode Converters:
   Design, Fabrication and Experimental Validation at X-Band. PIERS-Fall 2025, pp. 1-5.
   https://doi.org/10.23919/PIERS-Fall62445.2025.11394043
@@ -128,7 +128,7 @@ Full publication list: https://scholar.google.com/citations?user=WLig7e4AAAAJ
   current loop, transient sphere cooling and Joule heating. The page links to the
   Hebrew PDF and MPH/Java/CSV example package. Models were built in
   COMSOL Multiphysics 6.4 and require a suitable software license to open.
-- [Horn antenna in COMSOL — Hebrew practical guide](https://nezahb-max.github.io/he/comsol-horn-antenna.html):
+- [Horn antenna in COMSOL: Hebrew practical guide](https://nezahb-max.github.io/he/comsol-horn-antenna.html):
   Building a pyramidal horn at 10 GHz, TE10 waveguide feed, radiation patterns,
   screenshots and a solved RF Module model. An 18-page follow-on to the beginner course.
 - [Drone blade radar cross section in COMSOL](https://nezahb-max.github.io/he/comsol-rcs-drone-blade.html):
@@ -136,9 +136,4 @@ Full publication list: https://scholar.google.com/citations?user=WLig7e4AAAAJ
   Includes instructions for building the models, angle-sweep data and a separate 94 GHz
   rotating-blade demonstration based on physical optics.
 
-## Notes
-
-- This is a personal academic portfolio, not affiliated content published on behalf
-  of Ariel University or the Technion.
-
-Last updated: 2026-10-31
+Last updated: 2026-12-30

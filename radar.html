@@ -16,7 +16,7 @@
 <meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="he_IL"><meta property="og:site_name" content="Dr. Nezah Balal">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Millimeter-Wave &amp; Micro-Doppler Radar: 94 GHz Systems and Simulation">
-<meta name="twitter:description" content="94 GHz radar hardware and micro-Doppler processing, quadcopter micro-Doppler simulation, and a 77 GHz radar behind a bumper modelled in COMSOL.">
+<meta name="twitter:description" content="94 GHz radar hardware and micro-Doppler processing, quadcopter micro-Doppler simulation, and a 77 GHz radar behind a bumper modeled in COMSOL.">
 <meta name="twitter:image" content="https://nezahb-max.github.io/assets/sim/radar-drone-micro-doppler-og.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -26,14 +26,13 @@
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/radar.html">
 <link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TechArticle","headline":"Millimeter-Wave and Micro-Doppler Radar Systems for Remote Sensing and Classification","about":["millimeter-wave radar","micro-Doppler radar","radar speech detection","contactless human sensing","radar signal processing","target classification","quadcopter micro-Doppler","automotive radar radome"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"url":"https://nezahb-max.github.io/radar.html","mainEntityOfPage":"https://nezahb-max.github.io/radar.html","image":"https://nezahb-max.github.io/assets/photos/radar-94ghz-front-end-linear-track.jpg","citation":["https://doi.org/10.3390/s26154851","https://doi.org/10.3390/s26061921","https://doi.org/10.3390/rs17010091","https://doi.org/10.3390/electronics13101961","https://doi.org/10.3390/rs15184553","https://doi.org/10.3390/app12168178","https://doi.org/10.3390/s20174660"],"inLanguage":"en","dateModified":"2026-11-12"}
+{"@context":"https://schema.org","@type":"TechArticle","headline":"Millimeter-Wave and Micro-Doppler Radar Systems for Remote Sensing and Classification","about":["millimeter-wave radar","micro-Doppler radar","radar speech detection","contactless human sensing","radar signal processing","target classification","quadcopter micro-Doppler","automotive radar radome"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"url":"https://nezahb-max.github.io/radar.html","mainEntityOfPage":"https://nezahb-max.github.io/radar.html","image":"https://nezahb-max.github.io/assets/photos/radar-94ghz-front-end-linear-track.jpg","citation":["https://doi.org/10.3390/s26154851","https://doi.org/10.3390/s26061921","https://doi.org/10.3390/rs17010091","https://doi.org/10.3390/electronics13101961","https://doi.org/10.3390/rs15184553","https://doi.org/10.3390/app12168178","https://doi.org/10.3390/s20174660"],"inLanguage":"en","dateModified":"2026-12-30"}
 </script>
 </head>
 <body>
 <header><div class="wrap"><nav>
   <a class="home" href="index.html">Dr. Nezah Balal</a>
   <a href="accelerators.html">Accelerators</a><a href="magnetics.html">Applied Magnetism</a>
-  <a href="particle-dynamics.html">Particle Dynamics</a>
   <a href="antennas.html">Antennas</a><a href="radar.html">Radar</a>
   <a href="simulations.html">Simulations</a>
   <a href="he/radar.html" lang="he">עברית</a>
@@ -58,8 +57,8 @@
         remote-sensing problems:</p>
       <ul>
         <li><strong>Target classification &amp; low-RCS detection:</strong> micro-Doppler signatures and
-          machine-learning methods support classification of vehicles and other targets; ongoing work
-          examines drone detection.</li>
+          machine-learning methods support classification of vehicles and other targets, and detection of
+          quadcopters (<em>Sensors</em> 2026).</li>
         <li><strong>Remote metrology:</strong> velocity-independent vehicle-height estimation from the
           ratio of two Doppler components, for bridge-collision prevention (<em>Sensors</em> 2026).</li>
         <li><strong>Condition monitoring:</strong> multi-fault detection on wind turbines and rotating
@@ -79,16 +78,16 @@
     front-ends are designed with the same full-wave tools used for the <a href="antennas.html">antenna
     work</a>.</p>
 
-  <h2>Radar cross-section (RCS) modelling</h2>
+  <h2>Radar cross-section (RCS) modeling</h2>
   <p>How strongly a target reflects, its <strong>radar cross-section (RCS)</strong>, sets
     received power and detectability and can contribute aspect-dependent features for
     classification. I compute RCS from full-wave electromagnetic scattering and, for electrically
     large targets, physical-optics (PO) methods, in COMSOL and MATLAB.</p>
 
   <figure>
-    <img src="assets/rcs-scattering-comsol-poster.jpg" width="1000" height="1000" decoding="async" loading="lazy" alt="COMSOL full-wave electromagnetic simulation of a plane wave scattering off a target, used to compute its radar cross-section (RCS).">
-    <figcaption>Full-wave electromagnetic scattering off a target in COMSOL: the field solution from
-      which the radar cross-section is extracted.</figcaption>
+    <img src="assets/rcs-scattering-comsol-poster.jpg" width="1000" height="1000" decoding="async" loading="lazy" alt="Electric field of a plane wave scattering from a blade section in a 2D COMSOL model.">
+    <figcaption>Plane-wave scattering from a blade section in a 2D COMSOL model: the electric field around the
+      profile.</figcaption>
   </figure>
 
   <figure>
@@ -119,8 +118,7 @@
   </figure>
 
   <p>The model sums point scatterers along rigid blades (CW radar, rotors at 4650 to 5430 rpm). Its
-    tip Doppler, flash period and line spacing match the closed-form kinematics, a check internal to
-    the model. Blade bending and W-band measurements are covered in our paper in
+    tip Doppler, flash period and line spacing match the closed-form kinematics. Blade bending and W-band measurements are covered in our paper in
     <a href="https://doi.org/10.3390/s26154851"><em>Sensors</em> 26, 4851 (2026)</a>.</p>
 
   <h2 id="radome">77 GHz automotive radar behind a bumper</h2>
@@ -149,7 +147,7 @@
     <img src="assets/sim/radar-radome-77ghz-loss-vs-thickness.png" width="1200" height="840" decoding="async" loading="lazy" alt="One-way loss versus panel thickness from 1 to 4 mm for three cases, COMSOL points on analytic lines, with a lower panel showing the difference between them.">
     <figcaption>One-way loss versus thickness: bare panel at 0° and 30°, and the panel with a metallic
       basecoat. Points: COMSOL unit cell; lines: analytic multilayer slab; largest difference
-      0.0003 dB. At the matched thickness the bare panel costs 0.30 dB, and the paint raises the loss
+      0.0003 dB. At 3.48 mm the bare panel costs 0.30 dB, and the paint raises the loss
       to 2.7 dB with about 40% of the power reflected.</figcaption>
   </figure>
 
@@ -210,7 +208,7 @@
 
 <footer><div class="wrap">© <span id="y">2026</span> Dr. Nezah Balal ·
   <a href="https://orcid.org/0000-0003-4382-4053">ORCID</a> · Millimeter-wave radar &amp; signal processing.
- · Updated 12 November 2026 · <a href="privacy.html">Privacy</a></div></footer>
+ · Updated 30 December 2026 · <a href="privacy.html">Privacy</a></div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->
 <script>document.addEventListener("DOMContentLoaded",function(){var vs=document.querySelectorAll("video[data-lazy]");if(!("IntersectionObserver" in window)){vs.forEach(function(v){v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load()});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var v=e.target;v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load();var p=v.play();if(p)p.catch(function(){});io.unobserve(v)}})},{rootMargin:"300px"});vs.forEach(function(v){io.observe(v)})});</script>

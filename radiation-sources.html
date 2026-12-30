@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Microwave Radiation Sources: Klystron and Traveling-Wave Tube (TWT) in COMSOL | Dr. Nezah Balal</title>
-<meta name="description" content="COMSOL models of microwave vacuum-electron sources: an X-band klystron from the resonant cavity and beam bunching to the electron gun and waveguide output, and a 6-18 GHz helix traveling-wave tube with its dispersion and slow wave.">
-<meta name="keywords" content="microwave radiation sources, klystron, traveling-wave tube, TWT, vacuum electron devices, re-entrant cavity, velocity modulation, beam bunching, Pierce electron gun, slow-wave structure, helix TWT, folded waveguide, X band, Ka band, electronic warfare, radar transmitter, COMSOL Multiphysics, Nezah Balal">
+<title>Microwave Radiation Sources: Klystron in COMSOL and a 3D-Printed Model | Dr. Nezah Balal</title>
+<meta name="description" content="COMSOL models of an X-band klystron, from the resonant cavity and beam bunching to the electron gun and waveguide output, and the design of a 3D-printed four-cavity model at 4.9 GHz.">
+<meta name="keywords" content="microwave radiation sources, klystron, 3D-printed klystron model, vacuum electron devices, re-entrant cavity, velocity modulation, beam bunching, Pierce electron gun, X band, radar transmitter, COMSOL Multiphysics, Nezah Balal">
 <link rel="canonical" href="https://nezahb-max.github.io/radiation-sources.html">
 <link rel="alternate" hreflang="en" href="https://nezahb-max.github.io/radiation-sources.html">
 <link rel="alternate" hreflang="he" href="https://nezahb-max.github.io/he/radiation-sources.html">
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/radiation-sources.html">
-<meta property="og:title" content="Microwave Radiation Sources: Klystron and TWT in COMSOL">
-<meta property="og:description" content="An X-band klystron and a 6-18 GHz helix TWT: resonant cavities, beam bunching, electron gun, dispersion and slow waves, modeled in COMSOL.">
+<meta property="og:title" content="Microwave Radiation Sources: Klystron in COMSOL">
+<meta property="og:description" content="An X-band klystron modeled in COMSOL: resonant cavities, beam bunching and electron gun, and the design of a 3D-printed 4.9 GHz model.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://nezahb-max.github.io/radiation-sources.html">
 <meta property="og:image" content="https://nezahb-max.github.io/assets/og/og-radiation-sources.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="he_IL">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Microwave Radiation Sources: Klystron and TWT in COMSOL">
-<meta name="twitter:description" content="An X-band klystron and a 6-18 GHz helix TWT: resonant cavities, beam bunching, electron gun, dispersion and slow waves, modeled in COMSOL.">
+<meta name="twitter:title" content="Microwave Radiation Sources: Klystron in COMSOL">
+<meta name="twitter:description" content="An X-band klystron modeled in COMSOL: resonant cavities, beam bunching and electron gun, and the design of a 3D-printed 4.9 GHz model.">
 <meta name="twitter:image" content="https://nezahb-max.github.io/assets/og/og-radiation-sources.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -27,15 +27,14 @@
 <meta name="author" content="Dr. Nezah Balal">
 <link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TechArticle","headline":"Microwave radiation sources: klystron and traveling-wave tube (TWT) in COMSOL","description":"COMSOL Multiphysics models of an X-band klystron (resonant cavity, beam bunching, electron gun, output cavity and waveguide) and of a 6-18 GHz helix traveling-wave tube (dispersion and slow wave along the helix).","about":["Microwave radiation sources","Klystron","Traveling-wave tube","Vacuum electron devices","Slow-wave structure","Electron gun","COMSOL simulation"],"author":{"@id":"https://nezahb-max.github.io/#person"},"url":"https://nezahb-max.github.io/radiation-sources.html","mainEntityOfPage":"https://nezahb-max.github.io/radiation-sources.html","image":"https://nezahb-max.github.io/assets/sim/klystron-xband-cutaway-beam-comsol.jpg","inLanguage":"en","dateModified":"2026-11-12"}
+{"@context":"https://schema.org","@type":"TechArticle","headline":"Microwave radiation sources: klystron models in COMSOL and a 3D-printed model","description":"COMSOL models of an X-band klystron, from the resonant cavity and beam bunching to the electron gun and waveguide output, and the design of a 3D-printed four-cavity model at 4.9 GHz.","about":["Klystron","Vacuum electron devices","Resonant cavity","Electron gun","COMSOL simulation"],"author":{"@id":"https://nezahb-max.github.io/#person"},"url":"https://nezahb-max.github.io/radiation-sources.html","mainEntityOfPage":"https://nezahb-max.github.io/radiation-sources.html","image":"https://nezahb-max.github.io/assets/sim/klystron-xband-cutaway-beam-comsol.jpg","inLanguage":"en","dateModified":"2026-12-30"}
 </script>
 </head>
 <body>
 <header><div class="wrap"><nav>
   <a class="home" href="index.html">Dr. Nezah Balal</a>
   <a href="accelerators.html">Accelerators</a>
-  <a href="magnetics.html">Applied magnetics</a>
-  <a href="particle-dynamics.html">Particle dynamics</a>
+  <a href="magnetics.html">Applied Magnetism</a>
   <a href="antennas.html">Antennas</a>
   <a href="radar.html">Radar</a>
   <a href="simulations.html">Simulations</a>
@@ -44,17 +43,16 @@
 
 <main class="wrap">
   <p class="sub">Radiation sources · Microwave tubes · COMSOL simulation</p>
-  <h1>Microwave radiation sources: klystron and traveling-wave tube (TWT)</h1>
-  <p class="lead">In klystrons and traveling-wave tubes, an electron beam in vacuum transfers part of its
-    kinetic energy to an electromagnetic wave, amplifying it. These tubes are used in radar transmitters,
-    electronic warfare and satellite communications. I built COMSOL models of a 9.4 GHz klystron with its
-    electron gun and output waveguide, a 6–18 GHz helix tube and a folded-waveguide slow-wave structure
-    for Ka band.</p>
+  <h1>Microwave radiation sources: klystron</h1>
+  <p class="lead">In a klystron, an electron beam in vacuum transfers part of its kinetic energy to an
+    electromagnetic wave and amplifies it. Klystrons are used in radar transmitters, particle accelerators and
+    satellite communications. This page shows a COMSOL model of a 9.4 GHz klystron with its electron gun and output
+    waveguide, and the design of a 3D-printed model at 4.9 GHz.</p>
 
   <figure>
     <img src="assets/sim/klystron-xband-cutaway-beam-comsol.jpg" width="1400" height="856" decoding="async" alt="COMSOL 3D cutaway of a four-cavity klystron: electron gun on the left, copper focusing solenoid around the drift region, output cavity and waveguide on top, finned collector on the right, electron beam in light blue along the axis.">
     <figcaption>Four-cavity X-band klystron, cutaway of the 3D COMSOL model. Electron gun on the left, focusing solenoid
-      around the drift region, output cavity and waveguide on top, collector on the right. The beam is shown in light blue.</figcaption>
+      around the drift region, output cavity and waveguide on top, collector on the right. Geometry view: the beam outline is drawn in light blue.</figcaption>
   </figure>
 
   <section id="klystron">
@@ -129,70 +127,44 @@
     </div>
     <p>A concave spherical cathode emits a space-charge-limited current (Child's law), and the focus electrode and anode
       shape the field so that the beam converges into a 2 mm-radius beam tunnel. Field and trajectories are iterated until the
-      emitted current settles. The gun emits 4.16 A at 30 kV (perveance 0.80 µP) with an average cathode loading of
+      emitted current settles. The gun emits 4.19 A at 30 kV (perveance 0.81 µP) with an average cathode loading of
       about 9 A/cm², and the beam reaches a waist of 1.1 mm radius about 12 mm past the anode lip. Without a magnetic field the beam
       hits the beam-tunnel wall about 20 mm after the waist, which is why a focusing solenoid surrounds it in the klystron.</p>
   </section>
 
-  <section id="twt">
-    <h2>How the helix slows the wave</h2>
-    <p>In a traveling-wave tube the beam and the wave travel together, and the electrons give energy to the wave while they move slightly faster than its phase velocity. The helix slows the wave down: the signal runs along the metal tape
-      at nearly the speed of light, and along the axis it advances about eight times slower. The phase velocity changes
-      little with frequency, which is why a helix amplifier covers a band as wide as 6-18 GHz.</p>
-    <figure>
-      <video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/helix-twt-slow-wave-12ghz-comsol-poster.jpg" width="1400" height="856" aria-label="COMSOL animation of a slow wave along a copper helix inside a metal barrel: the axial electric field on the cut plane advances along the helix at 12 GHz and fades before the far end."><source data-src="assets/sim/helix-twt-slow-wave-12ghz-comsol.mp4" type="video/mp4"></video>
-      <figcaption>The slow wave along a 19.5-turn helix at 12 GHz, 3D COMSOL model. Color shows the axial electric field.
-        The wave enters from a coaxial feed at one end and fades in an attenuator before the far end.</figcaption>
-    </figure>
-    <p>In the 3D model the axial wavelength at 12 GHz is 3.03 mm, compared with 25 mm in free space. The phase velocity, 0.121 of the speed of light, matches a beam of about 3.8 kV.</p>
+  <section id="printed-klystron">
+    <h2>3D-printed klystron model at 4.9 GHz</h2>
+    <p>The model is designed for 3D printing in two halves. The body holds four resonant cavities along a common drift
+      tube, and the inner surfaces receive a conductive coating. The first three cavities connect to a network analyzer
+      through SMA connectors, and the fourth opens through an iris into a WR-187 waveguide. A screw in each cavity tunes
+      its resonant frequency. The model is intended for measuring the resonant frequencies, the coupling and the field
+      profile along the axis, without an electron beam.</p>
     <div class="grid">
       <figure>
-        <img src="assets/sim/helix-twt-structure-cutaway-comsol.jpg" width="1400" height="1000" decoding="async" loading="lazy" alt="COMSOL 3D cutaway of a copper helix inside a metal barrel, held by three ceramic rods, with coaxial feeds at both ends.">
-        <figcaption>The helix of the 3D model inside the barrel, held by three ceramic support rods.</figcaption>
+        <img src="assets/sim/klystron-printed-model-4p9ghz-assembled.jpg" width="1400" height="700" decoding="async" loading="lazy" alt="Design render of the closed klystron model: a blue body marked KLYSTRON, three SMA connectors on the front, a waveguide adapter at the back, and gun and collector mock-ups at the ends.">
+        <figcaption>The assembled model, rendered from the design before printing.</figcaption>
       </figure>
       <figure>
-        <img src="assets/sim/helix-6-18ghz-phase-velocity-comsol.png" width="1339" height="956" decoding="async" loading="lazy" alt="Phase velocity relative to the speed of light against frequency for two helix-to-barrel spacings, with the 6-18 GHz band marked.">
-        <figcaption>Phase velocity over 6-18 GHz from two unit-cell models.</figcaption>
-      </figure>
-    </div>
-    <p>One unit cell of the helix with periodic (Floquet) boundary conditions is enough to compute the dispersion curve and
-      the interaction impedance across the band. The cell chosen for the band is a smaller helix (0.6 mm radius, compared with 0.8 mm in the 3D model) in a closer barrel. In this cell the phase velocity falls from 0.121 to 0.112 of the speed of
-      light between 6 and 18 GHz (±3.8%), and a 3.45 kV beam is synchronous with the wave at 12 GHz. A metal barrel close to
-      the helix flattens the dispersion: with a wider barrel the variation grows to ±7.8%.</p>
-  </section>
-
-  <section id="folded-waveguide">
-    <h2>Ka-band folded waveguide</h2>
-    <p>At higher frequencies the helix becomes very small and limited in power, and the slow-wave structure is made of a
-      rectangular waveguide that folds back and forth across the beam tunnel. The wave follows the serpentine path while the beam crosses it at every fold, twice per period, so along the axis the wave advances slower than light. The structure is all metal and
-      removes heat better than a helix held on ceramic rods. The model is a unit cell with periodic boundary conditions, solved around 35 GHz.</p>
-    <div class="grid">
-      <figure>
-        <img src="assets/sim/folded-waveguide-ka-35ghz-comsol.jpg" width="1400" height="856" decoding="async" loading="lazy" alt="COMSOL cutaway of a copper block containing a folded waveguide and a straight beam tunnel, with the axial electric field at 35 GHz in red and blue along the serpentine path.">
-        <figcaption>Axial electric field at 35 GHz on a cut through the folded waveguide and the beam tunnel.</figcaption>
-      </figure>
-      <figure>
-        <img src="assets/sim/folded-waveguide-ka-channel-comsol.jpg" width="1400" height="1000" decoding="async" loading="lazy" alt="The vacuum channel of the folded waveguide shown as a solid copper body: a meandering rectangular waveguide crossed by a round beam tunnel along the axis.">
-        <figcaption>The vacuum channel of several periods as a solid body: the meandering waveguide and the beam tunnel.</figcaption>
+        <img src="assets/sim/klystron-printed-model-4p9ghz-inside.jpg" width="1400" height="700" decoding="async" loading="lazy" alt="Design render of one open half: four resonant cavities and the drift tube in copper color, with the waveguide output on the right.">
+        <figcaption>One half from the inside. Copper color marks the surfaces that receive the conductive coating.</figcaption>
       </figure>
     </div>
   </section>
 
   <section class="capabilities" aria-labelledby="rs-capabilities">
-    <h2 id="rs-capabilities">Modeling cavities, beams and slow waves</h2>
+    <h2 id="rs-capabilities">Modeling cavities and beams</h2>
     <ul class="capability-list">
       <li>Eigenfrequencies of resonant cavities with wall losses</li>
       <li>A computed RF field as input to relativistic particle tracing</li>
       <li>Space-charge-limited emission and Pierce-gun beam optics</li>
-      <li>Periodic boundary conditions for dispersion and interaction impedance</li>
-      <li>Coupling to waveguide and coaxial lines, scattering parameters</li>
+      <li>Coupling a cavity to a waveguide and computing the external Q</li>
       <li>Full 3D geometry and animations rendered in COMSOL</li>
     </ul>
   </section>
 
-  <p>My PhD dealt with terahertz generation in free-electron devices. Research on undulator radiation from electron
-    bunches and on acceleration in helical undulators is on the <a href="accelerators.html">accelerators page</a>, and more
-    COMSOL examples are on the <a href="simulations.html">simulations page</a>.</p>
+  <p>Undulator radiation from electron bunches and acceleration in helical undulators are on the
+    <a href="accelerators.html">accelerators page</a>, and more COMSOL examples are on the
+    <a href="simulations.html">simulations page</a>.</p>
 
   <div class="inquiry">
     <p>For technical questions and research collaboration: <a href="mailto:nezahb@ariel.ac.il">nezahb@ariel.ac.il</a></p>
@@ -202,7 +174,7 @@
 </main>
 
 <footer><div class="wrap">© <span id="y">2026</span> Dr. Nezah Balal ·
-  <a href="https://orcid.org/0000-0003-4382-4053">ORCID</a> · Microwave radiation sources. · Updated 12 November 2026 · <a href="privacy.html">Privacy</a>
+  <a href="https://orcid.org/0000-0003-4382-4053">ORCID</a> · Microwave radiation sources. · Updated 30 December 2026 · <a href="privacy.html">Privacy</a>
 </div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->

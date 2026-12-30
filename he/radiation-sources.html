@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>מקורות קרינת מיקרוגל: קליסטרון ושפופרת גל נע (TWT), סימולציה ב‑COMSOL | ד״ר נצח בלל</title>
-<meta name="description" content="מודלי COMSOL של מקורות קרינת מיקרוגל: קליסטרון ב־X-band, מחלל התהודה וקיבוץ האלומה ועד תותח האלקטרונים והמוצא לגלבו, ושפופרת גל נע סלילית לתחום 6 עד 18 GHz עם עקומת נפיצה וגל איטי לאורך הסליל.">
-<meta name="keywords" content="מקורות קרינה, מקורות קרינת מיקרוגל, קליסטרון, שפופרת גל נע, TWT, שפופרות מיקרוגל, חלל תהודה, אפנון מהירות, קיבוץ אלומה, תותח אלקטרונים, מבנה גל איטי, סליל, גלבו מקופל, X-band, Ka-band, לוחמה אלקטרונית, משדר מכ״ם, COMSOL, קומסול, נצח בלל">
+<title>מקורות קרינת מיקרוגל: קליסטרון, סימולציה ב‑COMSOL ודגם מודפס | ד״ר נצח בלל</title>
+<meta name="description" content="מודלי COMSOL של קליסטרון ב־X-band, מחלל התהודה וקיבוץ האלומה ועד תותח האלקטרונים והמוצא לגלבו, ותכנון של דגם מודפס בעל ארבעה חללים ב־4.9 GHz.">
+<meta name="keywords" content="מקורות קרינה, מקורות קרינת מיקרוגל, קליסטרון, קליסטרון מודפס, שפופרות מיקרוגל, חלל תהודה, אפנון מהירות, קיבוץ אלומה, תותח אלקטרונים, X-band, משדר מכ״ם, COMSOL, קומסול, נצח בלל">
 <link rel="canonical" href="https://nezahb-max.github.io/he/radiation-sources.html">
 <link rel="alternate" hreflang="en" href="https://nezahb-max.github.io/radiation-sources.html">
 <link rel="alternate" hreflang="he" href="https://nezahb-max.github.io/he/radiation-sources.html">
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/radiation-sources.html">
-<meta property="og:title" content="מקורות קרינת מיקרוגל: קליסטרון ושפופרת גל נע (TWT) ב‑COMSOL">
-<meta property="og:description" content="קליסטרון ב־X-band ושפופרת גל נע סלילית ל־6 עד 18 GHz: חללי תהודה, קיבוץ אלומה, תותח אלקטרונים, עקומות נפיצה וגל איטי, במודלי COMSOL.">
+<meta property="og:title" content="מקורות קרינת מיקרוגל: קליסטרון ב‑COMSOL">
+<meta property="og:description" content="קליסטרון ב־X-band במודלי COMSOL: חללי תהודה, קיבוץ אלומה ותותח אלקטרונים, ותכנון של דגם מודפס ב־4.9 GHz.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://nezahb-max.github.io/he/radiation-sources.html">
 <meta property="og:image" content="https://nezahb-max.github.io/assets/og/og-radiation-sources.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="he_IL"><meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="מקורות קרינת מיקרוגל: קליסטרון ושפופרת גל נע (TWT) ב‑COMSOL">
-<meta name="twitter:description" content="קליסטרון ב־X-band ושפופרת גל נע סלילית ל־6 עד 18 GHz: חללי תהודה, קיבוץ אלומה, תותח אלקטרונים, עקומות נפיצה וגל איטי, במודלי COMSOL.">
+<meta name="twitter:title" content="מקורות קרינת מיקרוגל: קליסטרון ב‑COMSOL">
+<meta name="twitter:description" content="קליסטרון ב־X-band במודלי COMSOL: חללי תהודה, קיבוץ אלומה ותותח אלקטרונים, ותכנון של דגם מודפס ב־4.9 GHz.">
 <meta name="twitter:image" content="https://nezahb-max.github.io/assets/og/og-radiation-sources.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -27,7 +27,7 @@
 <meta name="author" content="ד&quot;ר נצח בלל (Dr. Nezah Balal)">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TechArticle","headline":"מקורות קרינת מיקרוגל: קליסטרון ושפופרת גל נע (TWT) במודלי COMSOL","description":"מודלי COMSOL Multiphysics של קליסטרון ב־X-band (חלל תהודה, קיבוץ אלומה, תותח אלקטרונים, חלל מוצא וגלבו) ושל שפופרת גל נע סלילית לתחום 6 עד 18 GHz (עקומת נפיצה וגל איטי לאורך הסליל).","about":["מקורות קרינה","קליסטרון","שפופרת גל נע","שפופרות מיקרוגל","מבנה גל איטי","תותח אלקטרונים","סימולציה ב-COMSOL"],"author":{"@id":"https://nezahb-max.github.io/#person"},"url":"https://nezahb-max.github.io/he/radiation-sources.html","mainEntityOfPage":"https://nezahb-max.github.io/he/radiation-sources.html","image":"https://nezahb-max.github.io/assets/sim/klystron-xband-cutaway-beam-comsol.jpg","inLanguage":"he","dateModified":"2026-11-12"}
+{"@context":"https://schema.org","@type":"TechArticle","headline":"מקורות קרינת מיקרוגל: קליסטרון במודלי COMSOL ודגם מודפס","description":"מודלי COMSOL של קליסטרון ב־X-band, מחלל התהודה וקיבוץ האלומה ועד תותח האלקטרונים והמוצא לגלבו, ותכנון של דגם מודפס בעל ארבעה חללים ב־4.9 GHz.","about":["קליסטרון","שפופרות מיקרוגל","חלל תהודה","תותח אלקטרונים","סימולציה ב-COMSOL"],"author":{"@id":"https://nezahb-max.github.io/#person"},"url":"https://nezahb-max.github.io/he/radiation-sources.html","mainEntityOfPage":"https://nezahb-max.github.io/he/radiation-sources.html","image":"https://nezahb-max.github.io/assets/sim/klystron-xband-cutaway-beam-comsol.jpg","inLanguage":"he","dateModified":"2026-12-30"}
 </script>
 </head>
 <body>
@@ -35,7 +35,6 @@
   <a class="home" href="index.html">ד״ר נצח בלל</a>
   <a href="accelerators.html">מאיצים</a>
   <a href="magnetics.html">מגנטיות יישומית</a>
-  <a href="particle-dynamics.html">דינמיקת חלקיקים</a>
   <a href="antennas.html">אנטנות</a>
   <a href="radar.html">מכ״ם</a>
   <a href="simulations.html">סימולציות</a>
@@ -45,17 +44,16 @@
 
 <main class="wrap">
   <p class="sub">מקורות קרינה · שפופרות מיקרוגל · סימולציה ב‑COMSOL</p>
-  <h1>מקורות קרינת מיקרוגל: קליסטרון ושפופרת גל נע (TWT)</h1>
-  <p class="lead">בקליסטרון ובשפופרת גל נע, אלומת אלקטרונים בוואקום מוסרת חלק מהאנרגיה הקינטית
-    שלה לגל אלקטרומגנטי ומגבירה אותו. שפופרות כאלה משמשות במשדרי מכ״ם, בלוחמה אלקטרונית ובתקשורת
-    לוויינית. בניתי ב־COMSOL מודל של קליסטרון ב־<bdi dir="ltr">9.4 GHz</bdi> עם תותח האלקטרונים
-    וגלבו המוצא, מודל של שפופרת גל נע סלילית לתחום <bdi dir="ltr">6–18 GHz</bdi> ומודל של מבנה גל
-    איטי המבוסס על גלבו מקופל בתחום <bdi dir="ltr">Ka</bdi>.</p>
+  <h1>מקורות קרינת מיקרוגל: קליסטרון</h1>
+  <p class="lead">בקליסטרון, אלומת אלקטרונים בוואקום מוסרת חלק מהאנרגיה הקינטית שלה לגל אלקטרומגנטי
+    ומגבירה אותו. קליסטרונים משמשים במשדרי מכ״ם, במאיצי חלקיקים ובתקשורת לוויינית. בדף מוצגים מודל COMSOL
+    של קליסטרון ב־<bdi dir="ltr">9.4 GHz</bdi>, עם תותח האלקטרונים וגלבו המוצא, ותכנון של דגם מודפס
+    ב־<bdi dir="ltr">4.9 GHz</bdi>.</p>
 
   <figure>
     <img src="../assets/sim/klystron-xband-cutaway-beam-comsol.jpg" width="1400" height="856" decoding="async" alt="חתך תלת־ממדי מתוך COMSOL של קליסטרון בעל ארבעה חללים: תותח אלקטרונים משמאל, סולנואיד מיקוד מנחושת סביב מרחב הסחיפה, חלל המוצא והגלבו למעלה, קולט עם צלעות קירור מימין, ואלומה בתכלת לאורך הציר.">
     <figcaption>קליסטרון בעל ארבעה חללים ב־X-band, חתך של המודל התלת־ממדי ב‑COMSOL. משמאל תותח האלקטרונים,
-      במרכז סולנואיד המיקוד סביב מרחב הסחיפה, למעלה חלל המוצא והגלבו, ומימין הקולט. האלומה מסומנת בתכלת.</figcaption>
+      במרכז סולנואיד המיקוד סביב מרחב הסחיפה, למעלה חלל המוצא והגלבו, ומימין הקולט. תצוגת גאומטריה: מתאר האלומה מצויר בתכלת.</figcaption>
   </figure>
 
   <section id="klystron">
@@ -65,17 +63,17 @@
       במרחק שבו ההרמוניה הראשונה של הזרם מרבית, וזרם החבילות מעורר בו שדה שיוצא לגלבו.</p>
     <figure>
       <video autoplay muted loop playsinline poster="../assets/sim/klystron-xband-bunching-comsol-poster.jpg" width="1800" height="440" aria-label="אנימציה מתוך COMSOL: אלקטרונים של אלומת 30 kV עוברים במרווח של חלל התהודה, מקבלים או מאבדים אנרגיה, ובהמשך מרחב הסחיפה מתקבצים לחבילות."><source src="../assets/sim/klystron-xband-bunching-comsol.mp4" type="video/mp4"></video>
-      <figcaption>היווצרות החבילות באלומה של 30 kV, מעקב חלקיקים ב‑COMSOL בשדה של חלל הכניסה. הצבע מראה את
+      <figcaption>היווצרות החבילות באלומה של <bdi dir="ltr">30 kV</bdi>, מעקב חלקיקים ב‑COMSOL בשדה של חלל הכניסה. הצבע מראה את
         האנרגיה שהאלקטרון קיבל או איבד במרווח. הציר הרדיאלי מוגדל פי ארבעה.</figcaption>
     </figure>
     <div class="grid">
       <figure>
-        <img src="../assets/sim/klystron-xband-cavity-efield-3d-comsol.jpg" width="1400" height="856" decoding="async" loading="lazy" alt="חתך מסובב מתוך COMSOL של חלל תהודה חוזר־פנימה מנחושת: השדה החשמלי מרוכז במרווח הצר שבין שני האפים שסביב צינור האלומה.">
-        <figcaption>חלל התהודה ב־9.4 GHz: השדה החשמלי מרוכז במרווח שבין האפים.</figcaption>
+        <img src="../assets/sim/klystron-xband-cavity-efield-3d-comsol.jpg" width="1400" height="856" decoding="async" loading="lazy" alt="חתך מסובב מתוך COMSOL של חלל תהודה (re-entrant) מנחושת: השדה החשמלי מרוכז במרווח הצר שבין שני קצות צינור האלומה.">
+        <figcaption>חלל התהודה ב־<bdi dir="ltr">9.4 GHz</bdi>: השדה החשמלי מרוכז במרווח שהאלומה עוברת בו.</figcaption>
       </figure>
       <div>
         <p>חלל התהודה נפתר במודל דו־ממדי צירי־סימטרי, וסקריפט הכוונון מעדכן את רדיוס החלל עד שהאופן היסודי
-          נמצא ב־9.4 GHz. הפסדי הדופן מחושבים מתנאי שפה עכבתי (<span lang="en" dir="ltr">impedance boundary condition</span>) של נחושת.</p>
+          נמצא ב־<bdi dir="ltr">9.4 GHz</bdi>. הפסדי הדופן מחושבים מתנאי שפה עכבתי (<span lang="en" dir="ltr">impedance boundary condition</span>) של נחושת.</p>
         <ul>
           <li>Q0 של <strong>4,080</strong> עם דפנות נחושת</li>
           <li>R/Q של <strong>77 Ω</strong> (מוסכמת המעגל, <bdi dir="ltr">V²/(2ωU)</bdi>)</li>
@@ -120,8 +118,8 @@
     <h2>תותח האלקטרונים</h2>
     <div class="grid">
       <figure>
-        <img src="../assets/sim/electron-gun-pierce-trajectories-comsol.jpg" width="1400" height="856" decoding="async" loading="lazy" alt="חתך r-z של תותח Pierce מתוך COMSOL: קתודה כדורית קעורה, אלקטרודת מיקוד ואנודה באפור, מסלולי האלקטרונים צבועים לפי האנרגיה ומתכנסים לתוך צינור הסחיפה, וקווי שווה־פוטנציאל.">
-        <figcaption>תותח Pierce: מסלולי האלקטרונים בצבע לפי האנרגיה, וקווי שווה־פוטנציאל.</figcaption>
+        <img src="../assets/sim/electron-gun-pierce-trajectories-comsol.jpg" width="1400" height="856" decoding="async" loading="lazy" alt="חתך r-z של תותח Pierce מתוך COMSOL: קתודה כדורית קעורה, אלקטרודת מיקוד ואנודה באפור, מסלולי האלקטרונים צבועים לפי האנרגיה ומתכנסים לתוך צינור הסחיפה, וקווים שווי־פוטנציאל.">
+        <figcaption>תותח Pierce: מסלולי האלקטרונים בצבע לפי האנרגיה, וקווים שווי־פוטנציאל.</figcaption>
       </figure>
       <figure>
         <img src="../assets/sim/electron-gun-pierce-3d-cutaway-comsol.jpg" width="1400" height="856" decoding="async" loading="lazy" alt="חתך תלת־ממדי מתוך COMSOL של תותח Pierce: גוף הקתודה ואלקטרודת המיקוד באפור, האנודה וצינור הסחיפה בנחושת, והאלומה צבועה לפי האנרגיה מ־0 עד 30 keV.">
@@ -129,74 +127,42 @@
       </figure>
     </div>
     <p>קתודה כדורית קעורה פולטת זרם המוגבל על ידי המטען המרחבי (חוק צ׳יילד), ואלקטרודת המיקוד והאנודה מעצבות את השדה כך
-      שהאלומה מתכנסת לתוך צינור ברדיוס 2 מ״מ. השדה והמסלולים מחושבים בלולאה, עד שהזרם הנפלט מתייצב. התותח פולט 4.16 A ב־30 kV (פרוויאנס של <bdi dir="ltr">0.80 µP</bdi>) בצפיפות זרם ממוצעת של כ־9 A/cm² על
+      שהאלומה מתכנסת לתוך צינור ברדיוס 2 מ״מ. השדה והמסלולים מחושבים בלולאה, עד שהזרם הנפלט מתייצב. התותח פולט 4.19 A ב־<bdi dir="ltr">30 kV</bdi> (פרוויאנס של <bdi dir="ltr">0.81 µP</bdi>) בצפיפות זרם ממוצעת של כ־9 A/cm² על
       הקתודה, והאלומה מגיעה למותן ברדיוס 1.1 מ״מ, כ־12 מ״מ אחרי שפת האנודה. בלי שדה מגנטי האלומה פוגעת בדופן
       הצינור כ־20 מ״מ אחרי המותן, ולכן בקליסטרון מקיף אותה סולנואיד מיקוד.</p>
   </section>
 
-  <section id="twt">
-    <h2>תפקיד הסליל בשפופרת גל נע</h2>
-    <p>בשפופרת גל נע האלומה והגל מתקדמים יחד, והאלקטרונים מוסרים לגל אנרגיה כל עוד מהירותם מעט גבוהה ממהירות הפאזה
-      שלו. הסליל מאט את הגל: האות מתקדם לאורך הסרט המתכתי כמעט במהירות האור, ולאורך הציר הוא מתקדם לאט פי
-      שמונה בערך. מהירות הפאזה משתנה מעט עם התדר, ולכן מגבר סלילי מכסה תחום רחב, למשל 6 עד 18 GHz.</p>
-    <figure>
-      <video data-lazy autoplay muted loop playsinline preload="none" poster="../assets/sim/helix-twt-slow-wave-12ghz-comsol-poster.jpg" width="1400" height="856" aria-label="אנימציה מתוך COMSOL של גל איטי לאורך סליל נחושת בתוך צינור מתכתי: הרכיב הצירי של השדה החשמלי במישור החתך מתקדם לאורך הסליל ב־12 GHz ודועך לפני הקצה השני."><source data-src="../assets/sim/helix-twt-slow-wave-12ghz-comsol.mp4" type="video/mp4"></video>
-      <figcaption>הגל האיטי לאורך סליל של 19.5 כריכות ב־12 GHz, מודל תלת־ממדי ב‑COMSOL. הצבע מראה את הרכיב הצירי
-        של השדה החשמלי. הגל נכנס מהזנה קואקסיאלית בקצה אחד ודועך במנחת לפני הקצה השני.</figcaption>
-    </figure>
-    <p>במודל התלת־ממדי אורך הגל לאורך הציר ב־12 GHz הוא 3.03 מ״מ, לעומת 25 מ״מ במרחב החופשי. מהירות הפאזה,
-      0.121 ממהירות האור, מתאימה לאלומה של כ־3.8 kV.</p>
+  <section id="printed-klystron">
+    <h2>דגם מודפס של קליסטרון ב־<bdi dir="ltr">4.9 GHz</bdi></h2>
+    <p>הדגם תוכנן להדפסת תלת־ממד בשני חצאים. בגוף ארבעה חללי תהודה לאורך צינור סחיפה משותף, והמשטחים הפנימיים
+      מקבלים ציפוי מוליך. שלושת החללים הראשונים מתחברים לנתח רשתות דרך מחברי SMA, והרביעי מחובר דרך צמצם לגלבו
+      WR-187. בורג בכל חלל מכוונן את תדר התהודה. הדגם מיועד למדידת תדרי התהודה, הצימוד ופילוג השדה לאורך הציר,
+      ללא אלומת אלקטרונים.</p>
     <div class="grid">
       <figure>
-        <img src="../assets/sim/helix-twt-structure-cutaway-comsol.jpg" width="1400" height="1000" decoding="async" loading="lazy" alt="חתך תלת־ממדי מתוך COMSOL של סליל נחושת בתוך צינור מתכתי, נתמך בשלושה מוטות קרמיים, עם הזנות קואקסיאליות בשני הקצוות.">
-        <figcaption>הסליל של המודל התלת־ממדי בתוך הצינור, על שלושה מוטות תמיכה קרמיים.</figcaption>
+        <img src="../assets/sim/klystron-printed-model-4p9ghz-assembled.jpg" width="1400" height="700" decoding="async" loading="lazy" alt="הדמיית תכנון של דגם הקליסטרון הסגור: גוף כחול עם הכיתוב KLYSTRON, שלושה מחברי SMA בחזית, מתאם לגלבו מאחור, ודגמי התותח והקולט בקצוות.">
+        <figcaption>הדגם המורכב, הדמיה מתוך התכנון לפני ההדפסה.</figcaption>
       </figure>
       <figure>
-        <img src="../assets/sim/helix-6-18ghz-phase-velocity-comsol.png" width="1339" height="956" decoding="async" loading="lazy" alt="גרף מהירות הפאזה היחסית למהירות האור כתלות בתדר, לשני מרחקים בין הסליל לצינור, עם סימון התחום 6 עד 18 GHz.">
-        <figcaption>מהירות הפאזה בתחום 6 עד 18 GHz, משני מודלים של תא היחידה.</figcaption>
-      </figure>
-    </div>
-    <p>תא יחידה אחד של הסליל, עם תנאי שפה מחזוריים (Floquet), מספיק לחישוב עקומת הנפיצה ועכבת האינטראקציה
-      (<span lang="en" dir="ltr">interaction impedance</span>) בכל התחום. תא היחידה שנבחר לתחום הוא סליל קטן יותר (רדיוס 0.6 מ״מ, לעומת 0.8 מ״מ במודל
-      התלת־ממדי) בצינור קרוב יותר. בתא הזה מהירות הפאזה יורדת מ־0.121 ל־0.112 ממהירות האור בין 6 ל־18 GHz
-      (‎±3.8%), ואלומה של 3.45 kV סינכרונית לגל ב־12 GHz. צינור מתכתי קרוב לסליל משטח את עקומת הנפיצה: בצינור
-      רחב יותר השינוי גדל ל־‎±7.8%.</p>
-  </section>
-
-  <section id="folded-waveguide">
-    <h2>גלבו מקופל בתחום Ka</h2>
-    <p>בתדרים גבוהים יותר הסליל קטן מאוד ומוגבל בהספק, ומבנה הגל האיטי נבנה מגלבו מלבני שמתפתל הלוך ושוב לרוחב צינור
-      האלומה. הגל עובר במסלול המפותל והאלומה חוצה אותו בכל קיפול, פעמיים בכל מחזור, ולכן לאורך הציר הגל מתקדם לאט
-      יותר מהאור.
-      המבנה כולו מתכת, והחום מתפזר דרכו טוב יותר מאשר בסליל הנתמך על מוטות קרמיים. המודל הוא תא יחידה עם
-      תנאי שפה מחזוריים, שנפתר בתדרים שסביב 35 GHz.</p>
-    <div class="grid">
-      <figure>
-        <img src="../assets/sim/folded-waveguide-ka-35ghz-comsol.jpg" width="1400" height="856" decoding="async" loading="lazy" alt="חתך מתוך COMSOL של בלוק נחושת ובתוכו גלבו מקופל וצינור אלומה ישר, עם הרכיב הצירי של השדה החשמלי ב־35 GHz באדום ובכחול לאורך המסלול המתפתל.">
-        <figcaption>הרכיב הצירי של השדה החשמלי ב־35 GHz בחתך של הגלבו המקופל וצינור האלומה.</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/sim/folded-waveguide-ka-channel-comsol.jpg" width="1400" height="1000" decoding="async" loading="lazy" alt="ערוץ הוואקום של הגלבו המקופל מוצג כגוף נחושת מוצק: גלבו מלבני מתפתל וצינור אלומה עגול שחוצה אותו לאורך הציר.">
-        <figcaption>ערוץ הוואקום של כמה מחזורים כגוף מוצק: הגלבו המתפתל וצינור האלומה.</figcaption>
+        <img src="../assets/sim/klystron-printed-model-4p9ghz-inside.jpg" width="1400" height="700" decoding="async" loading="lazy" alt="הדמיית תכנון של חצי הגוף הפתוח: ארבעה חללי תהודה וצינור סחיפה בצבע נחושת, והיציאה לגלבו מימין.">
+        <figcaption>חצי הגוף מבפנים. בצבע נחושת: המשטחים שמקבלים ציפוי מוליך.</figcaption>
       </figure>
     </div>
   </section>
 
   <section class="capabilities" aria-labelledby="rs-capabilities">
-    <h2 id="rs-capabilities">מידול חללי תהודה, אלומות וגלים איטיים</h2>
+    <h2 id="rs-capabilities">מידול חללי תהודה ואלומות</h2>
     <ul class="capability-list">
       <li>תדרים עצמיים של חללי תהודה עם הפסדי דופן</li>
       <li>שדה RF מחושב כקלט למעקב חלקיקים יחסותי</li>
       <li>פליטה המוגבלת על ידי המטען המרחבי ואופטיקת אלומה בתותח Pierce</li>
-      <li>תנאי שפה מחזוריים לעקומות נפיצה ועכבת אינטראקציה</li>
-      <li>צימוד לגלבו ולקו קואקסיאלי ופרמטרי פיזור</li>
+      <li>צימוד של חלל תהודה לגלבו וחישוב ה־Q החיצוני</li>
       <li>גאומטריה תלת־ממדית מלאה ואנימציות מתוך COMSOL</li>
     </ul>
   </section>
 
-  <p>עבודת הדוקטורט שלי עסקה ביצירת קרינת טרה־הרץ בהתקני אלקטרונים חופשיים. מחקר על קרינת אונדולטור מחבילות
-    אלקטרונים ועל האצה באונדולטור סלילי מוצג ב<a href="accelerators.html">דף המאיצים</a>, ודוגמאות COMSOL נוספות
-    ב<a href="simulations.html">דף הסימולציות</a>.</p>
+  <p>קרינת אונדולטור מחבילות אלקטרונים והאצה באונדולטור סלילי מוצגות ב<a href="accelerators.html">דף המאיצים</a>,
+    ודוגמאות COMSOL נוספות ב<a href="simulations.html">דף הסימולציות</a>.</p>
 
   <div class="inquiry">
     <p>לשאלות טכניות ולשיתופי פעולה מחקריים: <a href="mailto:nezahb@ariel.ac.il">nezahb@ariel.ac.il</a></p>
@@ -206,7 +172,7 @@
 </main>
 
 <footer><div class="wrap">© <span id="y">2026</span> ד״ר נצח בלל ·
-  <a href="https://orcid.org/0000-0003-4382-4053">ORCID</a> · מקורות קרינת מיקרוגל. · עודכן ב־12 בנובמבר 2026 · <a href="privacy.html">פרטיות</a>
+  <a href="https://orcid.org/0000-0003-4382-4053">ORCID</a> · מקורות קרינת מיקרוגל. · עודכן ב־30 בדצמבר 2026 · <a href="privacy.html">פרטיות</a>
 </div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->

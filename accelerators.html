@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Compact IFEL accelerators in COMSOL | Dr. Nezah Balal</title>
-<meta name="description" content="Compact, high-gradient particle acceleration by the inverse free-electron laser (IFEL) mechanism: a THz-driven, tapered helical undulator gives MeV-scale energy gain over centimeters at high acceleration gradient, modeled in COMSOL Multiphysics.">
-<meta name="keywords" content="compact particle accelerator, high-gradient accelerator, high acceleration gradient, high-gradient acceleration, inverse free electron laser, IFEL, helical undulator, THz acceleration, laser driven accelerator, free electron laser, COMSOL beam dynamics, relativistic Lorentz force, muon accelerator, muon collider, muons, rapid acceleration, short-lived particle acceleration, IFEL accelerator, Nezah Balal">
+<meta name="description" content="Compact particle acceleration by the inverse free-electron laser (IFEL) mechanism, modeled in COMSOL Multiphysics: in a tapered helical undulator driven by a THz wave, an electron gains 1.77 MeV over about 22 cm.">
+<meta name="keywords" content="compact particle accelerator, inverse free electron laser, IFEL, helical undulator, THz acceleration, laser driven accelerator, free electron laser, COMSOL beam dynamics, relativistic Lorentz force, IFEL accelerator, Nezah Balal">
 <link rel="canonical" href="https://nezahb-max.github.io/accelerators.html">
 <meta property="og:title" content="Compact IFEL accelerators in COMSOL">
-<meta property="og:description" content="Compact, high-gradient particle acceleration by the inverse free-electron laser (IFEL) mechanism: a THz-driven, tapered helical undulator gives MeV-scale energy gain over centimeters at high acceleration gradient, modeled in COMSOL Multiphysics.">
+<meta property="og:description" content="Compact particle acceleration by the inverse free-electron laser (IFEL) mechanism, modeled in COMSOL Multiphysics: in a tapered helical undulator driven by a THz wave, an electron gains 1.77 MeV over about 22 cm.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://nezahb-max.github.io/accelerators.html">
 <meta property="og:image" content="https://nezahb-max.github.io/assets/og/og-accelerators.jpg">
@@ -24,14 +24,13 @@
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/accelerators.html">
 <link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TechArticle","headline":"Compact Particle Acceleration by the Inverse Free-Electron Laser (IFEL) Mechanism","about":["compact particle accelerator","high-gradient acceleration","high acceleration gradient","inverse free-electron laser","helical undulator","terahertz acceleration","rapid acceleration","muon accelerator concepts","muon collider"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"citation":["https://doi.org/10.1103/PhysRevAccelBeams.20.122401","https://doi.org/10.1063/5.0060778","https://doi.org/10.1109/TPS.2014.2381293"],"inLanguage":"en","dateModified":"2026-11-12"}
+{"@context":"https://schema.org","@type":"TechArticle","headline":"Compact Particle Acceleration by the Inverse Free-Electron Laser (IFEL) Mechanism","about":["compact particle accelerator","inverse free-electron laser","helical undulator","terahertz acceleration"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"citation":["https://doi.org/10.1103/PhysRevAccelBeams.20.122401","https://doi.org/10.1063/5.0060778","https://doi.org/10.1109/TPS.2014.2381293"],"inLanguage":"en","dateModified":"2026-12-30"}
 </script>
 </head>
 <body>
 <header><div class="wrap"><nav>
   <a class="home" href="index.html">Dr. Nezah Balal</a>
   <a href="accelerators.html">Accelerators</a><a href="magnetics.html">Applied Magnetism</a>
-  <a href="particle-dynamics.html">Particle Dynamics</a>
   <a href="antennas.html">Antennas</a><a href="radar.html">Radar</a>
   <a href="simulations.html">Simulations</a>
   <a href="he/accelerators.html" lang="he">עברית</a>
@@ -41,20 +40,20 @@
   <p class="sub">Compact accelerators · Free-electron devices</p>
   <h1>Compact particle acceleration with an IFEL</h1>
   <p class="lead">In an <strong>inverse free-electron laser (IFEL)</strong>, an electromagnetic wave transfers
-    energy to a relativistic electron beam in a helical undulator. A high acceleration gradient
-    allows the beam to gain that energy over a few centimeters.</p>
+    energy to a relativistic electron beam in a helical undulator. In the model shown here
+    an electron gains 1.77 MeV over about 22 cm, an average of 8.1 MV/m.</p>
 
   <figure>
     <video autoplay muted loop playsinline poster="assets/ifel-compact-accelerator-poster.jpg" width="1100" height="618" aria-label="COMSOL simulation of inverse free-electron laser (IFEL) compact acceleration: a relativistic electron in a tapered helical undulator driven by a circular terahertz wave, gaining energy from 1.2 to 2.97 MeV."><source src="assets/ifel-compact-accelerator.mp4" type="video/mp4"></video>
     <figcaption>IFEL acceleration modeled in COMSOL Multiphysics: a relativistic electron in a
-      tapered helical undulator, driven by a circularly-polarized THz wave. Kinetic energy climbs
+      tapered helical undulator, driven by a circularly polarized THz wave. Kinetic energy climbs
       1.20 → 2.97 MeV; the resonance taper (pitch and field) keeps the electron in phase.</figcaption>
   </figure>
   <p><a class="cta" href="videos/ifel-compact-accelerator.html">Watch the IFEL acceleration animation →</a></p>
 
   <h2>How an IFEL accelerates electrons</h2>
   <p>An electron passing through a periodic magnetic (undulator) field acquires a transverse velocity
-    component. When a co-propagating electromagnetic wave (here a circularly-polarized terahertz
+    component. When a co-propagating electromagnetic wave (here a circularly polarized terahertz
     drive) is phase-matched to that transverse motion, the wave does net work on the electron and it
     <em>gains</em> energy (the inverse of the free-electron-laser radiation process). Sustaining the
     energy exchange as the electron accelerates requires <strong>tapering</strong> the undulator
@@ -63,16 +62,14 @@
   <h2>Tracing the electron in COMSOL</h2>
   <p>The trajectory is computed from the full relativistic Lorentz-force equation of motion in
     COMSOL Multiphysics, coupling the helical undulator field and the THz drive. Outputs include the
-    3-D electron trajectory, the energy-gain curve along the interaction length, and the taper profile
-    required for phase-locked acceleration, which are the inputs for sizing a compact-accelerator
-    stage.</p>
+    3D electron trajectory, the energy-gain curve along the interaction length, and the taper profile
+    required for phase-locked acceleration.</p>
 
-  <h2>Energy gain per unit length</h2>
-  <p>The <strong>acceleration gradient</strong> is the energy gained per unit length. A higher gradient gives the same energy gain in a shorter section. Rapid acceleration matters in proposed muon colliders because muons decay on a timescale of microseconds.</p>
+  
 
-  <div class="tags"><span class="tag">Compact accelerator</span><span class="tag">High-gradient acceleration</span>
+  <div class="tags"><span class="tag">Compact accelerator</span>
     <span class="tag">Inverse FEL</span><span class="tag">Helical undulator</span><span class="tag">THz drive</span>
-    <span class="tag">Muon accelerator concepts</span><span class="tag">Rapid acceleration</span>
+    
     <span class="tag">Relativistic beam dynamics</span><span class="tag">COMSOL</span></div>
 
   <h2 id="publications">Publications on accelerators and free-electron lasers</h2>
@@ -93,17 +90,15 @@
       <em>IEEE Transactions on Plasma Science</em> 43, 532-538 (2015).
       <a href="https://doi.org/10.1109/TPS.2014.2381293">doi:10.1109/TPS.2014.2381293</a></li>
   </ul>
-  <p>The undulator designs behind this work are detailed on the
-  <a href="magnetics.html">applied magnetism page</a>, and the underlying electron-confinement
-  physics is explored on the <a href="particle-dynamics.html">particle dynamics page</a>. Klystron and
-  traveling-wave tube models are on the <a href="radiation-sources.html">microwave radiation sources page</a>, and further
-  COMSOL examples are collected on the <a href="simulations.html">simulations page</a>.</p>
+  <p>Permanent-magnet undulator design is described on the <a href="magnetics.html">applied magnetism page</a>,
+  a klystron model on the <a href="radiation-sources.html">microwave radiation sources page</a>, and further
+  COMSOL examples on the <a href="simulations.html">simulations page</a>.</p>
 
   <section class="capabilities" aria-labelledby="accelerator-capabilities">
     <h2 id="accelerator-capabilities">Accelerator modeling and verification</h2>
     <ul class="capability-list">
       <li>Relativistic charged-particle dynamics</li>
-      <li>Coupled electromagnetic and magnetic-field modelling</li>
+      <li>Coupled electromagnetic and magnetic-field modeling</li>
       <li>Phase synchronism and taper-profile assessment</li>
       <li>Parametric and sensitivity studies</li>
       <li>Feasibility assessment and independent model review</li>
@@ -119,7 +114,7 @@
 
 <footer><div class="wrap">© <span id="y">2026</span> Dr. Nezah Balal ·
   <a href="https://orcid.org/0000-0003-4382-4053">ORCID</a> · Compact accelerators &amp; IFEL.
- · Updated 12 November 2026 · <a href="privacy.html">Privacy</a></div></footer>
+ · Updated 30 December 2026 · <a href="privacy.html">Privacy</a></div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

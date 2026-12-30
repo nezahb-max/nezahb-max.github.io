@@ -16,7 +16,7 @@
 <meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="he_IL"><meta property="og:site_name" content="Dr. Nezah Balal">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Antenna Design &amp; Full-Wave Simulation in COMSOL and CST">
-<meta name="twitter:description" content="A 3D-printed horn with a PTFE focusing lens, an antipodal Vivaldi and a printed waveguide mode converter, modelled in COMSOL and CST and compared with measurement.">
+<meta name="twitter:description" content="A 3D-printed horn with a PTFE focusing lens and a printed waveguide mode converter, modeled in COMSOL and CST and compared with measurement, and a simulated antipodal Vivaldi antenna.">
 <meta name="twitter:image" content="https://nezahb-max.github.io/assets/sim/antenna-lens-horn-og.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -26,14 +26,13 @@
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/antennas.html">
 <link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TechArticle","headline":"Antenna Design and Full-Wave Simulation: Lens Horn, Antipodal Vivaldi and Printed Waveguide Mode Converter","about":["antenna design","horn antenna","dielectric lens antenna","antipodal Vivaldi antenna","ultra-wideband antenna","waveguide mode converter","antenna measurement","electromagnetic simulation","COMSOL Multiphysics","CST Studio Suite"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"url":"https://nezahb-max.github.io/antennas.html","mainEntityOfPage":"https://nezahb-max.github.io/antennas.html","image":"https://nezahb-max.github.io/assets/sim/antenna-lens-horn-field-3d-comsol.png","inLanguage":"en","dateModified":"2026-11-12","citation":["https://doi.org/10.3390/electronics14163191","https://doi.org/10.23919/PIERS-Fall62445.2025.11394043"]}
+{"@context":"https://schema.org","@type":"TechArticle","headline":"Antenna Design and Full-Wave Simulation: Lens Horn, Antipodal Vivaldi and Printed Waveguide Mode Converter","about":["antenna design","horn antenna","dielectric lens antenna","antipodal Vivaldi antenna","ultra-wideband antenna","waveguide mode converter","antenna measurement","electromagnetic simulation","COMSOL Multiphysics","CST Studio Suite"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"url":"https://nezahb-max.github.io/antennas.html","mainEntityOfPage":"https://nezahb-max.github.io/antennas.html","image":"https://nezahb-max.github.io/assets/sim/antenna-lens-horn-field-3d-comsol.png","inLanguage":"en","dateModified":"2026-12-30","citation":["https://doi.org/10.3390/electronics14163191","https://doi.org/10.23919/PIERS-Fall62445.2025.11394043"]}
 </script>
 </head>
 <body>
 <header><div class="wrap"><nav>
   <a class="home" href="index.html">Dr. Nezah Balal</a>
   <a href="accelerators.html">Accelerators</a><a href="magnetics.html">Applied Magnetism</a>
-  <a href="particle-dynamics.html">Particle Dynamics</a>
   <a href="antennas.html">Antennas</a><a href="radar.html">Radar</a>
   <a href="simulations.html">Simulations</a>
   <a href="he/antennas.html" lang="he">עברית</a>
@@ -46,6 +45,11 @@
     <strong>millimeter-wave</strong> radiators and waveguide mode converters. I use <strong>COMSOL</strong>,
     <strong>CST Microwave Studio</strong> and <strong>Ansys HFSS</strong> for full-wave simulations and compare
     selected results with lab measurements.</p>
+
+  <figure>
+    <img src="assets/photos/printed-horn-antennas-five-bands.jpg" width="1600" height="815" decoding="async" alt="Five blue 3D-printed horn antennas arranged by size, each with a waveguide adapter and an SMA connector at its base.">
+    <figcaption>Horn antennas designed and 3D-printed in the lab for five frequency bands from 4.9 to 15 GHz. Left to right: WR-75, WR-90, WR-112, WR-137 and WR-159. Photo: Neria Birnbaum.</figcaption>
+  </figure>
 
   <h2 id="lens-horn">3D-printed horn with a focusing lens at 10 GHz</h2>
   <p>A conical horn spreads its beam once the wave leaves the aperture. A biconvex PTFE lens placed
@@ -84,7 +88,7 @@
 
   <figure>
     <img src="assets/sim/antenna-horn-pattern-comsol-vs-cst.jpg" width="1400" height="771" decoding="async" loading="lazy" alt="Far-field pattern of the horn without the lens at 10 GHz computed in COMSOL Multiphysics (blue points) and CST Studio Suite (red line); the two curves overlap on the main lobe.">
-    <figcaption>The same horn without the lens, modelled in COMSOL (points) and in CST Studio Suite
+    <figcaption>The same horn without the lens, modeled in COMSOL (points) and in CST Studio Suite
       (line), 10 GHz. Horizontal axis: angle in radians, boresight at π/2; vertical axis: normalized
       pattern. The two solvers agree on the main lobe and on the side-lobe positions. From:
       <a href="https://doi.org/10.3390/electronics14163191">A. Michael, N. Balal, Electronics 14, 3191 (2025)</a>, CC BY 4.0.</figcaption>
@@ -117,8 +121,8 @@
   <p>In the simulation |S<sub>11</sub>| stays at or below −10 dB from about 3.6 GHz to the end of
     the sweep at 12 GHz, with a narrow region near 5 GHz where it rises to about −9 dB. The band
     starts 20% above the 3 GHz set by the aperture width. Boresight realized gain is about 8.3 to
-    9.1 dBi between 6 and 11 GHz. The copper is modelled as a zero-thickness perfect conductor and
-    the feed as a lumped port without a connector, and the antenna has not been built or measured.</p>
+    9.1 dBi between 6 and 11 GHz. The copper is modeled as a zero-thickness perfect conductor and
+    the feed as a lumped port without a connector.</p>
 
   <figure>
     <img src="assets/sim/antenna-vivaldi-efield-board-3-6-10ghz.png" width="1400" height="471" decoding="async" loading="lazy" alt="Normalized electric-field magnitude in the board plane of the Vivaldi antenna at 3, 6 and 10 GHz, with the copper outlines of the two flares.">
@@ -134,14 +138,14 @@
     12 GHz and compared with CST Microwave Studio.</p>
 
   <figure>
-    <img src="assets/sim/antenna-mode-converter-cst-efield-10ghz.jpg" width="1029" height="303" decoding="async" loading="lazy" alt="CST Microwave Studio electric-field arrows at 10 GHz in the mode converter: a vertical field, strongest at the centre, across the rectangular input (left) and the TE11 pattern across the circular output (right).">
+    <img src="assets/sim/antenna-mode-converter-cst-efield-10ghz.jpg" width="1029" height="303" decoding="async" loading="lazy" alt="CST Microwave Studio electric-field arrows at 10 GHz in the mode converter: a vertical field, strongest at the center, across the rectangular input (left) and the TE11 pattern across the circular output (right).">
     <figcaption>CST Microwave Studio, 10 GHz: electric field at the rectangular input (left, z = 0)
       and at the circular output (right, z = 150 mm). © 2025 IEEE. Reprinted from N. Balal,
       A. Michael, PIERS-Fall 2025,
       <a href="https://doi.org/10.23919/PIERS-Fall62445.2025.11394043">doi:10.23919/PIERS-Fall62445.2025.11394043</a>.</figcaption>
   </figure>
 
-  <h2 id="measurements">Measurements in the anechoic chamber</h2>
+  <h2 id="measurements">Antenna measurements</h2>
   <p>The lab has an anechoic chamber, a vector network analyzer and an XYZ scanning system. I
     measure S-parameters and radiation patterns and compare them with the simulation of the same
     structure. The XYZ system also maps the field near an antenna, for example the power along the
@@ -149,16 +153,16 @@
 
   <figure>
     <img src="assets/photos/antenna-xyz-scanning-system.jpg" width="1400" height="1050" decoding="async" loading="lazy" alt="The lab's XYZ scanning system: a motorized three-axis gantry on a table, facing the yellow 3D-printed horn on a tripod.">
-    <figcaption>The XYZ scanning system, set up for the axial power measurement of the lens horn.
+    <figcaption>The XYZ scanning system facing the printed horn, shown without the lens.
       From: <a href="https://doi.org/10.3390/electronics14163191">A. Michael, N. Balal, Electronics 14, 3191 (2025)</a>, CC BY 4.0.</figcaption>
   </figure>
 
   <h2>What the antenna models calculate</h2>
   <p>The full-wave model yields the reflection coefficient (return loss, S-parameters), near- and
     far-field radiation patterns, gain, aperture efficiency and bandwidth. This supports horn and UWB
-    antennas, waveguide-to-radiator transitions and rectangular-to-circular mode converters,
-    including <strong>3-D-printed</strong> millimeter-wave hardware: I have designed and
-    <em>experimentally validated</em> Ka-band horn antennas and X-band mode converters.</p>
+    antennas, waveguide-to-radiator transitions and rectangular-to-circular mode converters.
+    3D-printed Ka-band horns were measured at 30 GHz against a commercial
+    standard-gain horn (PIERS-Spring 2025).</p>
 
   <div class="tags"><span class="tag">Horn antennas</span><span class="tag">UWB</span>
     <span class="tag">mmWave</span><span class="tag">Waveguide mode converter</span>
@@ -174,12 +178,16 @@
     <li>Michael A, <strong>Balal N</strong>. 3D-Printed Circular Horn Antenna with Dielectric Lens for
       Focused RF Energy Delivery. <em>Electronics</em> 14, 3191 (2025).
       <a href="https://doi.org/10.3390/electronics14163191">doi:10.3390/electronics14163191</a></li>
+    <li><strong>Balal N</strong>, Shlomo H, Balal Y. Design and Manufacturing of Ka-Band Horn Antennas Using 3D Printing:
+      An Expanded Study with Enhanced Comparative Analysis. <em>2025 Photonics &amp; Electromagnetics
+      Research Symposium, Spring (PIERS-Spring)</em>, pp. 1–5 (2025).
+      <a href="https://doi.org/10.1109/PIERS-Spring66516.2025.11276221" style="white-space:normal">doi:10.1109/PIERS-Spring66516.2025.11276221</a></li>
   </ul>
 
   <section class="capabilities" aria-labelledby="antenna-capabilities">
     <h2 id="antenna-capabilities">Design and measurement methods</h2>
     <ul class="capability-list">
-      <li>Full-wave electromagnetic modelling</li>
+      <li>Full-wave electromagnetic modeling</li>
       <li>Horn, UWB, and millimeter-wave antenna design</li>
       <li>Waveguide transitions and mode converters</li>
       <li>S-parameter, near-field, and far-field analysis</li>
@@ -196,7 +204,7 @@
 
 <footer><div class="wrap">© <span id="y">2026</span> Dr. Nezah Balal ·
   <a href="https://orcid.org/0000-0003-4382-4053">ORCID</a> · Antennas, RF &amp; full-wave simulation.
- · Updated 12 November 2026 · <a href="privacy.html">Privacy</a></div></footer>
+ · Updated 30 December 2026 · <a href="privacy.html">Privacy</a></div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->
 <script>document.addEventListener("DOMContentLoaded",function(){var vs=document.querySelectorAll("video[data-lazy]");if(!("IntersectionObserver" in window)){vs.forEach(function(v){v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load()});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var v=e.target;v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load();var p=v.play();if(p)p.catch(function(){});io.unobserve(v)}})},{rootMargin:"300px"});vs.forEach(function(v){io.observe(v)})});</script>

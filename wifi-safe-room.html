@@ -26,14 +26,13 @@
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/wifi-safe-room.html">
 <link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TechArticle","headline":"Wi-Fi in a safe room: door open versus door closed, a COMSOL simulation of an apartment","description":"Electromagnetic simulation of 2.44 GHz Wi-Fi in an apartment with a reinforced-concrete safe room (mamad), door open and door closed, with building materials from ITU-R P.2040-4.","about":["indoor radio propagation","Wi-Fi","reinforced concrete","electromagnetic simulation","COMSOL Multiphysics"],"author":{"@id":"https://nezahb-max.github.io/#person"},"inLanguage":"en","datePublished":"2026-10-02","dateModified":"2026-11-12","url":"https://nezahb-max.github.io/wifi-safe-room.html","mainEntityOfPage":"https://nezahb-max.github.io/wifi-safe-room.html","citation":["https://www.itu.int/rec/R-REC-P.2040/en"],"image":[{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-apartment-safe-room-comsol.gif","caption":"2.44 GHz Wi-Fi wavefronts in an apartment with a safe room, door open, COMSOL simulation"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-apartment-field-db-door-closed-vs-open.jpg","caption":"Field level in the apartment with the safe-room door closed and open: the safe room averages 34 dB and 14 dB below the reference"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-apartment-floorplan-materials.png","caption":"Model floor plan by material, with the safe-room door and rebar"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-safe-room-mesh-rebar-comsol.png","caption":"COMSOL mesh at the safe-room corner, refined around each rebar"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-safe-room-entrance-ez-comsol.gif","caption":"Instantaneous electric field at the safe-room entrance, door open, animation exported from COMSOL"}]}
+{"@context":"https://schema.org","@type":"TechArticle","headline":"Wi-Fi in a safe room: door open versus door closed, a COMSOL simulation of an apartment","description":"Electromagnetic simulation of 2.44 GHz Wi-Fi in an apartment with a reinforced-concrete safe room (mamad), door open and door closed, with building materials from ITU-R P.2040-4.","about":["indoor radio propagation","Wi-Fi","reinforced concrete","electromagnetic simulation","COMSOL Multiphysics"],"author":{"@id":"https://nezahb-max.github.io/#person"},"inLanguage":"en","datePublished":"2026-10-02","dateModified":"2026-12-30","url":"https://nezahb-max.github.io/wifi-safe-room.html","mainEntityOfPage":"https://nezahb-max.github.io/wifi-safe-room.html","citation":["https://www.itu.int/rec/R-REC-P.2040/en"],"image":[{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-apartment-safe-room-comsol.gif","caption":"2.44 GHz Wi-Fi wavefronts in an apartment with a safe room, door open, COMSOL simulation"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-apartment-field-db-door-closed-vs-open.jpg","caption":"Field level in the apartment with the safe-room door closed and open: the safe room averages 34 dB and 14 dB below the reference"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-apartment-floorplan-materials.png","caption":"Model floor plan by material, with the safe-room door and rebar"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-safe-room-mesh-rebar-comsol.png","caption":"COMSOL mesh at the safe-room corner, refined around each rebar"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-safe-room-entrance-ez-comsol.gif","caption":"Instantaneous electric field at the safe-room entrance, door open, animation exported from COMSOL"}]}
 </script>
 </head>
 <body>
 <header><div class="wrap"><nav>
   <a class="home" href="index.html">Dr. Nezah Balal</a>
   <a href="accelerators.html">Accelerators</a><a href="magnetics.html">Applied Magnetism</a>
-  <a href="particle-dynamics.html">Particle Dynamics</a>
   <a href="antennas.html">Antennas</a><a href="radar.html">Radar</a>
   <a href="simulations.html">Simulations</a>
   <a href="he/wifi-mamad.html" lang="he">עברית</a>
@@ -57,12 +56,12 @@
   <h2>Apartment layout and materials</h2>
   <div class="grid">
     <figure>
-      <img src="assets/sim/wifi-apartment-floorplan-materials.png" width="1400" height="1003" decoding="async" loading="lazy" alt="Model floor plan coloured by material: living room with the access point, kitchen, two bedrooms, corridor and a reinforced-concrete safe room with rebar, blast door and steel shutter.">
+      <img src="assets/sim/wifi-apartment-floorplan-materials.png" width="1400" height="1003" decoding="async" loading="lazy" alt="Model floor plan colored by material: living room with the access point, kitchen, two bedrooms, corridor and a reinforced-concrete safe room with rebar, blast door and steel shutter.">
       <figcaption>Floor plan by material. Inset: safe-room door, rebar and wall layers.</figcaption>
     </figure>
     <figure>
-      <img src="assets/sim/wifi-apartment-permittivity-map-comsol.png" width="1400" height="1138" decoding="async" loading="lazy" alt="The same apartment inside COMSOL, coloured by relative permittivity: concrete walls in a light colour and rebar as dots inside the safe-room walls.">
-      <figcaption>The same geometry in COMSOL, coloured by relative permittivity. Metal parts are perfect
+      <img src="assets/sim/wifi-apartment-permittivity-map-comsol.png" width="1400" height="1138" decoding="async" loading="lazy" alt="The same apartment inside COMSOL, colored by relative permittivity: concrete walls in a light color and rebar as dots inside the safe-room walls.">
+      <figcaption>The same geometry in COMSOL, colored by relative permittivity. Metal parts are perfect
         conductors and appear blank.</figcaption>
     </figure>
   </div>
@@ -96,7 +95,7 @@
   <figure>
     <img src="assets/sim/wifi-apartment-field-db-door-closed-vs-open.jpg" width="1400" height="620" decoding="async" loading="lazy" alt="Field-level maps of the apartment for both door states. With the door closed the safe room is dark, 34 dB below the reference. With the door open a beam enters through the doorway and the safe room averages 14 dB below the reference.">
     <figcaption>Field level in dB relative to the mean |E|² on a 1 m circle around the access point, on the same
-      colour scale in both maps. The number in the safe room is the room average.</figcaption>
+      color scale in both maps. The number in the safe room is the room average.</figcaption>
   </figure>
 
   <div class="grid">
@@ -128,16 +127,14 @@
   </figure>
   <p>The model is a 2D horizontal cross-section: walls, doors and rebar are infinitely tall, the access point is a
     line source, and there are no paths through the floor or ceiling. The blast door is a seamless steel sheet
-    with no gaps around the frame. Absolute levels and room-to-room differences are therefore estimates of the 2D
-    model, while the shadowing, the loss through walls and door, and the transmission through openings are the
-    physically meaningful part.</p>
+    with no gaps around the frame. The levels quoted on this page are those of the 2D model.</p>
 
   <p class="back"><a href="simulations.html">← All simulations</a> · <a href="index.html">All research projects</a></p>
 </main>
 
 <footer><div class="wrap">© <span id="y">2026</span> Dr. Nezah Balal ·
   <a href="https://orcid.org/0000-0003-4382-4053">ORCID</a> · Wi-Fi in a safe room, COMSOL simulation.
- · Updated 12 November 2026 · <a href="privacy.html">Privacy</a></div></footer>
+ · Updated 30 December 2026 · <a href="privacy.html">Privacy</a></div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->
 <script>document.addEventListener("DOMContentLoaded",function(){var vs=document.querySelectorAll("video[data-lazy]");if(!("IntersectionObserver" in window)){vs.forEach(function(v){v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load()});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var v=e.target;v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load();var p=v.play();if(p)p.catch(function(){});io.unobserve(v)}})},{rootMargin:"300px"});vs.forEach(function(v){io.observe(v)})});</script>
