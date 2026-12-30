@@ -11,8 +11,8 @@
 <meta property="og:title" content="חישוב שטח חתך מכ״ם של להב רחפן ב־COMSOL">
 <meta property="og:description" content="מדריך בעברית לחישוב RCS ב־10 GHz. השוואה בין לוח מתכת ללהב טרפזי, סריקת זוויות ותוצאות להורדה.">
 <meta property="og:url" content="https://nezahb-max.github.io/he/comsol-rcs-drone-blade.html">
-<meta property="og:image" content="https://nezahb-max.github.io/assets/rcs-vs-angle-94ghz-poster.jpg">
-<meta property="og:image:alt" content="להב מסתובב ולצדו גרף של שטח חתך המכ״ם כתלות בזווית הסיבוב">
+<meta property="og:image" content="https://nezahb-max.github.io/assets/comsol-rcs/plate-field.png">
+<meta property="og:image:alt" content="השדה המפוזר סביב לוח מתכת ב־10 GHz, תוצאת COMSOL">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="author" content="ד״ר נצח בלל">
 <meta name="theme-color" content="#0a5c8a">
@@ -21,9 +21,8 @@
 <script defer src="../assets/site.js"></script>
 <link rel="stylesheet" href="../assets/comsol-course.css">
 <link rel="stylesheet" href="../assets/comsol-rcs.css">
-<script defer src="../assets/rcs-motion.js"></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TechArticle","headline":"חישוב שטח חתך מכ״ם של להב רחפן ב־COMSOL","inLanguage":"he","datePublished":"2026-11-11","dateModified":"2026-11-12","mainEntityOfPage":"https://nezahb-max.github.io/he/comsol-rcs-drone-blade.html","author":{"@type":"Person","name":"Nezah Balal","url":"https://nezahb-max.github.io/he/"},"image":"https://nezahb-max.github.io/assets/rcs-vs-angle-94ghz-poster.jpg"}
+{"@context":"https://schema.org","@type":"TechArticle","headline":"חישוב שטח חתך מכ״ם של להב רחפן ב־COMSOL","inLanguage":"he","datePublished":"2026-11-11","dateModified":"2026-12-30","mainEntityOfPage":"https://nezahb-max.github.io/he/comsol-rcs-drone-blade.html","author":{"@type":"Person","name":"Nezah Balal","url":"https://nezahb-max.github.io/he/"},"image":"https://nezahb-max.github.io/assets/comsol-rcs/plate-field.png"}
 </script>
 </head>
 <body class="comsol-course rcs-guide">
@@ -58,16 +57,9 @@
     <a href="#basics">מהו RCS</a>
     <a href="#steps">בניית המודל</a>
     <a href="#results">תוצאות</a>
-    <a href="#blade-rotation">להב מסתובב</a>
     <a href="#blade-section">השדה סביב הלהב</a>
     <a href="#downloads">תוצאות להורדה</a>
   </nav>
-
-  <figure class="rcs-animation rcs-motion">
-    <img src="../assets/rcs-vs-angle-94ghz-poster.jpg" data-gif="../assets/rcs-vs-angle-94ghz.gif" width="1210" height="528" decoding="async" fetchpriority="high" alt="להב מסתובב ולצדו גרף של ההחזרה למכ״ם. הסמן בגרף נע עם זווית הלהב.">
-    <button type="button" hidden>הפעלת האנימציה</button>
-    <figcaption>הדגמה נפרדת ב־<bdi dir="ltr">94&nbsp;GHz</bdi>: החזר מלהב מסתובב לפי מודל של אופטיקה פיזיקלית. התוצאה מוצגת ביחס לשיא הסריקה. <a href="#blade-rotation">על החישוב</a></figcaption>
-  </figure>
 
   <section id="basics" aria-labelledby="basics-title">
     <h2 id="basics-title">שטח חתך מכ״ם מונוסטטי</h2>
@@ -154,17 +146,9 @@ Ebz = 0</code></pre>
     <p><strong>תרגיל להמשך:</strong> חשבו שוב ב־<bdi dir="ltr">10°</bdi>, הפעם עם קיטוב במישור הפגיעה: הכפילו את גורם המופע ב־<bdi dir="ltr">E0*(cos(alpha),0,sin(alpha))</bdi>. בדקו אם ההחזר משתנה גם כשהזווית נשארת קבועה.</p>
   </section>
 
-  <section id="blade-rotation" aria-labelledby="rotation-title">
-    <h2 id="rotation-title">להב מסתובב ב־94 GHz</h2>
-    <p>באנימציה שבראש הדף, להב יחיד מסתובב סיבוב שלם סביב ציר הרוטור והמכ״ם נמצא בזווית הגבהה של <bdi dir="ltr">25°</bdi> מעל מישור הסיבוב. החישוב ב־<bdi dir="ltr">94&nbsp;GHz</bdi> משתמש בקירוב אופטיקה פיזיקלית ללהב מוליך מושלם. מחשבים את התרומה של כל משולש שפונה למכ״ם תוך התחשבות בשינוי המופע על פני המשולש, ומחברים את התרומות לפני חישוב ההספק.</p>
-    <p>בתרגיל ה־COMSOL הזווית נמדדת מהניצב לפאה; באנימציה היא מתארת סיבוב סביב הציר. בציר האנכי של האנימציה <bdi dir="ltr">0&nbsp;dB</bdi> הוא שיא הסריקה; קובץ ה־CSV מציג ערכים מוחלטים ב־<bdi dir="ltr">dBsm</bdi>. גם התדר והגאומטריה שונים, ולכן לא מצפים שהשיאים בשני הגרפים יופיעו באותן זוויות. ההדגמה מחשבת את עוצמת ההחזרה, ואינה ספקטרוגרמה של מיקרו־דופלר.</p>
-    <p>בסריקה במרווחים של מעלה אחת התקבל שיא של <bdi dir="ltr">−37.6 dBsm</bdi> בזווית סיבוב של <bdi dir="ltr">267°</bdi>. זהו חישוב בקירוב, שבו עקיפה בשפות הלהב והחזרות מרובות אינן נכללות.</p>
-    <p><a href="videos/rotating-blade-rcs-94ghz.html">לצפייה בהדגמה המלאה של הלהב ב־94 GHz</a></p>
-  </section>
-
   <section id="blade-section" aria-labelledby="blade-section-title">
     <h2 id="blade-section-title">השדה החשמלי סביב חתך הלהב</h2>
-    <p>באיור גל מישורי בתדר <bdi dir="ltr">94&nbsp;GHz</bdi> פוגע בחתך הלהב, שמופיע בלבן במרכז. הצבעים מציינים את החלק הממשי של רכיב השדה החשמלי <bdi dir="ltr">E<sub>z</sub></bdi>, והטבעת החיצונית היא שכבה בולעת <bdi dir="ltr">(PML)</bdi>.</p>
+    <p>האיור הבא לקוח ממודל נפרד, חתך דו־ממדי של להב בתדר <bdi dir="ltr">94&nbsp;GHz</bdi>. גל מישורי פוגע בחתך, שמופיע בלבן במרכז. הצבעים מציינים את החלק הממשי של רכיב השדה החשמלי <bdi dir="ltr">E<sub>z</sub></bdi>, והטבעת החיצונית היא שכבה בולעת <bdi dir="ltr">(PML)</bdi>.</p>
     <div class="rcs-figpair rcs-blade-visuals">
       <figure>
         <img src="../assets/comsol-rcs/blade-section-field-94ghz.png" width="1600" height="1200" loading="lazy" decoding="async" alt="תוצאת COMSOL עם פסים אדומים וכחולים של השדה החשמלי סביב חתך להב לבן, וסרגל צבעים לצד התמונה.">
@@ -172,7 +156,7 @@ Ebz = 0</code></pre>
       </figure>
       <figure>
         <img src="../assets/comsol-rcs/radar-lab-setup-94ghz.jpg" width="1460" height="620" loading="lazy" decoding="async" alt="מכ״ם מעבדתי עם אנטנת שופר שמכוונת אל רוטור דו־להבי.">
-        <figcaption><strong>איור 6.</strong> צילום מעבדה. אנטנת השופר של מכ״ם <bdi dir="ltr">94&nbsp;GHz</bdi> מכוונת אל הרוטור.</figcaption>
+        <figcaption><strong>איור 6.</strong> צילום מעבדה. אנטנת השופר של מכ״ם <bdi dir="ltr">94&nbsp;GHz</bdi> מכוונת אל רוטור דו־להבי.</figcaption>
       </figure>
     </div>
     <p>מודל חתך דו־ממדי נותן רוחב פיזור, שנמדד ביחידות אורך. בתרגיל התלת־ממדי שלמעלה מחשבים את שטח חתך המכ״ם, שנמדד ביחידות שטח.</p>
@@ -181,8 +165,8 @@ Ebz = 0</code></pre>
   <section id="downloads" aria-labelledby="downloads-title">
     <h2 id="downloads-title">תוצאות להורדה</h2>
     <ul class="rcs-files">
-      <li><a href="../assets/downloads/comsol-rcs-10ghz.csv" download>תוצאות הסריקה ב־10 GHz</a> <span class="rcs-file-type" lang="en">CSV</span><p>זווית הפגיעה, מספר האלמנטים ושטח חתך המכ״ם. העמודה <code dir="ltr">case</code> מסמנת רשת בסיס (<bdi dir="ltr">base</bdi>), רשת צפופה (<bdi dir="ltr">fine</bdi>) או תחום אוויר גדול יותר (<bdi dir="ltr">larger</bdi>).</p></li>
-      <li><a href="../assets/downloads/blade-rcs-94ghz-po.csv" download>נתוני הלהב המסתובב ב־94 GHz</a> <span class="rcs-file-type" lang="en">CSV</span><p>סיבוב מלא בדגימה של מעלה אחת, כשהמכ״ם נמצא <bdi dir="ltr">25°</bdi> מעל מישור הסיבוב.</p></li>
+      <li><a href="../assets/downloads/comsol-rcs-10ghz.csv" download>תוצאות הסריקה ב־<bdi dir="ltr">10&nbsp;GHz</bdi></a> <bdi class="rcs-file-type" lang="en">CSV</bdi><p>זווית הפגיעה, מספר האלמנטים ושטח חתך המכ״ם. העמודה <code dir="ltr">case</code> מסמנת רשת בסיס (<bdi dir="ltr">base</bdi>), רשת צפופה (<bdi dir="ltr">fine</bdi>) או תחום אוויר גדול יותר (<bdi dir="ltr">larger</bdi>).</p></li>
+      <li><a href="../assets/downloads/blade-rcs-94ghz-po.csv" download>נתוני להב מסתובב ב־<bdi dir="ltr">94&nbsp;GHz</bdi></a> <bdi class="rcs-file-type" lang="en">CSV</bdi><p>חישוב נפרד באופטיקה פיזיקלית ללהב מוליך מושלם, בגאומטריה שונה מזו שבתרגיל: סיבוב מלא בדגימה של מעלה אחת, כשהמכ״ם נמצא <bdi dir="ltr">25°</bdi> מעל מישור הסיבוב. הערכים ב־<bdi dir="ltr">dBsm</bdi>. אנימציה של החישוב מוצגת ב<a href="radar.html#rcs">דף המכ״ם</a>.</p></li>
     </ul>
   </section>
 

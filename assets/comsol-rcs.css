@@ -50,42 +50,6 @@
   text-underline-offset: .18em;
 }
 
-.rcs-guide .rcs-animation {
-  margin: 21px 0 32px;
-  display: grid;
-  grid-template-columns: 1fr auto;
-  grid-template-areas: "visual visual" "caption toggle";
-  align-items: baseline;
-  column-gap: 12px;
-}
-
-.rcs-guide .rcs-animation img { grid-area: visual; }
-.rcs-guide .rcs-animation figcaption { grid-area: caption; }
-.rcs-guide .rcs-animation button { grid-area: toggle; }
-
-.rcs-motion img {
-  aspect-ratio: 1210 / 528;
-  object-fit: contain;
-  background: #fff;
-}
-
-.rcs-motion button {
-  padding: 2px 0;
-  border: 0;
-  background: transparent;
-  color: var(--acc);
-  font: inherit;
-  font-size: 13px;
-  text-decoration: underline;
-  text-underline-offset: .18em;
-  cursor: pointer;
-}
-
-.rcs-motion button:focus-visible {
-  outline: 2px solid var(--acc2);
-  outline-offset: 4px;
-}
-
 .rcs-guide main section {
   margin: 38px 0;
   padding-block-start: 19px;
@@ -265,15 +229,6 @@
   .rcs-guide .rcs-figpair {
     grid-template-columns: 1fr;
     gap: 12px;
-  }
+}
 
-  .rcs-guide .rcs-animation {
-    grid-template-columns: 1fr;
-    grid-template-areas: "visual" "caption" "toggle";
-    justify-items: start;
-  }
-
-  .rcs-guide .rcs-animation button {
-    margin-block-start: 4px;
-  }
 }

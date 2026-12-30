@@ -62,7 +62,7 @@
       <p>The same core sensor and processing chain addresses a range of published and ongoing
         remote-sensing problems:</p>
       <ul>
-        <li><strong>Target classification &amp; low-RCS detection:</strong> micro-Doppler signatures and
+        <li><strong>Target classification:</strong> micro-Doppler signatures and
           machine learning tell walking people, crawling people and dogs apart (<em>Remote Sensing</em> 2023).
           Quadcopter detection was studied in simulation (<em>Sensors</em> 2026).</li>
         <li><strong>Remote metrology:</strong> velocity-independent vehicle-height estimation from the
@@ -136,10 +136,9 @@
 
   <figure>
     <video data-narrow="assets/rcs-vs-angle-94ghz-narrow" data-narrow-size="670 928" class="sim" controls preload="none" muted loop playsinline poster="assets/rcs-vs-angle-94ghz-poster.jpg" width="1210" height="528" aria-label="Monostatic radar cross-section (RCS) versus rotation angle of a rotating blade at 94 GHz, computed with a physical-optics model."><source src="assets/rcs-vs-angle-94ghz.mp4" type="video/mp4"></video>
-    <figcaption>Monostatic RCS versus aspect angle for a rotating blade at 94 GHz (physical optics):
-      the angular signature that underlies micro-Doppler classification of rotating targets.</figcaption>
+    <figcaption>Monostatic RCS versus rotation angle for a blade at 94 GHz, relative to the peak.
+      Physical-optics calculation for a perfectly conducting blade, with the radar 25° above the plane of rotation.</figcaption>
   </figure>
-  <p><a href="videos/rotating-blade-rcs-94ghz.html">More about the rotating-blade model →</a></p>
 
   <h2 id="micro-doppler">Simulating a quadcopter’s micro-Doppler at 94 GHz</h2>
   <p>Each rotor blade moves toward and away from the radar as it turns, so the echo carries Doppler
@@ -228,17 +227,6 @@
       Limb Movements and Height Estimation Using Micro-Doppler Millimeter-Wave Radar. <em>Sensors</em> 20, 4660 (2020).
       <a href="https://doi.org/10.3390/s20174660">doi:10.3390/s20174660</a></li>
   </ul>
-
-  <section class="capabilities" aria-labelledby="radar-capabilities">
-    <h2 id="radar-capabilities">Radar modeling and signal processing</h2>
-    <ul class="capability-list">
-      <li>Radar signal processing and micro-Doppler analysis</li>
-      <li>Target classification and performance evaluation</li>
-      <li>Radar cross-section and scattering simulation</li>
-      <li>MATLAB algorithm development and experimental-data analysis</li>
-      <li>Laboratory measurements at 94 GHz with an optical reference</li>
-    </ul>
-  </section>
 
   <div class="inquiry">
     <p>Technical questions and research collaboration: <a href="mailto:nezahb@ariel.ac.il">nezahb@ariel.ac.il</a></p>
