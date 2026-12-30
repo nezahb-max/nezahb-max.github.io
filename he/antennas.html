@@ -26,21 +26,24 @@
 <meta name="theme-color" content="#0a5c8a">
 <meta name="author" content="ד&quot;ר נצח בלל (Dr. Nezah Balal)">
 <link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/site.js"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"תכנון אנטנות וסימולציה אלקטרומגנטית: שופר עם עדשה, ויוואלדי אנטיפודלית וממיר אופנים בגלבו","about":["תכנון אנטנות","אנטנת שופר","עדשה דיאלקטרית","אנטנת ויוואלדי","אנטנות רחבות סרט","ממיר אופנים בגלבו","מדידת אנטנות","סימולציה אלקטרומגנטית","COMSOL","CST"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"url":"https://nezahb-max.github.io/he/antennas.html","mainEntityOfPage":"https://nezahb-max.github.io/he/antennas.html","image":"https://nezahb-max.github.io/assets/sim/antenna-lens-horn-field-3d-comsol.png","inLanguage":"he","dateModified":"2026-12-30","citation":["https://doi.org/10.3390/electronics14163191","https://doi.org/10.23919/PIERS-Fall62445.2025.11394043"]}
 </script>
 </head>
 <body>
-<header><div class="wrap"><nav>
+<header><div class="wrap"><nav aria-label="ניווט ראשי">
   <a class="home" href="index.html">ד״ר נצח בלל</a>
-  <a href="accelerators.html">מאיצים</a>
-  <a href="radiation-sources.html">קליסטרון</a>
-  <a href="magnetics.html">מגנטיות יישומית</a>
-  <a href="antennas.html">אנטנות</a>
-  <a href="radar.html">מכ״ם</a>
-  <a href="simulations.html">סימולציות</a>
-  <a href="comsol-intro.html">קורס COMSOL</a>
-  <a href="../antennas.html" lang="en">English</a>
+  <div class="links">
+    <a href="accelerators.html">מאיצים</a>
+    <a href="radiation-sources.html">מקורות קרינה</a>
+    <a href="magnetics.html">מגנטיות יישומית</a>
+    <a aria-current="page" href="antennas.html">אנטנות</a>
+    <a href="radar.html">מכ״ם</a>
+    <a href="simulations.html">סימולציות</a>
+    <a href="comsol-intro.html">קורס COMSOL</a>
+  </div>
+  <a class="lang" href="../antennas.html" lang="en">English</a>
 </nav></div></header>
 
 <main class="wrap">
@@ -52,17 +55,17 @@
 
   <figure>
     <img src="../assets/photos/printed-horn-antennas-five-bands.jpg" width="1600" height="815" decoding="async" alt="חמש אנטנות שופר כחולות מודפסות בתלת־ממד, מסודרות לפי גודל, עם מתאם גלבו ומחבר SMA בבסיס כל אחת.">
-    <figcaption>אנטנות שופר שתוכננו והודפסו במעבדה לחמישה תחומי תדר, מ־<bdi dir="ltr">4.9</bdi> עד <bdi dir="ltr">15 GHz</bdi>. מימין לשמאל: WR-159, ‏WR-137, ‏WR-112, ‏WR-90 ו־WR-75. צילום: נריה בירנבאום.</figcaption>
+    <figcaption>אנטנות שופר שתוכננו והודפסו במעבדה לחמישה תחומי תדר, מ־<bdi dir="ltr">4.9</bdi> עד <bdi dir="ltr">15&nbsp;GHz</bdi>. מימין לשמאל: WR-159, ‏WR-137, ‏WR-112, ‏WR-90 ו־WR-75. צילום: נריה בירנבאום.</figcaption>
   </figure>
 
-  <h2 id="lens-horn">אנטנת שופר מודפסת עם עדשת מיקוד ב־10 גיגה־הרץ</h2>
+  <h2 id="lens-horn">אנטנת שופר מודפסת עם עדשת מיקוד ב־<bdi dir="ltr">10&nbsp;GHz</bdi></h2>
   <p>האלומה של אנטנת שופר קונית מתרחבת מרגע שהגל יוצא מהפתח. עדשה דו־קמורה מ‑PTFE בפתח
     השופר הופכת את חזית הגל המתבדרת לחזית מתכנסת, וההספק מתרכז בכתם במרחק כ־100 מ״מ מעבר לפתח השופר.
-    השופר הודפס בהדפסת תלת־ממד ומצופה במתכת, והעדשה עובדה מ‑PTFE (פרמיטיביות יחסית 2.2).</p>
+    השופר הודפס ב־ABS וצופה בצבע מוליך על בסיס נחושת. העדשה עובדה מ‑PTFE (פרמיטיביות יחסית 2.2).</p>
 
   <figure>
-    <video autoplay muted loop playsinline poster="../assets/sim/antenna-lens-horn-focusing-10ghz-comsol-poster.jpg" width="800" height="704" aria-label="אנימציית COMSOL ב‑10 גיגה־הרץ של השדה החשמלי באנטנת שופר קונית, לבדה (למעלה) ועם עדשת PTFE (למטה). עם העדשה חזית הגל מתכנסת למוקד כ־100 מ״מ מעבר לפתח."><source src="../assets/sim/antenna-lens-horn-focusing-10ghz-comsol.mp4" type="video/mp4"></video>
-    <figcaption>COMSOL, ‏10 גיגה־הרץ: רכיב השדה E<sub>x</sub> לאורך מחזור פאזה אחד, בשופר לבדו (למעלה)
+    <video class="sim" controls preload="none" muted loop playsinline poster="../assets/sim/antenna-lens-horn-focusing-10ghz-comsol-poster.jpg" width="800" height="704" aria-label="אנימציית COMSOL ב‑10 גיגה־הרץ של השדה החשמלי באנטנת שופר קונית, לבדה (למעלה) ועם עדשת PTFE (למטה). עם העדשה חזית הגל מתכנסת למוקד כ־100 מ״מ מעבר לפתח."><source src="../assets/sim/antenna-lens-horn-focusing-10ghz-comsol.mp4" type="video/mp4"></video>
+    <figcaption>COMSOL, ‏<bdi dir="ltr">10&nbsp;GHz</bdi>: רכיב השדה E<sub>x</sub> לאורך מחזור פאזה אחד, בשופר לבדו (למעלה)
       ובשופר עם העדשה (למטה). המשולשים מסמנים את המוקד.</figcaption>
   </figure>
 
@@ -79,18 +82,18 @@
   </div>
 
   <p>במודל ההספק על הציר מגיע לשיא 101.5 מ״מ מעבר לפתח השופר. רוחב הכתם בחצי הספק הוא כ־27 מ״מ
-    (0.9 אורך גל), לעומת 138 מ״מ בשופר ללא עדשה באותו מרחק. במדידה ההספק על הציר מגיע לשיא
-    במרחק <bdi dir="ltr">95 ± 5</bdi> מ״מ מהפתח. המודל דו־ממדי וסימטרי סביב הציר, הדפנות בו מוליכות אידאליות והעדשה ללא הפסדים.</p>
+    (0.9 אורך גל), לעומת 138 מ״מ בשופר ללא עדשה באותו מרחק. לפי המדידה שפורסמה, בצעדים של 5 מ״מ, המוקד
+    נמצא במרחק <bdi dir="ltr">95 ± 5</bdi> מ״מ מהפתח. עם העדשה נמדד ב־<bdi dir="ltr">10&nbsp;GHz</bdi> ערך <bdi>|S<sub>11</sub>|</bdi> נמוך מ־<bdi dir="ltr">−15&nbsp;dB</bdi>. המודל דו־ממדי וסימטרי סביב הציר, הדפנות בו מוליכות אידאליות והעדשה ללא הפסדים.</p>
 
   <figure>
     <img src="../assets/photos/antenna-lens-horn-pattern-sim-vs-measured-published.jpg" width="794" height="567" decoding="async" loading="lazy" alt="תבנית קרינה מנורמלת של השופר המודפס בלי העדשה ב‑10 גיגה־הרץ, בין ‎−20° ל־20°: סימולציה (קו) ומדידה עם קווי שגיאה (נקודות).">
-    <figcaption>תבנית הקרינה של השופר המודפס בלי העדשה ב‑10 גיגה־הרץ: סימולציה מול מדידה.
+    <figcaption>תבנית הקרינה של השופר המודפס בלי העדשה ב‑<bdi dir="ltr">10&nbsp;GHz</bdi>: סימולציה מול מדידה.
       מתוך: <a href="https://doi.org/10.3390/electronics14163191">A. Michael, N. Balal, Electronics 14, 3191 (2025)</a>, CC BY 4.0.</figcaption>
   </figure>
 
   <figure>
     <img src="../assets/sim/antenna-horn-pattern-comsol-vs-cst.jpg" width="1400" height="771" decoding="async" loading="lazy" alt="תבנית השדה הרחוק של השופר ללא עדשה ב‑10 גיגה־הרץ, מחושבת ב‑COMSOL (נקודות כחולות) וב‑CST Studio Suite (קו אדום). שתי העקומות חופפות באונה הראשית.">
-    <figcaption>אותו שופר ללא העדשה, ממודל ב‑COMSOL (נקודות) וב‑CST Studio Suite (קו), ‏10 גיגה־הרץ.
+    <figcaption>אותו שופר ללא העדשה, ממודל ב‑COMSOL (נקודות) וב‑CST Studio Suite (קו), ‏<bdi dir="ltr">10&nbsp;GHz</bdi>.
       הציר האופקי: זווית ברדיאנים, כיוון הקרינה הראשי ב‑π/2. הציר האנכי: תבנית מנורמלת. שתי
       התוכנות נותנות אותה אונה ראשית ואותם מיקומי אונות צד. מתוך:
       <bdi><a href="https://doi.org/10.3390/electronics14163191">A. Michael, N. Balal, Electronics 14, 3191 (2025)</a>, CC BY 4.0</bdi></figcaption>
@@ -100,7 +103,7 @@
   <p>אנטנת ויוואלדי היא חריץ שמתרחב בצורה מעריכית לכיוון הקצה הפתוח. כל תדר מוקרן מהאזור
     שבו רוחב החריץ הוא כחצי אורך גל, ולכן אנטנה אחת מכסה תחום תדרים רחב. בגרסה האנטיפודלית
     שתי הזרועות מודפסות משני צדי הלוח ומוזנות מקו מיקרוסטריפ דרך הארקה מתחדדת. התכנון בנוי
-    על לוח Rogers RO4003C בגודל <bdi dir="ltr">60 × 70</bdi> מ״מ, עם פתח של 50 מ״מ, חצי אורך גל ב‑3 גיגה־הרץ.</p>
+    על לוח Rogers RO4003C בגודל <bdi dir="ltr">60 × 70</bdi> מ״מ, עם פתח של 50 מ״מ, חצי אורך גל ב‑<bdi dir="ltr">3&nbsp;GHz</bdi>.</p>
 
   <div class="grid">
     <figure>
@@ -108,40 +111,40 @@
       <figcaption>הגאומטריה ב‑COMSOL: נחושת עליונה (כתום), נחושת תחתונה (כחול), פורט 50 Ω (אדום).</figcaption>
     </figure>
     <figure>
-      <video data-lazy autoplay muted loop playsinline preload="none" poster="../assets/sim/antenna-vivaldi-pattern-3d-vs-frequency-poster.jpg" width="760" height="600" aria-label="אנימציה של תבנית ההגבר הממומש התלת־ממדית של אנטנת הוויוואלדי מ־3 עד 11 גיגה־הרץ בצעדים של 1 גיגה־הרץ. האלומה הראשית מכוונת לאורך הלוח, לכיוון הקצה הפתוח של החריץ."><source data-src="../assets/sim/antenna-vivaldi-pattern-3d-vs-frequency.mp4" type="video/mp4"></video>
-      <figcaption>תבנית ההגבר הממומש מ־3 עד 11 גיגה־הרץ, תמונה לכל גיגה־הרץ.</figcaption>
+      <video class="sim" controls preload="none" muted loop playsinline poster="../assets/sim/antenna-vivaldi-pattern-3d-vs-frequency-poster.jpg" width="760" height="600" aria-label="אנימציה של תבנית ההגבר הממומש התלת־ממדית של אנטנת הוויוואלדי מ־3 עד 11 גיגה־הרץ בצעדים של 1 גיגה־הרץ. האלומה הראשית מכוונת לאורך הלוח, לכיוון הקצה הפתוח של החריץ."><source src="../assets/sim/antenna-vivaldi-pattern-3d-vs-frequency.mp4" type="video/mp4"></video>
+      <figcaption>תבנית ההגבר הממומש מ־3 עד <bdi dir="ltr">11&nbsp;GHz</bdi>, תמונה לכל <bdi dir="ltr">1&nbsp;GHz</bdi>.</figcaption>
     </figure>
   </div>
 
   <figure>
     <img src="../assets/sim/antenna-vivaldi-s11-comsol.png" width="1140" height="630" decoding="async" loading="lazy" alt="מקדם ההחזרה המחושב של אנטנת הוויוואלדי מ־2 עד 12 גיגה־הרץ: מתחת ל־‎−10 dB מ־3.61 גיגה־הרץ ועד 12 גיגה־הרץ, למעט התחום 4.96 עד 5.64 גיגה־הרץ, עם נקודות בדיקה מרשת שנייה.">
-    <figcaption><bdi>|S<sub>11</sub>|</bdi> בפורט 50 Ω, בדגימה כל 0.5 גיגה־הרץ ובצעדים של 0.1 גיגה־הרץ ליד
+    <figcaption><bdi>|S<sub>11</sub>|</bdi> בפורט 50 Ω, בדגימה כל <bdi dir="ltr">0.5&nbsp;GHz</bdi> ובצעדים של <bdi dir="ltr">0.1&nbsp;GHz</bdi> ליד
       קצות התחום. ריבועים: רשת אלמנטים גסה יותר. הקצה התחתון של התחום זז ב־1% בין שתי הרשתות.</figcaption>
   </figure>
 
-  <p>בסימולציה <bdi>|S<sub>11</sub>|</bdi> נשאר ב־<bdi dir="ltr">−10 dB</bdi> או מתחת לו מכ־3.6 גיגה־הרץ ועד סוף הסריקה
-    ב־12 גיגה־הרץ, למעט תחום צר סביב 5 גיגה־הרץ שבו הוא עולה לכ־<bdi dir="ltr">−9 dB</bdi>. הקצה התחתון של
-    התחום גבוה ב־20% מ־3 גיגה־הרץ, התדר שנקבע מרוחב הפתח. ההגבר הממומש בכיוון הקרינה הראשי הוא כ־8.3 עד 9.1 dBi בין 6
-    ל־11 גיגה־הרץ. הנחושת ממודלת כמוליך אידאלי בעובי אפס וההזנה כפורט מרוכז ללא מחבר.</p>
+  <p>בסימולציה <bdi>|S<sub>11</sub>|</bdi> נשאר ב־<bdi dir="ltr">−10&nbsp;dB</bdi> או מתחת לו מכ־<bdi dir="ltr">3.6&nbsp;GHz</bdi> ועד סוף הסריקה
+    ב־<bdi dir="ltr">12&nbsp;GHz</bdi>, למעט תחום צר סביב <bdi dir="ltr">5&nbsp;GHz</bdi> שבו הוא עולה לכ־<bdi dir="ltr">−9&nbsp;dB</bdi>. הקצה התחתון של
+    התחום גבוה ב־20% מ־<bdi dir="ltr">3&nbsp;GHz</bdi>, התדר שנקבע מרוחב הפתח. ההגבר הממומש בכיוון הקרינה הראשי הוא כ־8.3 עד 9.1 dBi בין 6
+    ל־<bdi dir="ltr">11&nbsp;GHz</bdi>. הנחושת ממודלת כמוליך אידאלי בעובי אפס וההזנה כפורט מרוכז ללא מחבר.</p>
 
   <figure>
-    <div class="wide"><img src="../assets/sim/antenna-vivaldi-efield-board-3-6-10ghz.png" width="1400" height="471" decoding="async" loading="lazy" alt="עוצמת השדה החשמלי המנורמלת במישור הלוח של אנטנת הוויוואלדי ב־3, ‏6 ו־10 גיגה־הרץ, עם קווי המתאר של שתי זרועות הנחושת."></div>
-    <figcaption><bdi>|E|</bdi> במישור הלוח ב־3, ‏6 ו־10 גיגה־הרץ (dB, מנורמל), עם קווי המתאר של שכבת הנחושת
+    <picture><source media="(max-width:600px)" srcset="../assets/sim/antenna-vivaldi-efield-board-3-6-10ghz-narrow.png" width="620" height="1260"><img src="../assets/sim/antenna-vivaldi-efield-board-3-6-10ghz.png" width="1400" height="471" decoding="async" loading="lazy" alt="עוצמת השדה החשמלי המנורמלת במישור הלוח של אנטנת הוויוואלדי ב־3, ‏6 ו־10 גיגה־הרץ, עם קווי המתאר של שתי זרועות הנחושת."></picture>
+    <figcaption><bdi>|E|</bdi> במישור הלוח ב־3, ‏6 ו־<bdi dir="ltr">10&nbsp;GHz</bdi> (dB, מנורמל), עם קווי המתאר של שכבת הנחושת
       העליונה (קו רציף) והתחתונה (קו מקווקו).</figcaption>
   </figure>
 
   <h2 id="mode-converter">ממיר אופנים מודפס מגלבו מלבני לגלבו עגול</h2>
   <p>בגלבו מלבני מתקדם האופן TE<sub>10</sub>, ואנטנת שופר עגולה מוזנת באופן TE<sub>11</sub>. הממיר
     משנה את החתך לאורך 150 מ״מ, מגלבו מלבני תקני בתחום X ‏(<bdi dir="ltr">22.86 × 10.16</bdi> מ״מ) לגלבו עגול ברדיוס
-    11.9 מ״מ. שני אבות טיפוס, אחד בהדפסת פלסטיק ואחד בהדפסת מתכת, נמדדו בנתח רשתות וקטורי
-    בתחום 8 עד 12 גיגה־הרץ והושוו לסימולציה ב‑CST Microwave Studio.</p>
-  <p>ב־10 גיגה־הרץ נמדד <bdi>|S<sub>11</sub>|</bdi> של <strong><bdi dir="ltr">−20 dB</bdi></strong> באב הטיפוס מפלסטיק
-    ושל <strong><bdi dir="ltr">−18 dB</bdi></strong> באב הטיפוס ממתכת. בשניהם הערך נמוך מ־<bdi dir="ltr">−15 dB</bdi> בתחום 9 עד 11
-    גיגה־הרץ. הסימולציה, עם דפנות מוליכות אידאליות, חוזה פחות מ־<bdi dir="ltr">−30 dB</bdi> בתחום 8 עד 12 גיגה־הרץ.</p>
+    11.9 מ״מ. שני אבות־טיפוס, אחד בהדפסת פלסטיק ואחד בהדפסת מתכת, נמדדו בנתח רשתות וקטורי
+    בתחום 8 עד <bdi dir="ltr">12&nbsp;GHz</bdi> והושוו לסימולציה ב‑CST Microwave Studio.</p>
+  <p>ב־<bdi dir="ltr">10&nbsp;GHz</bdi> נמדד <bdi>|S<sub>11</sub>|</bdi> של <strong><bdi dir="ltr">−20&nbsp;dB</bdi></strong> באב־הטיפוס מפלסטיק
+    ושל <strong><bdi dir="ltr">−18&nbsp;dB</bdi></strong> באב־הטיפוס ממתכת. בשניהם הערך נמוך מ־<bdi dir="ltr">−15&nbsp;dB</bdi> בתחום 9 עד <bdi dir="ltr">11&nbsp;GHz</bdi>. הסימולציה, עם דפנות מוליכות אידאליות, חוזה כ־<bdi dir="ltr">−30&nbsp;dB</bdi> או פחות בתחום 8 עד <bdi dir="ltr">12&nbsp;GHz</bdi>. במאמר מוצעים ארבעה גורמים אפשריים להפרש:
+    חספוס פני השטח, המוליכות הסופית של הציפוי, סבולות הייצור וחיבורי האוגנים.</p>
 
   <figure>
     <div class="wide"><img src="../assets/sim/antenna-mode-converter-cst-efield-10ghz.jpg" width="1029" height="303" decoding="async" loading="lazy" alt="חיצי השדה החשמלי ב‑CST Microwave Studio ב‑10 גיגה־הרץ בממיר האופנים: שדה אנכי, חזק במרכז, בכניסה המלבנית (משמאל) ותבנית האופן TE11 ביציאה העגולה (מימין)."></div>
-    <figcaption>CST Microwave Studio, ‏10 גיגה־הרץ: השדה החשמלי בכניסה המלבנית (משמאל, <bdi dir="ltr">z = 0</bdi>)
+    <figcaption>CST Microwave Studio, ‏<bdi dir="ltr">10&nbsp;GHz</bdi>: השדה החשמלי בכניסה המלבנית (משמאל, <bdi dir="ltr">z = 0</bdi>)
       וביציאה העגולה (מימין, <bdi dir="ltr">z = 150</bdi> מ״מ).
       <bdi>© 2025 IEEE. Reprinted from N. Balal, A. Michael, PIERS-Fall 2025,
       <a href="https://doi.org/10.23919/PIERS-Fall62445.2025.11394043">doi:10.23919/PIERS-Fall62445.2025.11394043</a></bdi></figcaption>
@@ -151,6 +154,9 @@
   <p>במעבדה יש חדר אל־הד, נתח רשתות וקטורי ומערכת סריקה תלת־צירית (XYZ). אני מודד בהם פרמטרי S
     ותבניות קרינה ומשווה אותם לסימולציה של אותו מבנה. מערכת ה‑XYZ ממפה גם את השדה בקרבת אנטנה,
     למשל את ההספק לאורך הציר של השופר עם העדשה שתואר למעלה.</p>
+  <p>אנטנות שופר לתחום Ka שהודפסו ב־PLA ובשרף (SLA) נמדדו ב־<bdi dir="ltr">30&nbsp;GHz</bdi> לצד אנטנת שופר מסחרית בעלת הגבר תקני (<bdi dir="ltr">standard-gain horn</bdi>).
+    תבניות הקרינה המנורמלות שלהן קרובות מאוד לזו של האנטנה המסחרית
+    (<bdi><a href="https://doi.org/10.1109/PIERS-Spring66516.2025.11276221">PIERS-Spring 2025</a></bdi>).</p>
 
   <figure>
     <img src="../assets/photos/antenna-xyz-scanning-system.jpg" width="1400" height="1050" decoding="async" loading="lazy" alt="מערכת הסריקה XYZ של המעבדה: גשר ממונע בשלושה צירים על שולחן, מול אנטנת השופר הצהובה המודפסת על חצובה.">
@@ -160,8 +166,7 @@
 
   <h2>מה מחשבים בסימולציות של אנטנות</h2>
   <p>המודל מספק את מקדם ההחזרה (פרמטרי S), תבניות קרינה בשדה קרוב ורחוק, הגבר, נצילות
-    מפתח ורוחב סרט, עבור אנטנות שופר ו‑UWB, מעברים מגלבו למקרן וממירי אופנים. אנטנות שופר
-    מודפסות בתחום Ka נמדדו ב־30 גיגה־הרץ מול אנטנת שופר מסחרית (PIERS-Spring 2025).</p>
+    מפתח ורוחב סרט, עבור אנטנות שופר ו‑UWB, מעברים מגלבו למקרן וממירי אופנים.</p>
 
   <h2 id="publications">פרסומים נבחרים</h2>
   <ul class="publist">
@@ -211,6 +216,5 @@
 </div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->
-<script>document.addEventListener("DOMContentLoaded",function(){var vs=document.querySelectorAll("video[data-lazy]");if(!("IntersectionObserver" in window)){vs.forEach(function(v){v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load()});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var v=e.target;v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load();var p=v.play();if(p)p.catch(function(){});io.unobserve(v)}})},{rootMargin:"300px"});vs.forEach(function(v){io.observe(v)})});</script>
 </body>
 </html>

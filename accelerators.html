@@ -23,19 +23,23 @@
 <link rel="alternate" hreflang="he" href="https://nezahb-max.github.io/he/accelerators.html">
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/accelerators.html">
 <link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/site.js"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"Compact Particle Acceleration by the Inverse Free-Electron Laser (IFEL) Mechanism","about":["compact particle accelerator","inverse free-electron laser","helical undulator","terahertz acceleration"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"citation":["https://doi.org/10.1103/PhysRevAccelBeams.20.122401","https://doi.org/10.1063/5.0060778","https://doi.org/10.1109/TPS.2014.2381293"],"inLanguage":"en","dateModified":"2026-12-30"}
 </script>
 </head>
 <body>
-<header><div class="wrap"><nav>
+<header><div class="wrap"><nav aria-label="Main navigation">
   <a class="home" href="index.html">Dr. Nezah Balal</a>
-  <a href="accelerators.html">Accelerators</a>
-  <a href="radiation-sources.html">Klystron</a>
-  <a href="magnetics.html">Applied Magnetism</a>
-  <a href="antennas.html">Antennas</a><a href="radar.html">Radar</a>
-  <a href="simulations.html">Simulations</a>
-  <a href="he/accelerators.html" lang="he">עברית</a>
+  <div class="links">
+    <a aria-current="page" href="accelerators.html">Accelerators</a>
+    <a href="radiation-sources.html">Radiation Sources</a>
+    <a href="magnetics.html">Applied Magnetism</a>
+    <a href="antennas.html">Antennas</a>
+    <a href="radar.html">Radar</a>
+    <a href="simulations.html">Simulations</a>
+  </div>
+  <a class="lang" href="he/accelerators.html" lang="he">עברית</a>
 </nav></div></header>
 
 <main class="wrap">
@@ -46,17 +50,17 @@
     an electron gains 1.77 MeV over about 22 cm, an average of 8.1 MV/m.</p>
 
   <figure>
-    <video autoplay muted loop playsinline poster="assets/ifel-compact-accelerator-poster.jpg" width="1100" height="618" aria-label="COMSOL simulation of inverse free-electron laser (IFEL) compact acceleration: a relativistic electron in a tapered helical undulator driven by a circular terahertz wave, gaining energy from 1.2 to 2.97 MeV."><source src="assets/ifel-compact-accelerator.mp4" type="video/mp4"></video>
-    <figcaption>IFEL acceleration modeled in COMSOL Multiphysics: a relativistic electron in a
-      tapered helical undulator, driven by a circularly polarized THz wave. Kinetic energy climbs
-      1.20 → 2.97 MeV; the resonance taper (pitch and field) keeps the electron in phase.</figcaption>
+    <div class="wide"><video class="sim" controls preload="none" muted loop playsinline poster="assets/ifel-compact-accelerator-poster.jpg" width="1100" height="618" aria-label="COMSOL simulation of inverse free-electron laser (IFEL) compact acceleration: a relativistic electron in a tapered helical undulator driven by a circular terahertz wave, gaining energy from 1.2 to 2.97 MeV."><source src="assets/ifel-compact-accelerator.mp4" type="video/mp4"></video></div>
+    <figcaption>IFEL acceleration in COMSOL Multiphysics. Left: the electron path (yellow) in a tapered helical undulator. The two
+      helices follow the undulator period, and their radius is drawn for clarity. Right: kinetic energy, from 1.20 to 2.97 MeV, and the
+      undulator pitch and field along the way.</figcaption>
   </figure>
   <p><a class="cta" href="videos/ifel-compact-accelerator.html">Watch the IFEL acceleration animation →</a></p>
 
   <h2>How an IFEL accelerates electrons</h2>
   <p>An electron passing through a periodic magnetic (undulator) field acquires a transverse velocity
     component. When a co-propagating electromagnetic wave (here a circularly polarized terahertz
-    drive) is phase-matched to that transverse motion, the wave does net work on the electron and it
+    drive) stays in step with that transverse motion, the wave does net work on the electron and it
     <em>gains</em> energy (the inverse of the free-electron-laser radiation process). Sustaining the
     energy exchange as the electron accelerates requires <strong>tapering</strong> the undulator
     (its period/pitch and field) to hold the resonance condition.</p>
@@ -65,9 +69,19 @@
   <p>The trajectory is computed from the full relativistic Lorentz-force equation of motion in
     COMSOL Multiphysics, coupling the helical undulator field and the THz drive. Outputs include the
     3D electron trajectory, the energy-gain curve along the interaction length, and the taper profile
-    required for phase-locked acceleration.</p>
+    that keeps the electron close to resonance.</p>
 
-  
+  <h2 id="parameters">Model parameters</h2>
+  <table class="results text">
+    <tbody>
+      <tr><th scope="row">Wave</th><td>Plane wave at 0.60 THz (0.5 mm), circular polarization, field amplitude 300 MV/m</td></tr>
+      <tr><th scope="row">Undulator</th><td>Helical, period rising from 7.5 to 32.8 mm, field falling from 1.0 to 0.23 T, constant K&nbsp;=&nbsp;0.70</td></tr>
+      <tr><th scope="row">Electron</th><td>1.20 MeV at the entrance, 2.97 MeV after 22 cm</td></tr>
+      <tr><th scope="row">Assumptions</th><td>One electron in prescribed fields. The wave amplitude is constant along the path. Space charge and energy spread are left out.</td></tr>
+    </tbody>
+  </table>
+  <p>The same equations were also integrated outside COMSOL with a Runge–Kutta solver. The two energy curves agree within
+    0.1 keV. The papers listed below cover the undulators and the radiation of electron bunches in them.</p>
 
   <h2 id="publications">Publications on accelerators and free-electron lasers</h2>
   <ul class="publist">

@@ -25,19 +25,23 @@
 <link rel="alternate" hreflang="he" href="https://nezahb-max.github.io/he/radar.html">
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/radar.html">
 <link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/site.js"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"Millimeter-Wave and Micro-Doppler Radar Systems for Remote Sensing and Classification","about":["millimeter-wave radar","micro-Doppler radar","radar speech detection","contactless human sensing","radar signal processing","target classification","quadcopter micro-Doppler","automotive radar radome"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"url":"https://nezahb-max.github.io/radar.html","mainEntityOfPage":"https://nezahb-max.github.io/radar.html","image":"https://nezahb-max.github.io/assets/photos/radar-94ghz-front-end-linear-track.jpg","citation":["https://doi.org/10.3390/s26154851","https://doi.org/10.3390/s26061921","https://doi.org/10.3390/rs17010091","https://doi.org/10.3390/electronics13101961","https://doi.org/10.3390/rs15184553","https://doi.org/10.3390/app12168178","https://doi.org/10.3390/s20174660"],"inLanguage":"en","dateModified":"2026-12-30"}
 </script>
 </head>
 <body>
-<header><div class="wrap"><nav>
+<header><div class="wrap"><nav aria-label="Main navigation">
   <a class="home" href="index.html">Dr. Nezah Balal</a>
-  <a href="accelerators.html">Accelerators</a>
-  <a href="radiation-sources.html">Klystron</a>
-  <a href="magnetics.html">Applied Magnetism</a>
-  <a href="antennas.html">Antennas</a><a href="radar.html">Radar</a>
-  <a href="simulations.html">Simulations</a>
-  <a href="he/radar.html" lang="he">עברית</a>
+  <div class="links">
+    <a href="accelerators.html">Accelerators</a>
+    <a href="radiation-sources.html">Radiation Sources</a>
+    <a href="magnetics.html">Applied Magnetism</a>
+    <a href="antennas.html">Antennas</a>
+    <a aria-current="page" href="radar.html">Radar</a>
+    <a href="simulations.html">Simulations</a>
+  </div>
+  <a class="lang" href="he/radar.html" lang="he">עברית</a>
 </nav></div></header>
 
 <main class="wrap">
@@ -59,12 +63,12 @@
         remote-sensing problems:</p>
       <ul>
         <li><strong>Target classification &amp; low-RCS detection:</strong> micro-Doppler signatures and
-          machine-learning methods support classification of vehicles and other targets, and detection of
-          quadcopters (<em>Sensors</em> 2026).</li>
+          machine learning tell walking people, crawling people and dogs apart (<em>Remote Sensing</em> 2023).
+          Quadcopter detection was studied in simulation (<em>Sensors</em> 2026).</li>
         <li><strong>Remote metrology:</strong> velocity-independent vehicle-height estimation from the
           ratio of two Doppler components, for bridge-collision prevention
           (<a href="#height">measured results</a>).</li>
-        <li><strong>Condition monitoring:</strong> multi-fault detection on wind turbines and rotating
+        <li><strong>Condition monitoring (ongoing work):</strong> fault detection in wind turbines and rotating
           machinery from their micro-Doppler spectra.</li>
         <li><strong>Human sensing:</strong> remote sensing of human micro-motion, including
           speech-related vibration (published feasibility study, <em>Remote Sensing</em> 2025), fall
@@ -76,13 +80,16 @@
 
   <h2 id="height">Measuring height with a 94 GHz radar</h2>
   <p>The radar sees the roof and the wheels of an approaching vehicle at different angles, so the two echoes
-    have different Doppler shifts. The ratio of the shifts depends only on the geometry. When the radar height and
-    the distance to the vehicle are known, the vehicle height can be calculated from it, and the speed is not
-    needed. We tested this on a scaled model in the laboratory: two corner reflectors on a cart that moves along
-    a track. A camera tracked the cart and supplied the distance. The height was calculated at the moment when the ratio
-    measured by the radar matched the ratio calculated from the camera tracking. For six
-    heights from 20 to 46 cm the average absolute error was <strong>0.60 cm</strong>, and every relative error
-    was below 3.3%.</p>
+    have different Doppler shifts. The ratio of the shifts depends only on the geometry, so the speed is not
+    needed. We tested this on a scaled model in the laboratory: two corner reflectors on a cart that moves along a track.</p>
+  <ol class="steps">
+    <li>The radar measures the two Doppler shifts, and their ratio is calculated.</li>
+    <li>A camera tracks both reflectors. It supplies the distance and a second value of the same ratio, calculated from the angles.</li>
+    <li>The height is calculated at the moment when the two values agree, from the radar ratio, the known height of the radar and the distance.</li>
+  </ol>
+  <p>For six heights from 20 to 46 cm the average absolute error was <strong>0.60 cm</strong>, and every relative error
+    was below 3.3%. The largest error, 1.5 cm at a height of 46 cm, was found at the longest distance, 1.26 m. For use on a road the paper
+    proposes measuring the distance with the radar itself, in a frequency-modulated (FMCW) mode.</p>
 
   <figure>
     <img src="assets/photos/radar-height-setup-94ghz.jpg" width="1341" height="491" decoding="async" loading="lazy" alt="Photo of the laboratory setup: the radar on a stand on the left, a camera in the middle, and two corner reflectors on a cart at the right end of a track. Red lines mark the two lines of sight.">
@@ -93,12 +100,19 @@
     <figcaption>Measured against true height, six test cases. Dashed line: perfect agreement. From: <bdi><a href="https://doi.org/10.3390/s26061921">N. Steinmetz et al., Sensors 26, 1921 (2026)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></bdi>, cropped.</figcaption>
   </figure>
 
-  <h2>Processing 94 GHz radar signals</h2>
-  <p>Work spans the full chain: waveform and antenna choices, time–frequency (spectrogram) analysis,
-    matched filtering and high-resolution estimation, and deep-learning classifiers, implemented and
-    validated in <strong>MATLAB</strong>, with experimental data from real W-band hardware. Antenna
-    front-ends are designed with the same full-wave tools used for the <a href="antennas.html">antenna
-    work</a>.</p>
+  <h2>Measurements at 94 GHz</h2>
+  <p>The sampled signal is analyzed in <strong>MATLAB</strong>. Short-time Fourier transforms give the
+    spectrogram, and matched filters, high-resolution estimators and neural networks extract the target parameters from it.</p>
+  <table class="results rows" id="systems">
+    <caption>Four published experiments with 94 GHz continuous-wave (CW) radar.</caption>
+    <thead><tr><th scope="col">Experiment</th><th scope="col">Setup</th><th scope="col">Distance</th><th scope="col">Published in</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Telling walking people, crawling people and dogs apart</th><td data-l="Setup">One horn-lens antenna with a circulator, 25 dBi, 8° beam</td><td data-l="Distance">walking 5 to 30 m, dogs 5 to 20 m, crawling 5 to 10 m</td><td data-l="Published in"><bdi dir="ltr"><a href="https://doi.org/10.3390/rs15184553">Remote Sensing 15, 4553 (2023)</a></bdi></td></tr>
+      <tr><th scope="row">Limb movements</th><td data-l="Setup">Two horn-lens antennas, 30 dBi, sampled at 10 kS/s</td><td class="n" data-l="Distance">3 to 25 m</td><td data-l="Published in"><bdi dir="ltr"><a href="https://doi.org/10.3390/s20174660">Sensors 20, 4660 (2020)</a></bdi></td></tr>
+      <tr><th scope="row">Vehicle height, scaled model</th><td data-l="Setup">Two corner reflectors on a cart, sampled at 10 kS/s</td><td class="n" data-l="Distance">0.8 to 1.3 m</td><td data-l="Published in"><bdi dir="ltr"><a href="https://doi.org/10.3390/s26061921">Sensors 26, 1921 (2026)</a></bdi></td></tr>
+      <tr><th scope="row">Speech-related vibration</th><td data-l="Setup">Vibrating crystal and human speech, sampled at 50 kS/s</td><td class="n" data-l="Distance">up to 60 cm</td><td data-l="Published in"><bdi dir="ltr"><a href="https://doi.org/10.3390/rs17010091">Remote Sensing 17, 91 (2025)</a></bdi></td></tr>
+    </tbody>
+  </table>
 
   <h2>Radar cross-section (RCS) modeling</h2>
   <p>How strongly a target reflects, its <strong>radar cross-section (RCS)</strong>, sets
@@ -113,7 +127,7 @@
   </figure>
 
   <figure>
-    <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="assets/rcs-vs-angle-94ghz-poster.jpg" width="1210" height="528" aria-label="Monostatic radar cross-section (RCS) versus rotation angle of a rotating blade at 94 GHz, computed with a physical-optics model."><source data-src="assets/rcs-vs-angle-94ghz.mp4" type="video/mp4"></video></div>
+    <video data-narrow="assets/rcs-vs-angle-94ghz-narrow" data-narrow-size="670 928" class="sim" controls preload="none" muted loop playsinline poster="assets/rcs-vs-angle-94ghz-poster.jpg" width="1210" height="528" aria-label="Monostatic radar cross-section (RCS) versus rotation angle of a rotating blade at 94 GHz, computed with a physical-optics model."><source src="assets/rcs-vs-angle-94ghz.mp4" type="video/mp4"></video>
     <figcaption>Monostatic RCS versus aspect angle for a rotating blade at 94 GHz (physical optics):
       the angular signature that underlies micro-Doppler classification of rotating targets.</figcaption>
   </figure>
@@ -127,21 +141,28 @@
     of blades times the rotation rate.</p>
 
   <figure>
-    <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/radar-drone-micro-doppler-94ghz-poster.jpg" width="760" height="370" aria-label="Animated spectrogram of a simulated quadcopter at 94 GHz: blade flashes up to about ±45 kHz appear when rotor blades cross perpendicular to the radar line of sight."><source data-src="assets/sim/radar-drone-micro-doppler-94ghz.mp4" type="video/mp4"></video></div>
-    <figcaption>Left: the four rotors seen from above, slowed 240 times; a blade turns orange when it
-      crosses perpendicular to the line of sight. Right: 0.75 ms spectrogram. The flashes reach ±38 to
+    <video data-narrow="assets/sim/radar-drone-micro-doppler-94ghz-narrow" data-narrow-size="480 710" class="sim" controls preload="none" muted loop playsinline poster="assets/sim/radar-drone-micro-doppler-94ghz-poster.jpg" width="760" height="370" aria-label="Animated spectrogram of a simulated quadcopter at 94 GHz: blade flashes up to about ±45 kHz appear when rotor blades cross perpendicular to the radar line of sight."><source src="assets/sim/radar-drone-micro-doppler-94ghz.mp4" type="video/mp4"></video>
+    <figcaption><span class="on-wide">Left</span><span class="on-narrow">Top</span>: the four rotors seen from above, slowed 240 times; a blade turns orange when it
+      crosses perpendicular to the line of sight. <span class="on-wide">Right</span><span class="on-narrow">Bottom</span>: 0.75 ms spectrogram. The flashes reach ±38 to
       ±45 kHz around the body line and repeat every 5.5 to 6.5 ms for each rotor.</figcaption>
   </figure>
 
   <figure>
-    <div class="wide"><img src="assets/sim/radar-drone-micro-doppler-herm-lines.png" width="1400" height="710" decoding="async" loading="lazy" alt="Long-window spectrum of the simulated quadcopter: four interleaved combs of lines with spacings of 155, 164, 170 and 181 Hz, and the full-band spectrum bounded by the blade-tip Doppler."></div>
+    <picture><source media="(max-width:600px)" srcset="assets/sim/radar-drone-micro-doppler-herm-lines-narrow.png" width="620" height="1552"><img src="assets/sim/radar-drone-micro-doppler-herm-lines.png" width="1400" height="710" decoding="async" loading="lazy" alt="Long-window spectrum of the simulated quadcopter: four interleaved combs of lines with spacings of 155, 164, 170 and 181 Hz, and the full-band spectrum bounded by the blade-tip Doppler."></picture>
     <figcaption>HERM lines from a 0.5 s window of the same signal: four interleaved combs, one per
       rotor, spaced 155, 164, 170 and 181 Hz (two blades times the rotation rate).</figcaption>
   </figure>
 
   <p>The model sums point scatterers along rigid blades (CW radar, rotors at 4650 to 5430 rpm). Its
-    tip Doppler, flash period and line spacing match the closed-form kinematics. Blade bending and W-band measurements are covered in our paper in
-    <a href="https://doi.org/10.3390/s26154851"><em>Sensors</em> 26, 4851 (2026)</a>.</p>
+    tip Doppler, flash period and line spacing match the closed-form kinematics. The paper in
+    <a href="https://doi.org/10.3390/s26154851"><em>Sensors</em> 26, 4851 (2026)</a> adds blade bending and checks the
+    signal model against W-band measurements of a single rotating blade.</p>
+
+  <figure style="max-width:760px;margin-inline:auto">
+    <img src="assets/photos/radar-single-blade-spectrogram-measured.jpg" width="1327" height="819" decoding="async" loading="lazy" alt="Measured spectrogram over one second, from 1 to 9 kHz: about 34 narrow, evenly spaced bright vertical stripes on a dark noisy background, each reaching about 8 kHz.">
+    <figcaption>Measured W-band spectrogram of a single rotating blade. Each turn gives two flashes, and the rotation rate fitted to
+      the signal is 17.4 Hz. White line: the extracted upper edge of the flashes. From: <bdi><a href="https://doi.org/10.3390/s26154851">Y. Balal et al., Sensors 26, 4851 (2026)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></bdi>, cropped.</figcaption>
+  </figure>
 
   <h2 id="radome">77 GHz automotive radar behind a bumper</h2>
   <p>An automotive radar sits behind a plastic bumper, and the panel acts as a dielectric slab. When
@@ -151,9 +172,9 @@
     so the matched thicknesses are 1.16, 2.32 and 3.48 mm.</p>
 
   <figure>
-    <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/radar-radome-77ghz-thickness-sweep-poster.jpg" width="800" height="400" aria-label="COMSOL animation at 77 GHz: an 8-element radar array radiates through a bumper panel whose thickness sweeps from 1 to 4 mm, next to a plot of transmitted and reflected power versus thickness."><source data-src="assets/sim/radar-radome-77ghz-thickness-sweep.mp4" type="video/mp4"></video></div>
-    <figcaption>Left: the field of an 8-element array passing through the panel as its thickness sweeps
-      from 1 to 4 mm. Right: transmitted and reflected power for a plane wave, COMSOL (points) and
+    <video data-narrow="assets/sim/radar-radome-77ghz-thickness-sweep-narrow" data-narrow-size="460 800" class="sim" controls preload="none" muted loop playsinline poster="assets/sim/radar-radome-77ghz-thickness-sweep-poster.jpg" width="800" height="400" aria-label="COMSOL animation at 77 GHz: an 8-element radar array radiates through a bumper panel whose thickness sweeps from 1 to 4 mm, next to a plot of transmitted and reflected power versus thickness."><source src="assets/sim/radar-radome-77ghz-thickness-sweep.mp4" type="video/mp4"></video>
+    <figcaption><span class="on-wide">Left</span><span class="on-narrow">Top</span>: the field of an 8-element array passing through the panel as its thickness sweeps
+      from 1 to 4 mm. <span class="on-wide">Right</span><span class="on-narrow">Bottom</span>: transmitted and reflected power for a plane wave, COMSOL (points) and
       analytic (lines). At mismatched thicknesses up to 22% of the power reflects.</figcaption>
   </figure>
 
@@ -228,6 +249,5 @@
  · Updated 30 December 2026 · <a href="privacy.html">Privacy</a></div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->
-<script>document.addEventListener("DOMContentLoaded",function(){var vs=document.querySelectorAll("video[data-lazy]");if(!("IntersectionObserver" in window)){vs.forEach(function(v){v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load()});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var v=e.target;v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load();var p=v.play();if(p)p.catch(function(){});io.unobserve(v)}})},{rootMargin:"300px"});vs.forEach(function(v){io.observe(v)})});</script>
 </body>
 </html>

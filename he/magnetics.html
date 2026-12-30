@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>מגנטיות יישומית ואונדולטורים ממגנטים קבועים | ד״ר נצח בלל</title>
-<meta name="description" content="תכנון אונדולטורים סליליים ממגנטים קבועים (NdFeB) ומערכות מגנטים במעבדה למערכות מגנטיות יישומיות באוניברסיטת אריאל: סימולציה, ייצור ומיפוי שדה. באבות טיפוס במחזור 6 מ״מ השדה על הציר הוא 0.93 ו־1.5 טסלה. ד״ר נצח בלל.">
+<meta name="description" content="תכנון אונדולטורים סליליים ממגנטים קבועים (NdFeB) ומערכות מגנטים במעבדה למערכות מגנטיות יישומיות באוניברסיטת אריאל: סימולציה, ייצור ומיפוי שדה. באבות־טיפוס במחזור 6 מ״מ השדה על הציר הוא 0.93 ו־1.5 טסלה. ד״ר נצח בלל.">
 <meta name="keywords" content="מגנטיות יישומית, מעבדת מערכות מגנטיות אוניברסיטת אריאל, אונדולטור, מגנטים קבועים, NdFeB, מערך הלבך, סימולציה מגנטוסטטית, מפת שדה מגנטי, נצח בלל">
 <link rel="canonical" href="https://nezahb-max.github.io/he/magnetics.html">
 <link rel="alternate" hreflang="en" href="https://nezahb-max.github.io/magnetics.html">
 <link rel="alternate" hreflang="he" href="https://nezahb-max.github.io/he/magnetics.html">
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/magnetics.html">
 <meta property="og:title" content="מגנטיות יישומית ואונדולטורים ממגנטים קבועים">
-<meta property="og:description" content="אבות טיפוס של אונדולטורים סליליים מ־NdFeB, סימולציה מגנטוסטטית ומיפוי שדה, המעבדה למערכות מגנטיות יישומיות, אוניברסיטת אריאל.">
+<meta property="og:description" content="אבות־טיפוס של אונדולטורים סליליים מ־NdFeB, סימולציה מגנטוסטטית ומיפוי שדה, המעבדה למערכות מגנטיות יישומיות, אוניברסיטת אריאל.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://nezahb-max.github.io/he/magnetics.html">
 <meta property="og:image" content="https://nezahb-max.github.io/assets/og/og-magnetics.jpg">
@@ -23,21 +23,24 @@
 <meta name="theme-color" content="#0a5c8a">
 <meta name="author" content="ד&quot;ר נצח בלל (Dr. Nezah Balal)">
 <link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/site.js"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"מגנטיות יישומית ואונדולטורים ממגנטים קבועים","about":["מגנטיות יישומית","אונדולטור ממגנטים קבועים","סימולציה מגנטוסטטית","מפת שדה מגנטי","מיפוי שדה מגנטי"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"url":"https://nezahb-max.github.io/he/magnetics.html","mainEntityOfPage":"https://nezahb-max.github.io/he/magnetics.html","inLanguage":"he","dateModified":"2026-12-30"}
 </script>
 </head>
 <body>
-<header><div class="wrap"><nav>
+<header><div class="wrap"><nav aria-label="ניווט ראשי">
   <a class="home" href="index.html">ד״ר נצח בלל</a>
-  <a href="accelerators.html">מאיצים</a>
-  <a href="radiation-sources.html">קליסטרון</a>
-  <a href="magnetics.html">מגנטיות יישומית</a>
-  <a href="antennas.html">אנטנות</a>
-  <a href="radar.html">מכ״ם</a>
-  <a href="simulations.html">סימולציות</a>
-  <a href="comsol-intro.html">קורס COMSOL</a>
-  <a href="../magnetics.html" lang="en">English</a>
+  <div class="links">
+    <a href="accelerators.html">מאיצים</a>
+    <a href="radiation-sources.html">מקורות קרינה</a>
+    <a aria-current="page" href="magnetics.html">מגנטיות יישומית</a>
+    <a href="antennas.html">אנטנות</a>
+    <a href="radar.html">מכ״ם</a>
+    <a href="simulations.html">סימולציות</a>
+    <a href="comsol-intro.html">קורס COMSOL</a>
+  </div>
+  <a class="lang" href="../magnetics.html" lang="en">English</a>
 </nav></div></header>
 
 <main class="wrap">
@@ -58,29 +61,35 @@
     </figure>
   </div>
 
-  <h2 id="prototypes">אבות טיפוס של אונדולטורים סליליים</h2>
+  <h2 id="prototypes">אבות־טיפוס של אונדולטורים סליליים</h2>
   <p>אונדולטור הוא מגנט שכיוון השדה שלו משתנה במחזוריות לאורך הציר, והשדה גורם לאלקטרונים מהירים לפלוט קרינה.
     באונדולטור סלילי השדה מסתובב סביב הציר. ככל שהמחזור קצר יותר, אורך הגל של הקרינה קצר יותר באותה אנרגיית
-    אלקטרונים, ושדה חזק על הציר מגדיל את הספק הקרינה. באבות הטיפוס שלנו כל סליל מגנטי
+    אלקטרונים, ושדה חזק על הציר מגדיל את הספק הקרינה. באבות־הטיפוס שלנו כל סליל מגנטי
     נחתך מגוש NdFeB יחיד בחיתוך חוט (wire EDM) וממוגנט לאורך הציר. לאחר מכן מבריגים זה לתוך זה
     שני סלילים בעלי מגנוט הפוך.</p>
 
-  <table class="results">
-    <thead><tr><th scope="col">אב טיפוס</th><th scope="col">מחזור</th><th scope="col">קוטר פנימי</th><th scope="col">שדה על הציר</th></tr></thead>
+  <table class="results rows" id="fields">
+    <caption>השדה על הציר באבות־הטיפוס המורכבים.</caption>
+    <thead><tr><th scope="col">אב־טיפוס</th><th scope="col">מחזור</th><th scope="col">קדח</th><th scope="col">שדה על הציר</th><th scope="col">איך התקבל הערך</th></tr></thead>
     <tbody>
-      <tr><td>שני סלילי NdFeB</td><td>20 מ״מ</td><td>8 מ״מ</td><td><bdi dir="ltr">0.53 T</bdi></td></tr>
-      <tr><td>מיקרו־אונדולטור, שני סלילי NdFeB</td><td>6 מ״מ</td><td>1 מ״מ</td><td><bdi dir="ltr">0.93 T</bdi></td></tr>
-      <tr><td>מיקרו־אונדולטור היברידי, שני סלילי NdFeB ושני סלילי פלדה</td><td>6 מ״מ</td><td>1 מ״מ</td><td><bdi dir="ltr">1.5 T</bdi></td></tr>
+      <tr><th scope="row">שני סלילי NdFeB</th><td class="n" data-l="מחזור">20 מ״מ</td><td class="n" data-l="קדח">8 מ״מ</td><td class="n" data-l="שדה על הציר"><bdi dir="ltr">0.53&nbsp;T</bdi></td><td data-l="איך התקבל הערך">ערך אנליטי, תואם לחישוב ב־CST ולמדידה על הציר</td></tr>
+      <tr><th scope="row">מיקרו־אונדולטור, שני סלילי NdFeB</th><td class="n" data-l="מחזור">6 מ״מ</td><td class="n" data-l="קדח">1 מ״מ</td><td class="n" data-l="שדה על הציר"><bdi dir="ltr">0.93 T ± 5%</bdi></td><td data-l="איך התקבל הערך">חישוב ב־CST שנבדק מול השדה שנמדד במרחק 5 מ״מ מהציר</td></tr>
+      <tr><th scope="row">מיקרו־אונדולטור היברידי, שני סלילי NdFeB ושני סלילי פלדה</th><td class="n" data-l="מחזור">6 מ״מ</td><td class="n" data-l="קדח">1 מ״מ</td><td class="n" data-l="שדה על הציר"><bdi dir="ltr">1.5 T ± 5%</bdi></td><td data-l="איך התקבל הערך">חישוב ב־CST שנבדק מול השדה שנמדד בתוך סליל יחיד</td></tr>
     </tbody>
   </table>
-  <p>קשה למדוד ישירות בתוך קדח של 1 מ״מ, ולכן באבות הטיפוס במחזור 6 מ״מ השדה על הציר נקבע על סמך השוואה בין מדידות
-    של הסלילים בגשש הול לבין חישוב ב־CST. באב הטיפוס ההיברידי הדיוק הוא כ־5%. התוצאות פורסמו
+  <p>מדידה ישירה בתוך קדח של 1 מ״מ דורשת חיישן זעיר מאוד, ולכן השדה על הציר באבות־הטיפוס במחזור 6 מ״מ נקבע בעקיפין. התוצאות פורסמו
     ב־<bdi dir="ltr"><a href="https://doi.org/10.1109/TED.2023.3315250">IEEE Trans. Electron Devices 70, 5911 (2023)</a></bdi> וב־<bdi dir="ltr"><a href="https://doi.org/10.1016/j.nima.2026.171473">Nucl. Instrum. Methods A 1088, 171473 (2026)</a></bdi>.</p>
 
-  <figure style="max-width:640px;margin-inline:auto">
-    <img src="../assets/photos/micro-undulator-hybrid-6mm.jpg" width="938" height="474" decoding="async" loading="lazy" alt="המיקרו־אונדולטור ההיברידי המורכב ליד סרגל מילימטרים. הכריכות הבהירות הן שני סלילי ה־NdFeB, וסלילי הפלדה הצרים יותר נמצאים במרווחים שביניהם. אורכו כ־50 מ״מ.">
+  <figure style="max-width:520px;margin-inline:auto">
+    <img src="../assets/photos/micro-undulator-hybrid-6mm.jpg" width="850" height="500" decoding="async" loading="lazy" alt="המיקרו־אונדולטור ההיברידי המורכב ליד סרגל מילימטרים. הכריכות הבהירות הן שני סלילי ה־NdFeB, וסלילי הפלדה הצרים יותר נמצאים במרווחים שביניהם. אורכו כ־50 מ״מ.">
     <figcaption>המיקרו־אונדולטור ההיברידי במחזור 6 מ״מ, ליד סרגל מילימטרים. מתוך:
-      <bdi dir="ltr">E. Magory et al., <a href="https://doi.org/10.1016/j.nima.2026.171473">Nucl. Instrum. Methods A 1088, 171473 (2026)</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></bdi>. התמונה נחתכה.</figcaption>
+      <bdi dir="ltr">E. Magory et al., <a href="https://doi.org/10.18429/JACoW-IPAC2025-TUPS093">Proc. IPAC’25, TUPS093 (2025)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></bdi>. התמונה נחתכה.</figcaption>
+  </figure>
+
+  <figure style="max-width:760px;margin-inline:auto">
+    <img src="../assets/photos/undulator-helix-field-measured-vs-cst.png" width="1439" height="758" decoding="async" loading="lazy" alt="שלושה גרפים של רכיבי השדה Bx, ‏By ו־Bz לאורך הציר של סליל ממוגנט אחד. נקודות המדידה עוקבות אחרי עקומות ה־CST, וההפרשים הגדולים ביותר נמצאים ליד שני קצות הסליל.">
+    <figcaption>השדה הנמדד (נקודות) והחישוב ב־CST (קווים) לאורך סליל ממוגנט אחד במחזור 20 מ״מ ובקדח של 8 מ״מ. הציר האופקי
+      ביחידות של המחזור. ההפרשים הגדולים ביותר נמצאים ליד קצות הסליל. מתוך: <bdi dir="ltr">E. Bamberg et al., <a href="https://doi.org/10.1088/1742-6596/2687/3/032045">J. Phys.: Conf. Ser. 2687, 032045 (2024)</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></bdi>.</figcaption>
   </figure>
 
   <h2>חישוב שדות וכוחות במערכי מגנטים</h2>
@@ -105,11 +114,11 @@
       <span lang="en" dir="ltr" style="display:block">Magory E, Bratman VL, <strong>Balal N</strong>. Permanent helical micro-undulators for x-ray free
       electron lasers. <em>Physics of Plasmas</em> 31, 053301 (2024).
       <a href="https://doi.org/10.1063/5.0199053">doi:10.1063/5.0199053</a></span></li>
-    <li>ייצור ומחקר ניסויי של אבות טיפוס של אונדולטורים סליליים מ־NdFeB.
+    <li>ייצור ומחקר ניסויי של אבות־טיפוס של אונדולטורים סליליים מ־NdFeB.
       <span lang="en" dir="ltr" style="display:block"><strong>Balal N</strong>, Bamberg E, Bratman VL, Magory E. Fabrication and Experimental Study of
       Prototype NdFeB Helical Undulators. <em>IEEE Transactions on Electron Devices</em> 70, 5911–5915 (2023).
       <a href="https://doi.org/10.1109/TED.2023.3315250">doi:10.1109/TED.2023.3315250</a></span></li>
-    <li>מימוש אבות טיפוס של מיקרו־אונדולטורים ממגנטים קבועים.
+    <li>מימוש אבות־טיפוס של מיקרו־אונדולטורים ממגנטים קבועים.
       <span lang="en" dir="ltr" style="display:block">Magory E, Bratman VL, Steiner A, <strong>Balal N</strong>. Implementation of Prototype Permanent
       Microundulators. <em>Nuclear Instruments and Methods in Physics Research A</em> 1088, 171473 (2026).
       <a href="https://doi.org/10.1016/j.nima.2026.171473">doi:10.1016/j.nima.2026.171473</a> · <a href="https://arxiv.org/abs/2509.06186">arXiv:2509.06186</a></span></li>

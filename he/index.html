@@ -23,6 +23,7 @@
 <meta name="theme-color" content="#0a5c8a">
 <meta name="author" content="ד&quot;ר נצח בלל (Dr. Nezah Balal)">
 <link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/site.js"></script>
 <link rel="stylesheet" href="../assets/comsol-rcs.css">
 <script defer src="../assets/rcs-motion.js"></script>
 <script type="application/ld+json">
@@ -30,16 +31,18 @@
 </script>
 </head>
 <body>
-<header><div class="wrap"><nav>
+<header><div class="wrap"><nav aria-label="ניווט ראשי">
   <a class="home" href="index.html">ד״ר נצח בלל</a>
-  <a href="accelerators.html">מאיצים</a>
-  <a href="radiation-sources.html">קליסטרון</a>
-  <a href="magnetics.html">מגנטיות יישומית</a>
-  <a href="antennas.html">אנטנות</a>
-  <a href="radar.html">מכ״ם</a>
-  <a href="simulations.html">סימולציות</a>
-  <a href="comsol-intro.html">קורס COMSOL</a>
-  <a href="../index.html" lang="en">English</a>
+  <div class="links">
+    <a href="accelerators.html">מאיצים</a>
+    <a href="radiation-sources.html">מקורות קרינה</a>
+    <a href="magnetics.html">מגנטיות יישומית</a>
+    <a href="antennas.html">אנטנות</a>
+    <a href="radar.html">מכ״ם</a>
+    <a href="simulations.html">סימולציות</a>
+    <a href="comsol-intro.html">קורס COMSOL</a>
+  </div>
+  <a class="lang" href="../index.html" lang="en">English</a>
 </nav></div></header>
 
 <main class="wrap site-home">
@@ -48,37 +51,23 @@
     אני עוסק במאיצי חלקיקים קומפקטיים, באונדולטורים ממגנטים קבועים, באנטנות ובמכ״ם בגלים מילימטריים,
     בסימולציה ובמדידה.</p>
 
-  <h2>מהמעבדה</h2>
+  <h2>תחומי מחקר</h2>
   <div class="grid three">
-    <a class="card" href="magnetics.html"><img class="thumb" src="../assets/photos/home-photo-undulator-helices.jpg" width="640" height="400" decoding="async" alt="שני מגנטי NdFeB סליליים מוברגים חלקית זה לתוך זה"><h3>אונדולטורים סליליים ←</h3><p>סלילי NdFeB בחיתוך חוט. במחזור 6 מ״מ: <bdi dir="ltr">0.93&nbsp;T</bdi> על הציר, ו־<bdi dir="ltr">1.5&nbsp;T</bdi> באב טיפוס היברידי עם סלילי פלדה.</p></a>
-    <a class="card" href="antennas.html"><img class="thumb" src="../assets/photos/home-photo-printed-horns.jpg" width="640" height="400" decoding="async" alt="חמש אנטנות שופר כחולות מודפסות בתלת־ממד, מסודרות לפי גודל"><h3>אנטנות שופר מודפסות ←</h3><p>תוכננו והודפסו במעבדה, לתדרים מ־<bdi dir="ltr">4.9</bdi> עד <bdi dir="ltr">15&nbsp;GHz</bdi>. צילום: נריה בירנבאום.</p></a>
-    <a class="card" href="radar.html"><img class="thumb" src="../assets/photos/home-photo-radar-94ghz.jpg" width="640" height="400" decoding="async" alt="יחידת ה־RF של מכ״ם 94 GHz: אנטנת שופר קטנה ורכיבי גלבו מצופי זהב על לוח מתכת"><h3>מכ״ם <bdi dir="ltr">94 GHz</bdi> ←</h3><p>יחידת ה־RF של המכ״ם, בנויה מרכיבי גלבו.</p></a>
+    <a class="card" href="magnetics.html"><img class="thumb" src="../assets/photos/home-photo-undulator-helices.jpg" width="640" height="400" decoding="async" alt="שני מגנטי NdFeB סליליים מוברגים חלקית זה לתוך זה"><h3>אונדולטורים סליליים ←</h3><p>סלילי NdFeB בחיתוך חוט. באבות־טיפוס במחזור 6 מ״מ: <bdi dir="ltr">0.93&nbsp;T</bdi> על הציר, ו־<bdi dir="ltr">1.5&nbsp;T</bdi> באב־טיפוס היברידי עם סלילי פלדה.</p></a>
+    <a class="card" href="antennas.html"><img class="thumb" src="../assets/photos/home-photo-printed-horns.jpg" width="640" height="400" decoding="async" alt="חמש אנטנות שופר כחולות מודפסות בתלת־ממד, מסודרות לפי גודל"><h3>אנטנות מודפסות ←</h3><p>אנטנות שופר שתוכננו והודפסו במעבדה, לתדרים מ־<bdi dir="ltr">4.9</bdi> עד <bdi dir="ltr">15&nbsp;GHz</bdi>. צילום: נריה בירנבאום.</p></a>
+    <a class="card" href="radar.html"><img class="thumb" src="../assets/photos/home-photo-radar-94ghz.jpg" width="640" height="400" decoding="async" alt="יחידת ה־RF של מכ״ם 94 GHz: אנטנת שופר קטנה ורכיבי גלבו מצופי זהב על לוח מתכת"><h3>מכ״ם <bdi dir="ltr">94&nbsp;GHz</bdi> ←</h3><p>גובה של דגם רכב מוקטן מתוך היחס בין שני היסטי דופלר, עם מצלמה למדידת המרחק: שגיאה ממוצעת 0.60 ס״מ.</p></a>
+    <a class="card" href="antennas.html#measurements"><img class="thumb" src="../assets/photos/home-photo-xyz-scanner.jpg" width="640" height="400" decoding="async" alt="מערכת סריקה ממונעת בשלושה צירים על שולחן, מול אנטנת שופר צהובה מודפסת על חצובה"><h3>מדידות אנטנות ←</h3><p>מערכת סריקה XYZ ונתח רשתות. באנטנת שופר מודפסת עם עדשה נמדד ב־<bdi dir="ltr">10&nbsp;GHz</bdi> מוקד במרחק <bdi dir="ltr">95 ± 5</bdi> מ״מ מהפתח. צילום: <bdi dir="ltr">Electronics 14, 3191, CC BY 4.0</bdi>. התמונה נחתכה.</p></a>
+    <a class="card" href="accelerators.html"><img class="thumb" src="../assets/sim/home-thumb-ifel.jpg" width="640" height="400" decoding="async" alt="האנרגיה הקינטית של אלקטרון לאורך אונדולטור סלילי, מודל COMSOL"><h3>מאיצים קומפקטיים (IFEL) ←</h3><p>מודל של לייזר אלקטרונים חופשיים הפוך: אלקטרון צובר <bdi dir="ltr">1.77&nbsp;MeV</bdi> לאורך כ־22 ס״מ.</p></a>
+    <a class="card" href="radiation-sources.html"><img class="thumb" src="../assets/sim/home-thumb-klystron.jpg" width="640" height="400" decoding="async" alt="חתך בקליסטרון בעל ארבעה חללי תהודה בתחום X, מודל COMSOL תלת־ממדי"><h3>מקורות קרינה: קליסטרון ←</h3><p>מודל COMSOL של קליסטרון ב־<bdi dir="ltr">9.4&nbsp;GHz</bdi>: חללי תהודה, קיבוץ אלומה ותותח אלקטרונים. מרחק הקיבוץ שונה מהתאוריה בפחות מ־0.3%.</p></a>
   </div>
 
   <h2>סימולציות נבחרות</h2>
-  <div class="grid showcase">
-    <a class="card" href="wifi-mamad.html"><img class="thumb" src="../assets/sim/home-thumb-wifi-safe-room.jpg" width="640" height="400" decoding="async" alt="מפת שדה Wi-Fi בדירה עם ממ״ד, סימולציית COMSOL"><h3>קליטת Wi‑Fi בממ״ד ←</h3><p>דירה עם ממ״ד מבטון מזוין: דלת פתוחה מול דלת סגורה.</p></a>
-    <a class="card" href="antennas.html#lens-horn"><img class="thumb" src="../assets/sim/home-thumb-lens-horn.jpg" width="640" height="400" decoding="async" alt="אנטנת שופר עם עדשת PTFE ושדה הגל המתמקד, הדמיית COMSOL"><h3>אנטנת שופר עם עדשה ←</h3><p>שופר מודפס ב־10 גיגה־הרץ: סימולציה, אב־טיפוס ומדידה.</p></a>
-    <a class="card" href="antennas.html#vivaldi"><img class="thumb" src="../assets/sim/home-thumb-vivaldi.jpg" width="640" height="400" decoding="async" alt="אנטנת ויוואלדי אנטיפודלית על מצע, מודל COMSOL"><h3>אנטנת ויוואלדי רחבת סרט ←</h3><p>סימולציה מ־2 עד 12 גיגה־הרץ: מקדם החזרה, הגבר ותבנית קרינה תלת־ממדית.</p></a>
-    <a class="card" href="radar.html#radome"><img class="thumb" src="../assets/sim/home-thumb-radome-77ghz.jpg" width="640" height="400" decoding="async" alt="אלומת מכ״ם ב־77 גיגה־הרץ עוברת דרך לוח פגוש, סימולציית COMSOL"><h3>מכ״ם רכב מאחורי פגוש ←</h3><p>השפעת עובי הפגוש על אלומה ב־77 גיגה־הרץ.</p></a>
+  <div class="grid three">
+    <a class="card" href="radar.html#radome"><img class="thumb" src="../assets/sim/home-thumb-radome-77ghz.jpg" width="640" height="400" decoding="async" alt="אלומת מכ״ם ב־77 GHz עוברת דרך לוח פגוש, סימולציית COMSOL"><h3>מכ״ם רכב מאחורי פגוש ←</h3><p>השפעת עובי הפגוש על אלומה ב־<bdi dir="ltr">77&nbsp;GHz</bdi>.</p></a>
+    <a class="card" href="antennas.html#vivaldi"><img class="thumb" src="../assets/sim/home-thumb-vivaldi.jpg" width="640" height="400" decoding="async" alt="אנטנת ויוואלדי אנטיפודלית על מצע, מודל COMSOL"><h3>אנטנת ויוואלדי רחבת סרט ←</h3><p>2 עד <bdi dir="ltr">12&nbsp;GHz</bdi>: מקדם החזרה, הגבר ותבנית קרינה תלת־ממדית.</p></a>
+    <a class="card" href="wifi-mamad.html"><img class="thumb" src="../assets/sim/home-thumb-wifi-safe-room.jpg" width="640" height="400" decoding="async" alt="מפת שדה Wi-Fi בדירה עם ממ״ד, סימולציית COMSOL"><h3>קליטת Wi‑Fi בממ״ד ←</h3><p>ממ״ד מבטון מזוין בדלת פתוחה ובדלת סגורה.</p></a>
   </div>
   <p><a href="simulations.html">לכל הסימולציות ←</a></p>
-
-  <h2>תחומי מחקר</h2>
-  <div class="grid">
-    <a class="card" href="accelerators.html"><h3>מאיצי חלקיקים קומפקטיים ו‑IFEL ←</h3>
-      <p>האצת אלקטרונים בלייזר אלקטרונים חופשיים הפוך (IFEL) עם אונדולטור סלילי: במודל, תוספת אנרגיה של <bdi dir="ltr">1.77 MeV</bdi> לאורך כ־22 ס״מ.</p></a>
-    <a class="card" href="radiation-sources.html"><h3>מקורות קרינת מיקרוגל ←</h3>
-      <p>מודלי COMSOL של קליסטרון ב־X-band: חללי תהודה, קיבוץ אלומה ותותח אלקטרונים, ותכנון של דגם מודפס ב־<bdi dir="ltr">4.9 GHz</bdi>.</p></a>
-    <a class="card" href="magnetics.html"><h3>מגנטיות יישומית ואונדולטורים ←</h3>
-      <p>אונדולטורים סליליים ממגנטים קבועים (NdFeB): סימולציה מגנטוסטטית, אבות טיפוס ומיפוי שדה.</p></a>
-    <a class="card" href="antennas.html"><h3>תכנון אנטנות ←</h3>
-      <p>אנטנות שופר, UWB וגלים מילימטריים, תכנון אנטנות וסימולציה אלקטרומגנטית מלאה ב‑COMSOL וב‑CST עם אימות
-      ניסויי.</p></a>
-    <a class="card" href="radar.html"><h3>מכ״ם גלים מילימטריים ומיקרו־דופלר ←</h3>
-      <p>מערכות מכ״ם 94 גיגה־הרץ לחישה מרחוק, גילוי רחפנים וסיווג מטרות, עם עיבוד אותות
-      ולמידת מכונה ב‑MATLAB.</p></a>
-  </div>
 
   <section class="capabilities" aria-labelledby="applied-capabilities">
     <h2 id="applied-capabilities">שיטות וכלים במחקר</h2>
@@ -151,13 +140,13 @@
     <div>
       <p class="rcs-home-kicker">מדריך COMSOL</p>
       <h2 id="rcs-home-title">שטח חתך מכ״ם של להב רחפן</h2>
-      <p>מחשבים את ההד מלוח מתכת ומלהב טרפזי בתדר <bdi dir="ltr">10 GHz</bdi> ובודקים איך הוא משתנה עם זווית הפגיעה.</p>
+      <p>מחשבים את ההד מלוח מתכת ומלהב טרפזי בתדר <bdi dir="ltr">10&nbsp;GHz</bdi> ובודקים איך הוא משתנה עם זווית הפגיעה.</p>
       <a href="comsol-rcs-drone-blade.html">למדריך ולתוצאות ←</a>
     </div>
     <figure class="rcs-motion">
       <img src="../assets/rcs-vs-angle-94ghz-poster.jpg" data-gif="../assets/rcs-vs-angle-94ghz.gif" width="1210" height="528" loading="lazy" decoding="async" alt="להב מסתובב ולצדו גרף של שטח חתך המכ״ם לפי זווית הסיבוב.">
       <button type="button" hidden>הפעלת האנימציה</button>
-      <figcaption>הדגמה ב־<bdi dir="ltr">94 GHz</bdi>. ההחזרה מהלהב המסתובב מוצגת ביחס לשיא.</figcaption>
+      <figcaption>הדגמה ב־<bdi dir="ltr">94&nbsp;GHz</bdi>. ההחזרה מהלהב המסתובב מוצגת ביחס לשיא.</figcaption>
     </figure>
   </section>
 

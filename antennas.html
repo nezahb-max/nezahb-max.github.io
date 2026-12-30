@@ -25,19 +25,23 @@
 <link rel="alternate" hreflang="he" href="https://nezahb-max.github.io/he/antennas.html">
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/antennas.html">
 <link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/site.js"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"Antenna Design and Full-Wave Simulation: Lens Horn, Antipodal Vivaldi and Printed Waveguide Mode Converter","about":["antenna design","horn antenna","dielectric lens antenna","antipodal Vivaldi antenna","ultra-wideband antenna","waveguide mode converter","antenna measurement","electromagnetic simulation","COMSOL Multiphysics","CST Studio Suite"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"url":"https://nezahb-max.github.io/antennas.html","mainEntityOfPage":"https://nezahb-max.github.io/antennas.html","image":"https://nezahb-max.github.io/assets/sim/antenna-lens-horn-field-3d-comsol.png","inLanguage":"en","dateModified":"2026-12-30","citation":["https://doi.org/10.3390/electronics14163191","https://doi.org/10.23919/PIERS-Fall62445.2025.11394043"]}
 </script>
 </head>
 <body>
-<header><div class="wrap"><nav>
+<header><div class="wrap"><nav aria-label="Main navigation">
   <a class="home" href="index.html">Dr. Nezah Balal</a>
-  <a href="accelerators.html">Accelerators</a>
-  <a href="radiation-sources.html">Klystron</a>
-  <a href="magnetics.html">Applied Magnetism</a>
-  <a href="antennas.html">Antennas</a><a href="radar.html">Radar</a>
-  <a href="simulations.html">Simulations</a>
-  <a href="he/antennas.html" lang="he">עברית</a>
+  <div class="links">
+    <a href="accelerators.html">Accelerators</a>
+    <a href="radiation-sources.html">Radiation Sources</a>
+    <a href="magnetics.html">Applied Magnetism</a>
+    <a aria-current="page" href="antennas.html">Antennas</a>
+    <a href="radar.html">Radar</a>
+    <a href="simulations.html">Simulations</a>
+  </div>
+  <a class="lang" href="he/antennas.html" lang="he">עברית</a>
 </nav></div></header>
 
 <main class="wrap">
@@ -56,11 +60,11 @@
   <h2 id="lens-horn">3D-printed horn with a focusing lens at 10 GHz</h2>
   <p>A conical horn spreads its beam once the wave leaves the aperture. A biconvex PTFE lens placed
     in the aperture turns the diverging wavefront into a converging one, so the power gathers in a
-    spot about 100 mm in front of the horn. The horn was 3D-printed and metallized, and the lens was
-    machined from PTFE (relative permittivity 2.2).</p>
+    spot about 100 mm in front of the horn. The horn was 3D-printed in ABS and coated with a copper-based
+    conductive paint. The lens was machined from PTFE (relative permittivity 2.2).</p>
 
   <figure>
-    <video autoplay muted loop playsinline poster="assets/sim/antenna-lens-horn-focusing-10ghz-comsol-poster.jpg" width="800" height="704" aria-label="COMSOL animation at 10 GHz of the electric field in a conical horn, alone (top) and with a PTFE lens (bottom); with the lens the wavefront converges to a focus about 100 mm in front of the aperture."><source src="assets/sim/antenna-lens-horn-focusing-10ghz-comsol.mp4" type="video/mp4"></video>
+    <video class="sim" controls preload="none" muted loop playsinline poster="assets/sim/antenna-lens-horn-focusing-10ghz-comsol-poster.jpg" width="800" height="704" aria-label="COMSOL animation at 10 GHz of the electric field in a conical horn, alone (top) and with a PTFE lens (bottom); with the lens the wavefront converges to a focus about 100 mm in front of the aperture."><source src="assets/sim/antenna-lens-horn-focusing-10ghz-comsol.mp4" type="video/mp4"></video>
     <figcaption>COMSOL, 10 GHz: the field E<sub>x</sub> over one phase cycle, horn alone (top) and horn
       with lens (bottom). The triangles mark the focus.</figcaption>
   </figure>
@@ -79,9 +83,9 @@
 
   <p>In the model the on-axis power peaks 101.5 mm in front of the aperture. The focal spot is about
     27 mm wide at half power (0.9 λ at 10 GHz), against 138 mm for the horn alone at the same
-    distance. In the measurement the axial power peaks 95 ± 5 mm from the
-    aperture. The model is 2D
-    axisymmetric, with perfectly conducting walls and a lossless lens.</p>
+    distance. The published measurement, made in 5 mm steps, places the focus
+    95 ± 5 mm from the aperture. With the lens in place the measured |S<sub>11</sub>| at 10 GHz is below −15 dB.
+    The model is 2D axisymmetric, with perfectly conducting walls and a lossless lens.</p>
 
   <figure>
     <img src="assets/photos/antenna-lens-horn-pattern-sim-vs-measured-published.jpg" width="794" height="567" decoding="async" loading="lazy" alt="Normalized radiation pattern of the printed horn without the lens at 10 GHz, from -20 to 20 degrees: simulation (line) and measurement with error bars (points).">
@@ -110,7 +114,7 @@
       <figcaption>COMSOL geometry: top copper (orange), bottom copper (blue), 50 Ω port (red).</figcaption>
     </figure>
     <figure>
-      <video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/antenna-vivaldi-pattern-3d-vs-frequency-poster.jpg" width="760" height="600" aria-label="Animated 3D realized-gain pattern of the Vivaldi antenna from 3 to 11 GHz in 1 GHz steps; the main beam points along the board toward the open end of the flare."><source data-src="assets/sim/antenna-vivaldi-pattern-3d-vs-frequency.mp4" type="video/mp4"></video>
+      <video class="sim" controls preload="none" muted loop playsinline poster="assets/sim/antenna-vivaldi-pattern-3d-vs-frequency-poster.jpg" width="760" height="600" aria-label="Animated 3D realized-gain pattern of the Vivaldi antenna from 3 to 11 GHz in 1 GHz steps; the main beam points along the board toward the open end of the flare."><source src="assets/sim/antenna-vivaldi-pattern-3d-vs-frequency.mp4" type="video/mp4"></video>
       <figcaption>Realized-gain pattern from 3 to 11 GHz, one frame per GHz.</figcaption>
     </figure>
   </div>
@@ -128,7 +132,7 @@
     the feed as a lumped port without a connector.</p>
 
   <figure>
-    <div class="wide"><img src="assets/sim/antenna-vivaldi-efield-board-3-6-10ghz.png" width="1400" height="471" decoding="async" loading="lazy" alt="Normalized electric-field magnitude in the board plane of the Vivaldi antenna at 3, 6 and 10 GHz, with the copper outlines of the two flares."></div>
+    <picture><source media="(max-width:600px)" srcset="assets/sim/antenna-vivaldi-efield-board-3-6-10ghz-narrow.png" width="620" height="1260"><img src="assets/sim/antenna-vivaldi-efield-board-3-6-10ghz.png" width="1400" height="471" decoding="async" loading="lazy" alt="Normalized electric-field magnitude in the board plane of the Vivaldi antenna at 3, 6 and 10 GHz, with the copper outlines of the two flares."></picture>
     <figcaption>|E| in the board plane at 3, 6 and 10 GHz (dB, normalized), with the copper outlines
       of the top (solid) and bottom (dashed) layers.</figcaption>
   </figure>
@@ -141,7 +145,9 @@
     12 GHz and compared with CST Microwave Studio.</p>
   <p>The measured |S<sub>11</sub>| at 10 GHz is <strong>−20 dB</strong> for the plastic prototype and
     <strong>−18 dB</strong> for the metal one, and both stay below −15 dB from 9 to 11 GHz. The simulation,
-    with perfectly conducting walls, predicts less than −30 dB from 8 to 12 GHz.</p>
+    with perfectly conducting walls, predicts about −30 dB or lower from 8 to 12 GHz. The paper lists four possible
+    causes for the difference: surface roughness, the finite conductivity of the coating, manufacturing tolerances and
+    the flange connections.</p>
 
   <figure>
     <div class="wide"><img src="assets/sim/antenna-mode-converter-cst-efield-10ghz.jpg" width="1029" height="303" decoding="async" loading="lazy" alt="CST Microwave Studio electric-field arrows at 10 GHz in the mode converter: a vertical field, strongest at the center, across the rectangular input (left) and the TE11 pattern across the circular output (right)."></div>
@@ -156,6 +162,9 @@
     measure S-parameters and radiation patterns and compare them with the simulation of the same
     structure. The XYZ system also maps the field near an antenna, for example the power along the
     axis of the lens horn above.</p>
+  <p>Ka-band horns printed in PLA and in resin (SLA) were measured at 30 GHz next to a commercial standard-gain horn.
+    Their normalized radiation patterns closely follow that of the commercial horn
+    (<a href="https://doi.org/10.1109/PIERS-Spring66516.2025.11276221">PIERS-Spring 2025</a>).</p>
 
   <figure>
     <img src="assets/photos/antenna-xyz-scanning-system.jpg" width="1400" height="1050" decoding="async" loading="lazy" alt="The lab's XYZ scanning system: a motorized three-axis gantry on a table, facing the yellow 3D-printed horn on a tripod.">
@@ -166,9 +175,7 @@
   <h2>What the antenna models calculate</h2>
   <p>The full-wave model yields the reflection coefficient (return loss, S-parameters), near- and
     far-field radiation patterns, gain, aperture efficiency and bandwidth. This supports horn and UWB
-    antennas, waveguide-to-radiator transitions and rectangular-to-circular mode converters.
-    3D-printed Ka-band horns were measured at 30 GHz against a commercial
-    standard-gain horn (PIERS-Spring 2025).</p>
+    antennas, waveguide-to-radiator transitions and rectangular-to-circular mode converters.</p>
 
   <h2 id="publications">Selected antenna publications</h2>
   <ul class="publist">
@@ -208,6 +215,5 @@
  · Updated 30 December 2026 · <a href="privacy.html">Privacy</a></div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->
-<script>document.addEventListener("DOMContentLoaded",function(){var vs=document.querySelectorAll("video[data-lazy]");if(!("IntersectionObserver" in window)){vs.forEach(function(v){v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load()});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var v=e.target;v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load();var p=v.play();if(p)p.catch(function(){});io.unobserve(v)}})},{rootMargin:"300px"});vs.forEach(function(v){io.observe(v)})});</script>
 </body>
 </html>

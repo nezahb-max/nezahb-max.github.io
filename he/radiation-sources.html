@@ -26,21 +26,24 @@
 <meta name="theme-color" content="#0a5c8a">
 <meta name="author" content="ד&quot;ר נצח בלל (Dr. Nezah Balal)">
 <link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/site.js"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"מקורות קרינת מיקרוגל: קליסטרון במודלי COMSOL ודגם מודפס","description":"מודלי COMSOL של קליסטרון ב־X-band, מחלל התהודה וקיבוץ האלומה ועד תותח האלקטרונים והמוצא לגלבו, ותכנון של דגם מודפס בעל ארבעה חללים ב־4.9 GHz.","about":["קליסטרון","שפופרות מיקרוגל","חלל תהודה","תותח אלקטרונים","סימולציה ב-COMSOL"],"author":{"@id":"https://nezahb-max.github.io/#person"},"url":"https://nezahb-max.github.io/he/radiation-sources.html","mainEntityOfPage":"https://nezahb-max.github.io/he/radiation-sources.html","image":"https://nezahb-max.github.io/assets/sim/klystron-xband-cutaway-beam-comsol.jpg","inLanguage":"he","dateModified":"2026-12-30"}
 </script>
 </head>
 <body>
-<header><div class="wrap"><nav>
+<header><div class="wrap"><nav aria-label="ניווט ראשי">
   <a class="home" href="index.html">ד״ר נצח בלל</a>
-  <a href="accelerators.html">מאיצים</a>
-  <a href="radiation-sources.html">קליסטרון</a>
-  <a href="magnetics.html">מגנטיות יישומית</a>
-  <a href="antennas.html">אנטנות</a>
-  <a href="radar.html">מכ״ם</a>
-  <a href="simulations.html">סימולציות</a>
-  <a href="comsol-intro.html">קורס COMSOL</a>
-  <a href="../radiation-sources.html" lang="en">English</a>
+  <div class="links">
+    <a href="accelerators.html">מאיצים</a>
+    <a aria-current="page" href="radiation-sources.html">מקורות קרינה</a>
+    <a href="magnetics.html">מגנטיות יישומית</a>
+    <a href="antennas.html">אנטנות</a>
+    <a href="radar.html">מכ״ם</a>
+    <a href="simulations.html">סימולציות</a>
+    <a href="comsol-intro.html">קורס COMSOL</a>
+  </div>
+  <a class="lang" href="../radiation-sources.html" lang="en">English</a>
 </nav></div></header>
 
 <main class="wrap">
@@ -48,8 +51,8 @@
   <h1>מקורות קרינת מיקרוגל: קליסטרון</h1>
   <p class="lead">בקליסטרון, אלומת אלקטרונים בוואקום מוסרת חלק מהאנרגיה הקינטית שלה לגל אלקטרומגנטי
     ומגבירה אותו. קליסטרונים משמשים במשדרי מכ״ם, במאיצי חלקיקים ובתקשורת לוויינית. בדף מוצגים מודל COMSOL
-    של קליסטרון ב־<bdi dir="ltr">9.4 GHz</bdi>, עם תותח האלקטרונים וגלבו המוצא, ותכנון של דגם מודפס
-    ב־<bdi dir="ltr">4.9 GHz</bdi>.</p>
+    של קליסטרון ב־<bdi dir="ltr">9.4&nbsp;GHz</bdi>, עם תותח האלקטרונים וגלבו המוצא, ותכנון של דגם מודפס
+    ב־<bdi dir="ltr">4.9&nbsp;GHz</bdi>.</p>
 
   <figure>
     <img src="../assets/sim/klystron-xband-cutaway-beam-comsol.jpg" width="1400" height="856" decoding="async" alt="חתך תלת־ממדי מתוך COMSOL של קליסטרון בעל ארבעה חללים: תותח אלקטרונים משמאל, סולנואיד מיקוד מנחושת סביב מרחב הסחיפה, חלל המוצא והגלבו למעלה, קולט עם צלעות קירור מימין, ואלומה בתכלת לאורך הציר.">
@@ -63,18 +66,18 @@
       ובמרחב הסחיפה המהירים משיגים את האיטיים: האלומה מתקבצת לחבילות שחוזרות בתדר האות. חלל המוצא נמצא
       במרחק שבו ההרמוניה הראשונה של הזרם מרבית, וזרם החבילות מעורר בו שדה שיוצא לגלבו.</p>
     <figure>
-      <div class="wide"><video autoplay muted loop playsinline poster="../assets/sim/klystron-xband-bunching-comsol-poster.jpg" width="1800" height="440" aria-label="אנימציה מתוך COMSOL: אלקטרונים של אלומת 30 kV עוברים במרווח של חלל התהודה, מקבלים או מאבדים אנרגיה, ובהמשך מרחב הסחיפה מתקבצים לחבילות."><source src="../assets/sim/klystron-xband-bunching-comsol.mp4" type="video/mp4"></video></div>
-      <figcaption>היווצרות החבילות באלומה של <bdi dir="ltr">30 kV</bdi>, מעקב חלקיקים ב‑COMSOL בשדה של חלל הכניסה. הצבע מראה את
+      <div class="wide"><video class="sim" controls preload="none" muted loop playsinline poster="../assets/sim/klystron-xband-bunching-comsol-poster.jpg" width="1800" height="440" aria-label="אנימציה מתוך COMSOL: אלקטרונים של אלומת 30 kV עוברים במרווח של חלל התהודה, מקבלים או מאבדים אנרגיה, ובהמשך מרחב הסחיפה מתקבצים לחבילות."><source src="../assets/sim/klystron-xband-bunching-comsol.mp4" type="video/mp4"></video></div>
+      <figcaption>היווצרות החבילות באלומה של <bdi dir="ltr">30&nbsp;kV</bdi>, מעקב חלקיקים ב‑COMSOL בשדה של חלל הכניסה. הצבע מראה את
         האנרגיה שהאלקטרון קיבל או איבד במרווח. הציר הרדיאלי מוגדל פי ארבעה.</figcaption>
     </figure>
     <div class="grid">
       <figure>
         <img src="../assets/sim/klystron-xband-cavity-efield-3d-comsol.jpg" width="1400" height="856" decoding="async" loading="lazy" alt="חתך מסובב מתוך COMSOL של חלל תהודה (re-entrant) מנחושת: השדה החשמלי מרוכז במרווח הצר שבין שני קצות צינור האלומה.">
-        <figcaption>חלל התהודה ב־<bdi dir="ltr">9.4 GHz</bdi>: השדה החשמלי מרוכז במרווח שהאלומה עוברת בו.</figcaption>
+        <figcaption>חלל התהודה ב־<bdi dir="ltr">9.4&nbsp;GHz</bdi>: השדה החשמלי מרוכז במרווח שהאלומה עוברת בו.</figcaption>
       </figure>
       <div>
         <p>חלל התהודה נפתר במודל דו־ממדי צירי־סימטרי, וסקריפט הכוונון מעדכן את רדיוס החלל עד שהאופן היסודי
-          נמצא ב־<bdi dir="ltr">9.4 GHz</bdi>. הפסדי הדופן מחושבים מתנאי שפה עכבתי (<span lang="en" dir="ltr">impedance boundary condition</span>) של נחושת.</p>
+          נמצא ב־<bdi dir="ltr">9.4&nbsp;GHz</bdi>. הפסדי הדופן מחושבים מתנאי שפה עכבתי (<span lang="en" dir="ltr">impedance boundary condition</span>) של נחושת.</p>
         <ul>
           <li>Q0 של <strong>4,080</strong> עם דפנות נחושת</li>
           <li>R/Q של <strong>77 Ω</strong> (מוסכמת המעגל, <bdi dir="ltr">V²/(2ωU)</bdi>)</li>
@@ -88,7 +91,7 @@
     <div class="grid">
       <figure>
         <img src="../assets/sim/klystron-applegate-diagram-comsol.png" width="1339" height="945" decoding="async" loading="lazy" alt="דיאגרמת Applegate: מיקום האלקטרונים לאורך הציר כתלות בזמן. מסלולים אדומים של אלקטרונים שהואצו ומסלולים כחולים של אלקטרונים שהואטו מתכנסים סמוך לקו מקווקו של מישור הקיבוץ המרבי.">
-        <figcaption>דיאגרמת Applegate: אלקטרונים שהואצו (אדום) משיגים את אלה שהואטו (כחול) סמוך למישור הקיבוץ.</figcaption>
+        <figcaption>דיאגרמת Applegate לאלקטרונים סמוך לציר (<bdi dir="ltr">r = 0.2 mm</bdi>): אלקטרונים שהואצו (אדום) משיגים את אלה שהואטו (כחול). הקו המקווקו: מישור הקיבוץ שלהם, 101 מ״מ מהמרווח.</figcaption>
       </figure>
       <figure>
         <img src="../assets/sim/klystron-bunching-harmonic-vs-theory-comsol.png" width="1339" height="906" decoding="async" loading="lazy" alt="גרף ההרמוניה הראשונה של זרם האלומה כתלות במרחק מהמרווח: נקודות מחושבות ב‑COMSOL מונחות על עקומות התאוריה 2J1(X) ברדיוסים 0.2 ו־1.3 מ״מ.">
@@ -128,13 +131,13 @@
       </figure>
     </div>
     <p>קתודה כדורית קעורה פולטת זרם המוגבל על ידי המטען המרחבי (חוק צ׳יילד), ואלקטרודת המיקוד והאנודה מעצבות את השדה כך
-      שהאלומה מתכנסת לתוך צינור ברדיוס 2 מ״מ. השדה והמסלולים מחושבים בלולאה, עד שהזרם הנפלט מתייצב. התותח פולט 4.19 A ב־<bdi dir="ltr">30 kV</bdi> (פרוויאנס של <bdi dir="ltr">0.81 µP</bdi>) בצפיפות זרם ממוצעת של כ־9 A/cm² על
+      שהאלומה מתכנסת לתוך צינור ברדיוס 2 מ״מ. השדה והמסלולים מחושבים בלולאה, עד שהזרם הנפלט מתייצב. התותח פולט 4.19 A ב־<bdi dir="ltr">30&nbsp;kV</bdi> (פרוויאנס של <bdi dir="ltr">0.81 µP</bdi>) בצפיפות זרם ממוצעת של כ־9 A/cm² על
       הקתודה, והאלומה מגיעה למותן ברדיוס 1.1 מ״מ, כ־12 מ״מ אחרי שפת האנודה. בלי שדה מגנטי האלומה פוגעת בדופן
       הצינור כ־20 מ״מ אחרי המותן, ולכן בקליסטרון מקיף אותה סולנואיד מיקוד.</p>
   </section>
 
   <section id="printed-klystron">
-    <h2>דגם מודפס של קליסטרון ב־<bdi dir="ltr">4.9 GHz</bdi></h2>
+    <h2>תכנון של דגם קליסטרון מודפס ב־<bdi dir="ltr">4.9&nbsp;GHz</bdi></h2>
     <p>הדגם תוכנן להדפסת תלת־ממד בשני חצאים. בגוף ארבעה חללי תהודה לאורך צינור סחיפה משותף, והמשטחים הפנימיים
       מקבלים ציפוי מוליך. שלושת החללים הראשונים מתחברים לנתח רשתות דרך מחברי SMA, והרביעי מחובר דרך צמצם לגלבו
       WR-187. בורג בכל חלל מכוונן את תדר התהודה. הדגם מיועד למדידת תדרי התהודה, הצימוד ופילוג השדה לאורך הציר,
@@ -177,6 +180,5 @@
 </div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->
-<script>document.addEventListener("DOMContentLoaded",function(){var vs=document.querySelectorAll("video[data-lazy]");if(!("IntersectionObserver" in window)){vs.forEach(function(v){v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load()});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var v=e.target;v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load();var p=v.play();if(p)p.catch(function(){});io.unobserve(v)}})},{rootMargin:"300px"});vs.forEach(function(v){io.observe(v)})});</script>
 </body>
 </html>

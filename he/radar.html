@@ -26,72 +26,90 @@
 <meta name="theme-color" content="#0a5c8a">
 <meta name="author" content="ד&quot;ר נצח בלל (Dr. Nezah Balal)">
 <link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/site.js"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"מערכות מכ״ם גלים מילימטריים ומיקרו-דופלר לחישה מרחוק ולסיווג","about":["מכ״ם גלים מילימטריים","מיקרו־דופלר","גילוי רחפנים","סיווג מטרות","שטח חתך מכ״ם","מכ״ם רכב מאחורי פגוש"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"url":"https://nezahb-max.github.io/he/radar.html","mainEntityOfPage":"https://nezahb-max.github.io/he/radar.html","image":"https://nezahb-max.github.io/assets/photos/radar-94ghz-front-end-linear-track.jpg","citation":["https://doi.org/10.3390/s26154851","https://doi.org/10.3390/s26061921","https://doi.org/10.3390/rs17010091","https://doi.org/10.3390/electronics13101961","https://doi.org/10.3390/rs15184553","https://doi.org/10.3390/app12168178","https://doi.org/10.3390/s20174660"],"inLanguage":"he","dateModified":"2026-12-30"}
 </script>
 </head>
 <body>
-<header><div class="wrap"><nav>
+<header><div class="wrap"><nav aria-label="ניווט ראשי">
   <a class="home" href="index.html">ד״ר נצח בלל</a>
-  <a href="accelerators.html">מאיצים</a>
-  <a href="radiation-sources.html">קליסטרון</a>
-  <a href="magnetics.html">מגנטיות יישומית</a>
-  <a href="antennas.html">אנטנות</a>
-  <a href="radar.html">מכ״ם</a>
-  <a href="simulations.html">סימולציות</a>
-  <a href="comsol-intro.html">קורס COMSOL</a>
-  <a href="../radar.html" lang="en">English</a>
+  <div class="links">
+    <a href="accelerators.html">מאיצים</a>
+    <a href="radiation-sources.html">מקורות קרינה</a>
+    <a href="magnetics.html">מגנטיות יישומית</a>
+    <a href="antennas.html">אנטנות</a>
+    <a aria-current="page" href="radar.html">מכ״ם</a>
+    <a href="simulations.html">סימולציות</a>
+    <a href="comsol-intro.html">קורס COMSOL</a>
+  </div>
+  <a class="lang" href="../radar.html" lang="en">English</a>
 </nav></div></header>
 
 <main class="wrap">
   <p class="sub">מכ״ם · חישה · עיבוד אותות</p>
   <h1>מכ״ם בגלים מילימטריים וניתוח מיקרו־דופלר</h1>
-  <p class="lead">אני מפתח מערכות מכ״ם בתחום <bdi dir="ltr">W-band</bdi> בתדר 94 גיגה־הרץ. אורך הגל הקצר
+  <p class="lead">הקבוצה שלי מפתחת מערכות מכ״ם בתחום <bdi dir="ltr">W-band</bdi> בתדר <bdi dir="ltr">94&nbsp;GHz</bdi>. אורך הגל הקצר
     מאפשר לזהות תנועות קטנות לפי שינויים בפאזה ובהיסט הדופלר. בעזרת ניתוח מיקרו־דופלר, שיטות שערוך
-    ולמידת מכונה אני מחלץ מהאות מאפיינים לסיווג מטרות.</p>
+    ולמידת מכונה אנחנו מחלצים מהאות מאפיינים לסיווג מטרות.</p>
 
   <div class="grid">
     <figure>
       <img src="../assets/photos/radar-94ghz-front-end-linear-track.jpg" width="1050" height="1400" decoding="async" alt="יחידת ה‑RF של מכ״ם ב־94 גיגה־הרץ הבנויה מרכיבי גלבו WR-10 מצופי זהב על פלטת אלומיניום, עם אנטנת שופר המכוונת לאורך מסילה ישרה אל מחזיר פינתי.">
-      <figcaption>יחידת ה‑RF של המכ״ם במעבדה ב־94 גיגה־הרץ (רכיבי גלבו WR-10 ואנטנת שופר על פלטת אלומיניום),
+      <figcaption>יחידת ה‑RF של המכ״ם במעבדה ב־<bdi dir="ltr">94&nbsp;GHz</bdi> (רכיבי גלבו WR-10 ואנטנת שופר על פלטת אלומיניום),
         מכוונת לאורך מסילה ישרה אל מחזיר פינתי.</figcaption>
     </figure>
     <div>
       <h2>יישומים</h2>
-      
+      <p>אותו חיישן ואותה שרשרת עיבוד משמשים בכמה בעיות של חישה מרחוק:</p>
       <ul>
-        <li><strong>גילוי רחפנים וסיווג מטרות</strong> באמצעות חתימות מיקרו־דופלר ומסווגי למידת
-          מכונה, להפרדה בין רחפנים, כלי רכב ומטרות בעלות שטח חתך מכ״ם נמוך.</li>
+        <li><strong>סיווג מטרות</strong>: הבחנה בין אנשים הולכים, אנשים זוחלים וכלבים לפי חתימות מיקרו־דופלר
+          ולמידת מכונה (<em>Remote Sensing</em> 2023). גילוי רחפנים נחקר בסימולציה (<em>Sensors</em> 2026).</li>
         <li><strong>מדידה מרחוק</strong> של גובה כלי רכב למניעת פגיעות בגשרים, מתוך היחס בין שני
-          רכיבי דופלר (<a href="#height">תוצאות המדידה</a>).</li>
-        <li><strong>ניטור תקינות</strong> של טורבינות רוח ומכונות סובבות מתוך ספקטרום המיקרו־דופלר
-          שלהן.</li>
+          רכיבי דופלר ובלי תלות במהירות (<a href="#height">תוצאות המדידה</a>).</li>
+        <li><strong>ניטור תקינות (מחקר בעיצומו)</strong>: גילוי תקלות בטורבינות רוח ובמכונות סובבות מתוך
+          ספקטרום המיקרו־דופלר שלהן.</li>
         <li><strong>חישת בני אדם</strong>: גילוי רטט הקשור לדיבור (מחקר היתכנות, <em>Remote Sensing</em> 2025),
           גילוי נפילות וחתימות של תנועות גפיים. ניטור נשימה ודופק ללא מגע נמצא בעבודה.</li>
       </ul>
     </div>
   </div>
 
-  <h2 id="height">מדידת גובה במכ״ם 94 גיגה־הרץ</h2>
+  <h2 id="height">מדידת גובה במכ״ם <bdi dir="ltr">94&nbsp;GHz</bdi></h2>
   <p>המכ״ם רואה את הגג ואת הגלגלים של רכב מתקרב בזוויות שונות, ולכן היסט הדופלר של שני ההדים שונה. היחס בין
-    ההיסטים תלוי רק בגאומטריה. כשגובה המכ״ם והמרחק לרכב ידועים, מחשבים ממנו את גובה הרכב בלי לדעת את המהירות.
-    בדקנו את השיטה במעבדה על דגם מוקטן: שני מחזירים פינתיים על עגלה שנעה לאורך מסילה. מצלמה עקבה אחרי העגלה
-    וסיפקה את המרחק. הגובה חושב ברגע שבו היחס שנמדד במכ״ם התאים ליחס שחושב מהמעקב במצלמה. בשישה גבהים בין 20 ל־46 ס״מ השגיאה המוחלטת
-    הממוצעת הייתה <strong>0.60 ס״מ</strong>, וכל השגיאות היחסיות היו קטנות מ־3.3%.</p>
+    ההיסטים תלוי רק בגאומטריה, ולכן אין צורך לדעת את המהירות.
+    בדקנו את השיטה במעבדה על דגם מוקטן: שני מחזירים פינתיים על עגלה שנעה לאורך מסילה.</p>
+  <ol class="steps">
+    <li>המכ״ם מודד את שני היסטי הדופלר, ומחשבים את היחס ביניהם.</li>
+    <li>מצלמה עוקבת אחרי שני המחזירים. היא מספקת את המרחק ואת הזוויות, ומהן מחשבים ערך נוסף של אותו יחס.</li>
+    <li>ברגע ששני הערכים מתאימים מחשבים את הגובה מתוך היחס שנמדד במכ״ם, גובה המכ״ם הידוע והמרחק.</li>
+  </ol>
+  <p>בשישה גבהים בין 20 ל־46 ס״מ השגיאה המוחלטת הממוצעת הייתה <strong>0.60 ס״מ</strong>, וכל השגיאות היחסיות היו קטנות
+    מ־3.3%. השגיאה הגדולה ביותר, 1.5 ס״מ בגובה 46 ס״מ, התקבלה במרחק הגדול ביותר, 1.26 מ׳. לשימוש בכביש מוצע במאמר למדוד גם את המרחק
+    במכ״ם עצמו, באפנון תדר (FMCW).</p>
 
   <figure>
     <img src="../assets/photos/radar-height-setup-94ghz.jpg" width="1341" height="491" decoding="async" loading="lazy" alt="צילום של מערך המעבדה: המכ״ם על מעמד משמאל, מצלמה במרכז ושני מחזירים פינתיים על עגלה בקצה הימני של המסילה. קווים אדומים מסמנים את שני קווי הראייה.">
-    <figcaption>מערך הניסוי: מכ״ם 94 גיגה־הרץ (משמאל), מצלמה (במרכז) ושני מחזירים פינתיים המייצגים את הגג ואת הגלגלים (מימין). מתוך: <bdi><a href="https://doi.org/10.3390/s26061921">N. Steinmetz et al., Sensors 26, 1921 (2026)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></bdi>. התמונה נחתכה.</figcaption>
+    <figcaption>מערך הניסוי: מכ״ם <bdi dir="ltr">94&nbsp;GHz</bdi> (משמאל), מצלמה (במרכז) ושני מחזירים פינתיים המייצגים את הגג ואת הגלגלים (מימין). מתוך: <bdi><a href="https://doi.org/10.3390/s26061921">N. Steinmetz et al., Sensors 26, 1921 (2026)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></bdi>. התמונה נחתכה.</figcaption>
   </figure>
   <figure style="max-width:600px;margin-inline:auto">
     <img src="../assets/photos/radar-height-measured-vs-true.png" width="1281" height="780" decoding="async" loading="lazy" style="background:#fff" alt="הגובה הנמדד מול הגובה האמיתי בשישה מקרים בין 20 ל־46 ס״מ. הנקודות קרובות לקו המקווקו של התאמה מלאה.">
     <figcaption>הגובה הנמדד מול הגובה האמיתי בשישה מקרים. הקו המקווקו: התאמה מלאה. מתוך: <bdi><a href="https://doi.org/10.3390/s26061921">N. Steinmetz et al., Sensors 26, 1921 (2026)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></bdi>. התמונה נחתכה.</figcaption>
   </figure>
 
-  <h2>עיבוד אותות המכ״ם</h2>
-  <p>העבודה כוללת בחירת צורת גל ואנטנה, ניתוח זמן־תדר (ספקטרוגרמות), סינון מתואם, שערוך ברזולוציה גבוהה
-    וסיווג בלמידה עמוקה. האלגוריתמים כתובים ב־<strong>MATLAB</strong> ונבדקים על נתוני ניסוי ממכ״ם בתחום
-    <bdi dir="ltr">W-band</bdi>.</p>
+  <h2>מדידות ב־<bdi dir="ltr">94&nbsp;GHz</bdi></h2>
+  <p>האות הנדגם מעובד ב־<strong>MATLAB</strong>. התמרת פורייה בחלונות קצרים נותנת את הספקטרוגרמה, ומסננים מתואמים,
+    שיטות שערוך ברזולוציה גבוהה ורשתות נוירונים מחלצים ממנה את מאפייני המטרה.</p>
+  <table class="results rows" id="systems">
+    <caption>ארבעה ניסויים שפורסמו במכ״ם גל רציף (CW) ב־<bdi dir="ltr">94&nbsp;GHz</bdi>.</caption>
+    <thead><tr><th scope="col">ניסוי</th><th scope="col">מערך</th><th scope="col">מרחק</th><th scope="col">פרסום</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">הבחנה בין אנשים הולכים, אנשים זוחלים וכלבים</th><td data-l="מערך">אנטנת שופר אחת עם עדשה וסירקולטור, <bdi dir="ltr">25&nbsp;dBi</bdi>, אלומה של 8°</td><td data-l="מרחק">הולכים 5 עד 30 מ׳, כלבים 5 עד 20 מ׳, זוחלים 5 עד 10 מ׳</td><td data-l="פרסום"><bdi dir="ltr"><a href="https://doi.org/10.3390/rs15184553">Remote Sensing 15, 4553 (2023)</a></bdi></td></tr>
+      <tr><th scope="row">תנועות גפיים</th><td data-l="מערך">שתי אנטנות שופר עם עדשה, <bdi dir="ltr">30&nbsp;dBi</bdi>, דגימה ב־<bdi dir="ltr">10 kS/s</bdi></td><td class="n" data-l="מרחק">3 עד 25 מ׳</td><td data-l="פרסום"><bdi dir="ltr"><a href="https://doi.org/10.3390/s20174660">Sensors 20, 4660 (2020)</a></bdi></td></tr>
+      <tr><th scope="row">גובה רכב, דגם מוקטן</th><td data-l="מערך">שני מחזירים פינתיים על עגלה, דגימה ב־<bdi dir="ltr">10 kS/s</bdi></td><td class="n" data-l="מרחק">0.8 עד 1.3 מ׳</td><td data-l="פרסום"><bdi dir="ltr"><a href="https://doi.org/10.3390/s26061921">Sensors 26, 1921 (2026)</a></bdi></td></tr>
+      <tr><th scope="row">רטט הקשור לדיבור</th><td data-l="מערך">גביש רוטט ודיבור אנושי, דגימה ב־<bdi dir="ltr">50 kS/s</bdi></td><td class="n" data-l="מרחק">עד 60 ס״מ</td><td data-l="פרסום"><bdi dir="ltr"><a href="https://doi.org/10.3390/rs17010091">Remote Sensing 17, 91 (2025)</a></bdi></td></tr>
+    </tbody>
+  </table>
 
   <h2 id="rcs">שטח חתך מכ״ם (RCS)</h2>
   <p>שטח חתך המכ״ם קובע את ההספק המוחזר למכ״ם ואת יכולת הגילוי. אני מחשב אותו ב־COMSOL וב־MATLAB:
@@ -103,46 +121,52 @@
   </figure>
 
   <figure>
-    <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="../assets/rcs-vs-angle-94ghz-poster.jpg" width="1210" height="528" aria-label="שטח חתך מכ״ם מונוסטטי כתלות בזווית של להב מסתובב ב־94 גיגה־הרץ, מודל אופטיקה פיזיקלית."><source data-src="../assets/rcs-vs-angle-94ghz.mp4" type="video/mp4"></video></div>
-    <figcaption>‏RCS מונוסטטי כתלות בזווית עבור להב מסתובב ב־94 גיגה־הרץ (אופטיקה פיזיקלית),
+    <video data-narrow="../assets/rcs-vs-angle-94ghz-narrow" data-narrow-size="670 928" class="sim" controls preload="none" muted loop playsinline poster="../assets/rcs-vs-angle-94ghz-poster.jpg" width="1210" height="528" aria-label="שטח חתך מכ״ם מונוסטטי כתלות בזווית של להב מסתובב ב־94 גיגה־הרץ, מודל אופטיקה פיזיקלית."><source src="../assets/rcs-vs-angle-94ghz.mp4" type="video/mp4"></video>
+    <figcaption>‏RCS מונוסטטי כתלות בזווית עבור להב מסתובב ב־<bdi dir="ltr">94&nbsp;GHz</bdi> (אופטיקה פיזיקלית),
       החתימה הזוויתית שבבסיס סיווג מיקרו־דופלר של מטרות סובבות.</figcaption>
   </figure>
   <p><a class="cta" href="videos/rotating-blade-rcs-94ghz.html">צפייה באנימציית שטח חתך המכ״ם של להב מסתובב ←</a></p>
   <p><a href="comsol-rcs-drone-blade.html">מדריך מעשי לחישוב שטח חתך מכ״ם (RCS) ב־COMSOL ←</a></p>
 
-  <h2 id="micro-doppler">סימולציית מיקרו־דופלר של רחפן ב־94 גיגה־הרץ</h2>
+  <h2 id="micro-doppler">סימולציית מיקרו־דופלר של רחפן ב־<bdi dir="ltr">94&nbsp;GHz</bdi></h2>
   <p>כל להב נע לסירוגין לעבר המכ״ם וממנו בזמן שהרוטור מסתובב, ולכן ההד מכיל היסטי דופלר עד לזה של
     קצה הלהב. בספקטרוגרמה בחלון קצר זה נראה כהבזקי להב אנכיים, אחד בכל פעם שלהב חוצה
     את הניצב לקו הראייה. בחלון ארוך אותו אות מתפרק למסרקים של קווי HERM ‏(helicopter rotor
     modulation), במרווח של מספר הלהבים כפול קצב הסיבוב.</p>
 
   <figure>
-    <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="../assets/sim/radar-drone-micro-doppler-94ghz-poster.jpg" width="760" height="370" aria-label="ספקטרוגרמה מונפשת של רחפן מדומה ב־94 גיגה־הרץ: הבזקי להבים עד כ־±45 קילו־הרץ מופיעים כשהלהבים חוצים את הניצב לקו הראייה של המכ״ם."><source data-src="../assets/sim/radar-drone-micro-doppler-94ghz.mp4" type="video/mp4"></video></div>
-    <figcaption>משמאל: ארבעת הרוטורים במבט־על, מואטים פי 240. להב נצבע בכתום כשהוא חוצה את הניצב
-      לקו הראייה. מימין: ספקטרוגרמה בחלון של 0.75 אלפיות שנייה. ההבזקים מגיעים ל־±38 עד ±45
-      קילו־הרץ סביב קו הגוף וחוזרים כל 5.5 עד 6.5 אלפיות שנייה בכל רוטור.</figcaption>
+    <video data-narrow="../assets/sim/radar-drone-micro-doppler-94ghz-narrow" data-narrow-size="480 710" class="sim" controls preload="none" muted loop playsinline poster="../assets/sim/radar-drone-micro-doppler-94ghz-poster.jpg" width="760" height="370" aria-label="ספקטרוגרמה מונפשת של רחפן מדומה ב־94 גיגה־הרץ: הבזקי להבים עד כ־±45 קילו־הרץ מופיעים כשהלהבים חוצים את הניצב לקו הראייה של המכ״ם."><source src="../assets/sim/radar-drone-micro-doppler-94ghz.mp4" type="video/mp4"></video>
+    <figcaption><span class="on-wide">משמאל</span><span class="on-narrow">למעלה</span>: ארבעת הרוטורים במבט־על, מואטים פי 240. להב נצבע בכתום כשהוא חוצה את הניצב
+      לקו הראייה. <span class="on-wide">מימין</span><span class="on-narrow">למטה</span>: ספקטרוגרמה בחלון של 0.75 אלפיות שנייה. ההבזקים מגיעים ל־±38 עד <bdi dir="ltr">±45&nbsp;kHz</bdi> סביב קו הגוף וחוזרים כל 5.5 עד 6.5 אלפיות שנייה בכל רוטור.</figcaption>
   </figure>
 
   <figure>
-    <div class="wide"><img src="../assets/sim/radar-drone-micro-doppler-herm-lines.png" width="1400" height="710" decoding="async" loading="lazy" alt="ספקטרום בחלון ארוך של הרחפן המדומה: ארבעה מסרקי קווים משולבים במרווחים של 155, ‏164, ‏170 ו־181 הרץ, והספקטרום המלא התחום בדופלר של קצות הלהבים."></div>
+    <picture><source media="(max-width:600px)" srcset="../assets/sim/radar-drone-micro-doppler-herm-lines-narrow.png" width="620" height="1552"><img src="../assets/sim/radar-drone-micro-doppler-herm-lines.png" width="1400" height="710" decoding="async" loading="lazy" alt="ספקטרום בחלון ארוך של הרחפן המדומה: ארבעה מסרקי קווים משולבים במרווחים של 155, ‏164, ‏170 ו־181 הרץ, והספקטרום המלא התחום בדופלר של קצות הלהבים."></picture>
     <figcaption>קווי HERM מחלון של 0.5 שנייה של אותו אות: ארבעה מסרקים משולבים, אחד לכל רוטור,
-      במרווחים של 155, ‏164, ‏170 ו־181 הרץ (שני להבים כפול קצב הסיבוב).</figcaption>
+      במרווחים של 155, ‏164, ‏170 ו־<bdi dir="ltr">181&nbsp;Hz</bdi> (שני להבים כפול קצב הסיבוב).</figcaption>
   </figure>
 
   <p>המודל סוכם את ההחזרים ממפזרים נקודתיים לאורך להבים קשיחים (מכ״ם CW, רוטורים ב־4650 עד 5430 סל״ד).
-    דופלר הקצה, מחזור ההבזקים ומרווח הקווים מתאימים לנוסחאות הקינמטיות. כיפוף הלהבים ומדידות ב‑W-band מופיעים במאמר שלנו
-    ב‑<bdi><a href="https://doi.org/10.3390/s26154851"><em>Sensors</em> 26, 4851 (2026)</a></bdi>.</p>
+    דופלר הקצה, מחזור ההבזקים ומרווח הקווים מתאימים לנוסחאות הקינמטיות. במאמר
+    ב‑<bdi><a href="https://doi.org/10.3390/s26154851"><em>Sensors</em> 26, 4851 (2026)</a></bdi> נוסף כיפוף הלהבים, ומודל האות
+    נבדק מול מדידות של להב מסתובב יחיד בתחום <bdi dir="ltr">W-band</bdi>.</p>
 
-  <h2 id="radome">מכ״ם רכב מאחורי פגוש ב־77 גיגה־הרץ</h2>
+  <figure style="max-width:760px;margin-inline:auto">
+    <img src="../assets/photos/radar-single-blade-spectrogram-measured.jpg" width="1327" height="819" decoding="async" loading="lazy" alt="ספקטרוגרמה מדודה לאורך שנייה אחת, בין 1 ל־9 קילו־הרץ: כ־34 פסים אנכיים צרים ובהירים במרווחים שווים על רקע רועש כהה, שמגיעים לכ־8 קילו־הרץ.">
+    <figcaption>ספקטרוגרמה שנמדדה בתחום <bdi dir="ltr">W-band</bdi> מלהב מסתובב יחיד. בכל סיבוב מתקבלים שני הבזקים, וקצב הסיבוב שהותאם לאות
+      הוא <bdi dir="ltr">17.4&nbsp;Hz</bdi>. הקו הלבן: הקצה העליון של ההבזקים. מתוך: <bdi><a href="https://doi.org/10.3390/s26154851">Y. Balal et al., Sensors 26, 4851 (2026)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></bdi>. התמונה נחתכה.</figcaption>
+  </figure>
+
+  <h2 id="radome">מכ״ם רכב מאחורי פגוש ב־<bdi dir="ltr">77&nbsp;GHz</bdi></h2>
   <p>מכ״ם רכב מותקן מאחורי פגוש מפלסטיק, שמתנהג כשכבה דיאלקטרית. כשהעובי שלו הוא כפולה
     של חצי אורך גל בתוך הפלסטיק, ההחזרים משתי הפאות מבטלים זה את זה והגל עובר בהפסד קטן. בעובי
-    אחר חלק מההספק חוזר אל המכ״ם. ב־77 גיגה־הרץ אורך הגל בלוח (פרמיטיביות יחסית 2.82) הוא
+    אחר חלק מההספק חוזר אל המכ״ם. ב־<bdi dir="ltr">77&nbsp;GHz</bdi> אורך הגל בלוח (פרמיטיביות יחסית 2.82) הוא
     2.32 מ״מ, ולכן העוביים המותאמים הם 1.16, ‏2.32 ו־3.48 מ״מ.</p>
 
   <figure>
-    <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="../assets/sim/radar-radome-77ghz-thickness-sweep-poster.jpg" width="800" height="400" aria-label="אנימציית COMSOL ב־77 גיגה־הרץ: מערך מכ״ם של 8 מקורות משדר דרך לוח פגוש שעוביו משתנה מ־1 עד 4 מ״מ, ולצדו גרף ההספק המועבר והמוחזר כתלות בעובי."><source data-src="../assets/sim/radar-radome-77ghz-thickness-sweep.mp4" type="video/mp4"></video></div>
-    <figcaption>משמאל: השדה של מערך בן 8 מקורות העובר דרך הלוח, כשהעובי משתנה מ־1 עד 4 מ״מ.
-      מימין: ההספק המועבר והמוחזר לגל מישורי, COMSOL (נקודות) ופתרון אנליטי (קווים). בעובי לא
+    <video data-narrow="../assets/sim/radar-radome-77ghz-thickness-sweep-narrow" data-narrow-size="460 800" class="sim" controls preload="none" muted loop playsinline poster="../assets/sim/radar-radome-77ghz-thickness-sweep-poster.jpg" width="800" height="400" aria-label="אנימציית COMSOL ב־77 גיגה־הרץ: מערך מכ״ם של 8 מקורות משדר דרך לוח פגוש שעוביו משתנה מ־1 עד 4 מ״מ, ולצדו גרף ההספק המועבר והמוחזר כתלות בעובי."><source src="../assets/sim/radar-radome-77ghz-thickness-sweep.mp4" type="video/mp4"></video>
+    <figcaption><span class="on-wide">משמאל</span><span class="on-narrow">למעלה</span>: השדה של מערך בן 8 מקורות העובר דרך הלוח, כשהעובי משתנה מ־1 עד 4 מ״מ.
+      <span class="on-wide">מימין</span><span class="on-narrow">למטה</span>: ההספק המועבר והמוחזר לגל מישורי, COMSOL (נקודות) ופתרון אנליטי (קווים). בעובי לא
       מותאם עד 22% מההספק חוזר.</figcaption>
   </figure>
 
@@ -150,7 +174,7 @@
     <img src="../assets/sim/radar-radome-77ghz-field-beam30-comsol.jpg" width="1400" height="1100" decoding="async" loading="lazy" alt="מפת שדה מ‑COMSOL ב־77 גיגה־הרץ: אלומת מכ״ם מוטה ב־30 מעלות עוברת דרך לוח פגוש בעובי 2.90 מ״מ, וחלק ממנה מוחזר לצד המכ״ם.">
     <figcaption>COMSOL, אלומה מוטה ב־30° דרך לוח בעובי 2.90 מ״מ, רבע אורך גל מהעובי המותאם 3.48 מ״מ.
       חלק מהאלומה עובר וחלק מוחזר החזרה מראתית. בשדה הרחוק האלומה הראשית נחלשת ב־1.1 dB, ואונת
-      ההחזרה מגיעה ל־<bdi dir="ltr">−5.6 dB</bdi> ביחס לשיא האלומה ללא לוח. הערכים חושבו בזרמי הזנה שווים.</figcaption>
+      ההחזרה מגיעה ל־<bdi dir="ltr">−5.6&nbsp;dB</bdi> ביחס לשיא האלומה ללא לוח. הערכים חושבו בזרמי הזנה שווים.</figcaption>
   </figure>
 
   <figure>
@@ -172,7 +196,7 @@
       for W-Band Quadcopter Detection: A Physics-Informed Non-Coherent Detection Framework.
       <em>Sensors</em> 26, 4851 (2026).
       <a href="https://doi.org/10.3390/s26154851">doi:10.3390/s26154851</a></span></li>
-    <li>מערכת מכ״ם גלים מילימטריים ב־94 גיגה־הרץ למדידת גובה כלי רכב מרחוק למניעת פגיעות בגשרים.
+    <li>מערכת מכ״ם גלים מילימטריים ב־<bdi dir="ltr">94&nbsp;GHz</bdi> למדידת גובה כלי רכב מרחוק למניעת פגיעות בגשרים.
       <span lang="en" dir="ltr" style="display:block">Steinmetz N, Magori E, Balal Y, Sudai YB, <strong>Balal N</strong>. A 94 GHz Millimeter-Wave Radar
       System for Remote Vehicle Height Measurement to Prevent Bridge Collisions.
       <em>Sensors</em> 26, 1921 (2026).
@@ -211,7 +235,7 @@
       <li>סיווג מטרות והערכת ביצועים</li>
       <li>סימולציית RCS ופיזור אלקטרומגנטי</li>
       <li>פיתוח אלגוריתמים ב‑MATLAB וניתוח נתוני ניסוי</li>
-      <li>מדידות מעבדה ב־94 גיגה־הרץ עם ייחוס אופטי</li>
+      <li>מדידות מעבדה ב־<bdi dir="ltr">94&nbsp;GHz</bdi> עם ייחוס אופטי</li>
     </ul>
   </section>
 
@@ -227,6 +251,5 @@
 </div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->
-<script>document.addEventListener("DOMContentLoaded",function(){var vs=document.querySelectorAll("video[data-lazy]");if(!("IntersectionObserver" in window)){vs.forEach(function(v){v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load()});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var v=e.target;v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load();var p=v.play();if(p)p.catch(function(){});io.unobserve(v)}})},{rootMargin:"300px"});vs.forEach(function(v){io.observe(v)})});</script>
 </body>
 </html>

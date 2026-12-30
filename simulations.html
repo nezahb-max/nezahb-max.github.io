@@ -25,19 +25,23 @@
 <link rel="alternate" hreflang="he" href="https://nezahb-max.github.io/he/simulations.html">
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/simulations.html">
 <link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/site.js"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"Electromagnetic Simulation in COMSOL: Antennas, Propagation and Radar","description":"A gallery of electromagnetic simulations: Wi-Fi in an apartment with a safe room, a horn with a focusing lens at 10 GHz, an antipodal Vivaldi antenna, 77 GHz radar behind a bumper and quadcopter micro-Doppler at 94 GHz.","about":["electromagnetic simulation","COMSOL Multiphysics","antenna design","radio-wave propagation","radar"],"author":{"@id":"https://nezahb-max.github.io/#person"},"inLanguage":"en","datePublished":"2026-10-02","dateModified":"2026-12-30","url":"https://nezahb-max.github.io/simulations.html","mainEntityOfPage":"https://nezahb-max.github.io/simulations.html","citation":["https://doi.org/10.3390/electronics14163191","https://www.itu.int/rec/R-REC-P.2040/en"],"image":[{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/wifi-apartment-safe-room-comsol.gif","caption":"2.44 GHz Wi-Fi in an apartment with a safe room, door open, COMSOL simulation"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/antenna-lens-horn-focusing-10ghz-comsol.gif","caption":"10 GHz horn without and with a PTFE lens: the lens focuses the wave, COMSOL model"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/antenna-vivaldi-pattern-3d-vs-frequency.gif","caption":"3D realized-gain pattern of an antipodal Vivaldi antenna from 3 to 11 GHz, COMSOL simulation"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/radar-radome-77ghz-thickness-sweep.gif","caption":"77 GHz radar array radiating through a bumper panel whose thickness sweeps from 1 to 4 mm, COMSOL simulation"},{"@type":"ImageObject","contentUrl":"https://nezahb-max.github.io/assets/sim/radar-drone-micro-doppler-94ghz.gif","caption":"Simulated micro-Doppler of a quadcopter seen by a 94 GHz radar"}]}
 </script>
 </head>
 <body>
-<header><div class="wrap"><nav>
+<header><div class="wrap"><nav aria-label="Main navigation">
   <a class="home" href="index.html">Dr. Nezah Balal</a>
-  <a href="accelerators.html">Accelerators</a>
-  <a href="radiation-sources.html">Klystron</a>
-  <a href="magnetics.html">Applied Magnetism</a>
-  <a href="antennas.html">Antennas</a><a href="radar.html">Radar</a>
-  <a href="simulations.html">Simulations</a>
-  <a href="he/simulations.html" lang="he">עברית</a>
+  <div class="links">
+    <a href="accelerators.html">Accelerators</a>
+    <a href="radiation-sources.html">Radiation Sources</a>
+    <a href="magnetics.html">Applied Magnetism</a>
+    <a href="antennas.html">Antennas</a>
+    <a href="radar.html">Radar</a>
+    <a aria-current="page" href="simulations.html">Simulations</a>
+  </div>
+  <a class="lang" href="he/simulations.html" lang="he">עברית</a>
 </nav></div></header>
 
 <main class="wrap">
@@ -51,7 +55,7 @@
   <section id="wifi">
     <h2>Wi-Fi in an apartment with a safe room</h2>
     <figure>
-      <video autoplay muted loop playsinline poster="assets/sim/wifi-apartment-safe-room-comsol-poster.jpg" width="760" height="616" aria-label="Simulation animation of 2.44 GHz Wi-Fi waves in an apartment: the wave spreads from the access point in the living room and enters the safe room through its open door."><source src="assets/sim/wifi-apartment-safe-room-comsol.mp4" type="video/mp4"></video>
+      <video class="sim" controls preload="none" muted loop playsinline poster="assets/sim/wifi-apartment-safe-room-comsol-poster.jpg" width="760" height="616" aria-label="Simulation animation of 2.44 GHz Wi-Fi waves in an apartment: the wave spreads from the access point in the living room and enters the safe room through its open door."><source src="assets/sim/wifi-apartment-safe-room-comsol.mp4" type="video/mp4"></video>
       <figcaption>Wi-Fi wavefronts at 2.44 GHz, safe-room door open. COMSOL simulation.</figcaption>
     </figure>
     <div class="grid">
@@ -76,7 +80,7 @@
   <section id="lens-horn">
     <h2>Horn antenna with a focusing lens at 10 GHz</h2>
     <figure>
-      <video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/antenna-lens-horn-focusing-10ghz-comsol-poster.jpg" width="800" height="704" aria-label="Animation of the 10 GHz electric field: top, a horn without a lens and a diverging wave; bottom, the same horn with a PTFE lens and the wave converging to a focus in front of the aperture."><source data-src="assets/sim/antenna-lens-horn-focusing-10ghz-comsol.mp4" type="video/mp4"></video>
+      <video class="sim" controls preload="none" muted loop playsinline poster="assets/sim/antenna-lens-horn-focusing-10ghz-comsol-poster.jpg" width="800" height="704" aria-label="Animation of the 10 GHz electric field: top, a horn without a lens and a diverging wave; bottom, the same horn with a PTFE lens and the wave converging to a focus in front of the aperture."><source src="assets/sim/antenna-lens-horn-focusing-10ghz-comsol.mp4" type="video/mp4"></video>
       <figcaption>Top, the horn alone; bottom, with the PTFE lens. Animation built from COMSOL field data.</figcaption>
     </figure>
     <div class="grid">
@@ -102,7 +106,7 @@
   <section id="vivaldi">
     <h2>Wideband antipodal Vivaldi antenna</h2>
     <figure>
-      <video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/antenna-vivaldi-pattern-3d-vs-frequency-poster.jpg" width="760" height="600" aria-label="Animation of the 3D gain pattern of a Vivaldi antenna: each frame is a different frequency from 3 to 11 GHz, and the boresight gain rises with frequency."><source data-src="assets/sim/antenna-vivaldi-pattern-3d-vs-frequency.mp4" type="video/mp4"></video>
+      <video class="sim" controls preload="none" muted loop playsinline poster="assets/sim/antenna-vivaldi-pattern-3d-vs-frequency-poster.jpg" width="760" height="600" aria-label="Animation of the 3D gain pattern of a Vivaldi antenna: each frame is a different frequency from 3 to 11 GHz, and the boresight gain rises with frequency."><source src="assets/sim/antenna-vivaldi-pattern-3d-vs-frequency.mp4" type="video/mp4"></video>
       <figcaption>3D realized-gain pattern, one frame per GHz from 3 to 11 GHz. COMSOL simulation.</figcaption>
     </figure>
     <div class="grid">
@@ -127,8 +131,8 @@
   <section id="radome">
     <h2>77 GHz automotive radar behind a bumper</h2>
     <figure>
-      <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/radar-radome-77ghz-thickness-sweep-poster.jpg" width="800" height="400" aria-label="Animation: left, the field of a 77 GHz radar array passing through a bumper panel of changing thickness; right, transmitted and reflected power against panel thickness."><source data-src="assets/sim/radar-radome-77ghz-thickness-sweep.mp4" type="video/mp4"></video></div>
-      <figcaption>Left, the array field through the panel; right, transmitted and reflected power against thickness.
+      <video data-narrow="assets/sim/radar-radome-77ghz-thickness-sweep-narrow" data-narrow-size="460 800" class="sim" controls preload="none" muted loop playsinline poster="assets/sim/radar-radome-77ghz-thickness-sweep-poster.jpg" width="800" height="400" aria-label="Animation: left, the field of a 77 GHz radar array passing through a bumper panel of changing thickness; right, transmitted and reflected power against panel thickness."><source src="assets/sim/radar-radome-77ghz-thickness-sweep.mp4" type="video/mp4"></video>
+      <figcaption><span class="on-wide">Left</span><span class="on-narrow">Top</span>, the array field through the panel; <span class="on-wide">right</span><span class="on-narrow">bottom</span>, transmitted and reflected power against thickness.
         COMSOL simulation.</figcaption>
     </figure>
     <div class="grid">
@@ -153,8 +157,8 @@
   <section id="micro-doppler">
     <h2>Quadcopter micro-Doppler at 94 GHz</h2>
     <figure>
-      <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/radar-drone-micro-doppler-94ghz-poster.jpg" width="760" height="370" aria-label="Animation: left, a top view of the four rotors of a quadcopter; right, the spectrogram of a 94 GHz radar return in which each blade crossing produces a vertical flash."><source data-src="assets/sim/radar-drone-micro-doppler-94ghz.mp4" type="video/mp4"></video></div>
-      <figcaption>Left, the four rotors slowed 240 times. Right, the spectrogram, where each blade crossing produces a
+      <video data-narrow="assets/sim/radar-drone-micro-doppler-94ghz-narrow" data-narrow-size="480 710" class="sim" controls preload="none" muted loop playsinline poster="assets/sim/radar-drone-micro-doppler-94ghz-poster.jpg" width="760" height="370" aria-label="Animation: left, a top view of the four rotors of a quadcopter; right, the spectrogram of a 94 GHz radar return in which each blade crossing produces a vertical flash."><source src="assets/sim/radar-drone-micro-doppler-94ghz.mp4" type="video/mp4"></video>
+      <figcaption><span class="on-wide">Left</span><span class="on-narrow">Top</span>, the four rotors slowed 240 times. <span class="on-wide">Right</span><span class="on-narrow">Bottom</span>, the spectrogram, where each blade crossing produces a
         vertical flash.</figcaption>
     </figure>
     <p>A simulation of the 94 GHz CW radar return from a four-rotor drone. Each blade is a line of point scatterers,
@@ -207,6 +211,5 @@
  · Updated 30 December 2026 · <a href="privacy.html">Privacy</a></div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->
-<script>document.addEventListener("DOMContentLoaded",function(){var vs=document.querySelectorAll("video[data-lazy]");if(!("IntersectionObserver" in window)){vs.forEach(function(v){v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load()});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var v=e.target;v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load();var p=v.play();if(p)p.catch(function(){});io.unobserve(v)}})},{rootMargin:"300px"});vs.forEach(function(v){io.observe(v)})});</script>
 </body>
 </html>

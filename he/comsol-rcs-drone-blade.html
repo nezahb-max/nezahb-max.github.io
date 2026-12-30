@@ -18,6 +18,7 @@
 <meta name="theme-color" content="#0a5c8a">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/site.js"></script>
 <link rel="stylesheet" href="../assets/comsol-course.css">
 <link rel="stylesheet" href="../assets/comsol-rcs.css">
 <script defer src="../assets/rcs-motion.js"></script>
@@ -29,14 +30,16 @@
 <a class="course-skip" href="#course-content">דלגו לתוכן</a>
 <header><div class="wrap"><nav aria-label="ניווט ראשי">
   <a class="home" href="index.html">ד״ר נצח בלל</a>
-  <a href="accelerators.html">מאיצים</a>
-  <a href="radiation-sources.html">קליסטרון</a>
-  <a href="magnetics.html">מגנטיות יישומית</a>
-  <a href="antennas.html">אנטנות</a>
-  <a href="radar.html">מכ״ם</a>
-  <a href="simulations.html">סימולציות</a>
-  <a href="comsol-intro.html">קורס COMSOL</a>
-  <a href="../index.html" lang="en">English</a>
+  <div class="links">
+    <a href="accelerators.html">מאיצים</a>
+    <a href="radiation-sources.html">מקורות קרינה</a>
+    <a href="magnetics.html">מגנטיות יישומית</a>
+    <a href="antennas.html">אנטנות</a>
+    <a href="radar.html">מכ״ם</a>
+    <a href="simulations.html">סימולציות</a>
+    <a href="comsol-intro.html">קורס COMSOL</a>
+  </div>
+  <a class="lang" href="../index.html" lang="en">English</a>
 </nav></div></header>
 <main class="wrap" id="course-content">
   <nav class="course-breadcrumb" aria-label="מיקום באתר">
@@ -146,15 +149,15 @@ Ebz = 0</code></pre>
       </figure>
     </div>
     <h3>השפעת הרשת וגודל תחום האוויר</h3>
-    <p>הרצנו שוב את שני המודלים ב־<bdi dir="ltr">0°, 10°, 30°, 60°</bdi>. כשהקטנו את גודל האלמנט המרבי בכ־20%, השינוי הגדול ביותר היה <bdi dir="ltr">0.11 dB</bdi>. כשהגדלנו את רדיוס תחום האוויר מ־49 ל־59 מ״מ, באותן הגדרות רשת בסיס, השינוי הגדול ביותר היה <bdi dir="ltr">0.53 dB</bdi>. הבדיקה נותנת סדר גודל לרגישות בזוויות שנבדקו. סמוך לשפל בגרף כדאי לבדוק זוויות צפופות יותר ולחזור על בדיקת הרשת.</p>
+    <p>הרצנו שוב את שני המודלים ב־<bdi dir="ltr">0°, 10°, 30°, 60°</bdi>. כשהקטנו את גודל האלמנט המרבי בכ־20%, השינוי הגדול ביותר היה <bdi dir="ltr">0.11&nbsp;dB</bdi>. כשהגדלנו את רדיוס תחום האוויר מ־49 ל־59 מ״מ, באותן הגדרות רשת בסיס, השינוי הגדול ביותר היה <bdi dir="ltr">0.53&nbsp;dB</bdi>. הבדיקה נותנת סדר גודל לרגישות בזוויות שנבדקו. סמוך לשפל בגרף כדאי לבדוק זוויות צפופות יותר ולחזור על בדיקת הרשת.</p>
     <p>הלוח והלהב בתרגיל הם מוליכים מושלמים, ללא מבנה פנימי או חומרים מרוכבים. התוצאות מיועדות ללימוד ולהשוואה בין המודלים. כדי להעריך להב אמיתי צריך להגדיר גם את צורתו, תכונות החומר ותנאי המדידה.</p>
     <p><strong>תרגיל להמשך:</strong> חשבו שוב ב־<bdi dir="ltr">10°</bdi>, הפעם עם קיטוב במישור הפגיעה: הכפילו את גורם המופע ב־<bdi dir="ltr">E0*(cos(alpha),0,sin(alpha))</bdi>. בדקו אם ההחזר משתנה גם כשהזווית נשארת קבועה.</p>
   </section>
 
   <section id="blade-rotation" aria-labelledby="rotation-title">
     <h2 id="rotation-title">להב מסתובב ב־94 GHz</h2>
-    <p>באנימציה שבראש הדף, להב יחיד מסתובב סיבוב שלם סביב ציר הרוטור והמכ״ם נמצא בזווית הגבהה של <bdi dir="ltr">25°</bdi> מעל מישור הסיבוב. החישוב ב־<bdi dir="ltr">94 GHz</bdi> משתמש בקירוב אופטיקה פיזיקלית ללהב מוליך מושלם. מחשבים את התרומה של כל משולש שפונה למכ״ם תוך התחשבות בשינוי המופע על פני המשולש, ומחברים את התרומות לפני חישוב ההספק.</p>
-    <p>בתרגיל ה־COMSOL הזווית נמדדת מהניצב לפאה; באנימציה היא מתארת סיבוב סביב הציר. בציר האנכי של האנימציה <bdi dir="ltr">0 dB</bdi> הוא שיא הסריקה; קובץ ה־CSV מציג ערכים מוחלטים ב־<bdi dir="ltr">dBsm</bdi>. גם התדר והגאומטריה שונים, ולכן לא מצפים שהשיאים בשני הגרפים יופיעו באותן זוויות. ההדגמה מחשבת את עוצמת ההחזרה, ואינה ספקטרוגרמה של מיקרו־דופלר.</p>
+    <p>באנימציה שבראש הדף, להב יחיד מסתובב סיבוב שלם סביב ציר הרוטור והמכ״ם נמצא בזווית הגבהה של <bdi dir="ltr">25°</bdi> מעל מישור הסיבוב. החישוב ב־<bdi dir="ltr">94&nbsp;GHz</bdi> משתמש בקירוב אופטיקה פיזיקלית ללהב מוליך מושלם. מחשבים את התרומה של כל משולש שפונה למכ״ם תוך התחשבות בשינוי המופע על פני המשולש, ומחברים את התרומות לפני חישוב ההספק.</p>
+    <p>בתרגיל ה־COMSOL הזווית נמדדת מהניצב לפאה; באנימציה היא מתארת סיבוב סביב הציר. בציר האנכי של האנימציה <bdi dir="ltr">0&nbsp;dB</bdi> הוא שיא הסריקה; קובץ ה־CSV מציג ערכים מוחלטים ב־<bdi dir="ltr">dBsm</bdi>. גם התדר והגאומטריה שונים, ולכן לא מצפים שהשיאים בשני הגרפים יופיעו באותן זוויות. ההדגמה מחשבת את עוצמת ההחזרה, ואינה ספקטרוגרמה של מיקרו־דופלר.</p>
     <p>בסריקה במרווחים של מעלה אחת התקבל שיא של <bdi dir="ltr">−37.6 dBsm</bdi> בזווית סיבוב של <bdi dir="ltr">267°</bdi>. זהו חישוב בקירוב, שבו עקיפה בשפות הלהב והחזרות מרובות אינן נכללות.</p>
     <p><a href="videos/rotating-blade-rcs-94ghz.html">לצפייה בהדגמה המלאה של הלהב ב־94 GHz</a></p>
   </section>

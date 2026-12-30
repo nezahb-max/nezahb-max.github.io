@@ -26,21 +26,24 @@
 <meta name="theme-color" content="#0a5c8a">
 <meta name="author" content="ד&quot;ר נצח בלל (Dr. Nezah Balal)">
 <link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/site.js"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"האצת חלקיקים קומפקטית במנגנון לייזר אלקטרונים חופשיים הפוך (IFEL)","description":"מאיץ חלקיקים קומפקטי: גל טרה־הרץ בקיטוב מעגלי ואונדולטור סלילי שהפסיעה והשדה שלו משתנים לאורכו מאיצים אלקטרון יחסותי מ־1.20 ל־2.97 MeV, במודל COMSOL Multiphysics.","about":["מאיץ חלקיקים קומפקטי","לייזר אלקטרונים חופשיים הפוך","אונדולטור סלילי","האצה בגלי טרה־הרץ"],"author":{"@id":"https://nezahb-max.github.io/#person"},"url":"https://nezahb-max.github.io/he/accelerators.html","mainEntityOfPage":"https://nezahb-max.github.io/he/accelerators.html","image":"https://nezahb-max.github.io/assets/ifel-compact-accelerator-poster.jpg","citation":["https://doi.org/10.1063/5.0199053","https://doi.org/10.1063/5.0060778","https://doi.org/10.1103/PhysRevAccelBeams.20.122401","https://doi.org/10.1063/1.4934495","https://doi.org/10.1109/TPS.2014.2381293"],"inLanguage":"he","dateModified":"2026-12-30"}
 </script>
 </head>
 <body>
-<header><div class="wrap"><nav>
+<header><div class="wrap"><nav aria-label="ניווט ראשי">
   <a class="home" href="index.html">ד״ר נצח בלל</a>
-  <a href="accelerators.html">מאיצים</a>
-  <a href="radiation-sources.html">קליסטרון</a>
-  <a href="magnetics.html">מגנטיות יישומית</a>
-  <a href="antennas.html">אנטנות</a>
-  <a href="radar.html">מכ״ם</a>
-  <a href="simulations.html">סימולציות</a>
-  <a href="comsol-intro.html">קורס COMSOL</a>
-  <a href="../accelerators.html" lang="en">English</a>
+  <div class="links">
+    <a aria-current="page" href="accelerators.html">מאיצים</a>
+    <a href="radiation-sources.html">מקורות קרינה</a>
+    <a href="magnetics.html">מגנטיות יישומית</a>
+    <a href="antennas.html">אנטנות</a>
+    <a href="radar.html">מכ״ם</a>
+    <a href="simulations.html">סימולציות</a>
+    <a href="comsol-intro.html">קורס COMSOL</a>
+  </div>
+  <a class="lang" href="../accelerators.html" lang="en">English</a>
 </nav></div></header>
 
 <main class="wrap">
@@ -48,13 +51,12 @@
   <h1>מאיץ חלקיקים קומפקטי בשיטת IFEL</h1>
   <p class="lead">ב<strong>לייזר אלקטרונים חופשיים הפוך (IFEL)</strong>, גל אלקטרומגנטי מעביר אנרגיה
     לאלומת אלקטרונים יחסותית בתוך אונדולטור סלילי. במודל המוצג אלקטרון צובר
-    <bdi dir="ltr">1.77 MeV</bdi> לאורך כ־22 ס״מ, בממוצע <bdi dir="ltr">8.1 MV/m</bdi>.</p>
+    <bdi dir="ltr">1.77&nbsp;MeV</bdi> לאורך כ־22 ס״מ, בממוצע <bdi dir="ltr">8.1 MV/m</bdi>.</p>
 
   <figure>
-    <video autoplay muted loop playsinline poster="../assets/ifel-compact-accelerator-poster.jpg" width="1100" height="618" aria-label="סימולציית COMSOL של האצה קומפקטית בלייזר אלקטרונים חופשיים הפוך (IFEL): אלקטרון יחסותי באונדולטור סלילי שהפסיעה והשדה שלו משתנים לאורכו מואץ בגל טרה־הרץ בקיטוב מעגלי, ואנרגייתו עולה מ־1.2 ל־2.97 MeV."><source src="../assets/ifel-compact-accelerator.mp4" type="video/mp4"></video>
-    <figcaption>האצת IFEL במודל COMSOL Multiphysics: אלקטרון יחסותי באונדולטור סלילי, מואץ בגל טרה־הרץ בקיטוב
-      מעגלי. האנרגיה הקינטית עולה מ־1.20 ל־<bdi dir="ltr">2.97 MeV</bdi>. השינוי ההדרגתי בפסיעה ובשדה לאורך האונדולטור, המותאם
-      לתנאי התהודה, שומר את האלקטרון בפאזה עם הגל.</figcaption>
+    <div class="wide"><video class="sim" controls preload="none" muted loop playsinline poster="../assets/ifel-compact-accelerator-poster.jpg" width="1100" height="618" aria-label="סימולציית COMSOL של האצה קומפקטית בלייזר אלקטרונים חופשיים הפוך (IFEL): אלקטרון יחסותי באונדולטור סלילי שהפסיעה והשדה שלו משתנים לאורכו מואץ בגל טרה־הרץ בקיטוב מעגלי, ואנרגייתו עולה מ־1.2 ל־2.97 MeV."><source src="../assets/ifel-compact-accelerator.mp4" type="video/mp4"></video></div>
+    <figcaption>האצת IFEL ב־COMSOL Multiphysics. משמאל: מסלול האלקטרון (בצהוב) באונדולטור סלילי. שני הסלילים עוקבים אחרי מחזור
+      האונדולטור, והרדיוס שלהם צויר להמחשה. מימין: האנרגיה הקינטית, מ־1.20 עד <bdi dir="ltr">2.97&nbsp;MeV</bdi>, ומחזור האונדולטור והשדה לאורך הדרך.</figcaption>
   </figure>
   <p><a class="cta" href="videos/ifel-compact-accelerator.html">צפייה באנימציית האצת IFEL ←</a></p>
 
@@ -69,9 +71,19 @@
   <h2>חישוב מסלול האלקטרון ב־COMSOL</h2>
   <p>המסלול מחושב ב‑COMSOL Multiphysics ממשוואת התנועה היחסותית המלאה תחת כוח לורנץ, בשדה הכולל
     של האונדולטור הסלילי וגל הטרה־הרץ. התוצאות הן מסלול האלקטרון בתלת־ממד, עקומת
-    תוספת האנרגיה לאורך מקטע האינטראקציה ופרופיל השינוי ההדרגתי השומר על התאמת הפאזה.</p>
+    תוספת האנרגיה לאורך מקטע האינטראקציה ופרופיל השינוי ההדרגתי, השומר את האלקטרון קרוב לתהודה.</p>
 
-  
+  <h2 id="parameters">פרמטרי המודל</h2>
+  <table class="results text">
+    <tbody>
+      <tr><th scope="row">גל</th><td>גל מישורי ב־<bdi dir="ltr">0.60 THz</bdi> (אורך גל 0.5 מ״מ), קיטוב מעגלי, משרעת שדה <bdi dir="ltr">300 MV/m</bdi></td></tr>
+      <tr><th scope="row">אונדולטור</th><td>סלילי, המחזור גדל מ־7.5 ל־32.8 מ״מ, השדה יורד מ־1.0 ל־<bdi dir="ltr">0.23&nbsp;T</bdi>, ‏<bdi dir="ltr">K = 0.70</bdi> קבוע</td></tr>
+      <tr><th scope="row">אלקטרון</th><td><bdi dir="ltr">1.20&nbsp;MeV</bdi> בכניסה, <bdi dir="ltr">2.97&nbsp;MeV</bdi> אחרי 22 ס״מ</td></tr>
+      <tr><th scope="row">הנחות</th><td>אלקטרון יחיד בשדות נתונים. משרעת הגל קבועה לאורך המסלול. מטען מרחבי ופיזור אנרגיה לא נכללו.</td></tr>
+    </tbody>
+  </table>
+  <p>אותן משוואות נפתרו גם מחוץ ל־COMSOL בשיטת רונגה־קוטה, ושתי עקומות האנרגיה מתאימות עד כדי <bdi dir="ltr">0.1 keV</bdi>. המאמרים
+    שברשימה עוסקים באונדולטורים ובקרינה של חבילות אלקטרונים בתוכם.</p>
 
   <h2 id="publications">פרסומים על מאיצים ולייזרי אלקטרונים חופשיים</h2>
   <ul class="publist">

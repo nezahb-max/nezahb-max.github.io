@@ -23,19 +23,23 @@
 <link rel="alternate" hreflang="he" href="https://nezahb-max.github.io/he/magnetics.html">
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/magnetics.html">
 <link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/site.js"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"Magnetostatic Design of Permanent-Magnet Helical Undulators","about":["applied magnetism","permanent-magnet undulator","Halbach undulator","magnetostatic simulation","magnetic field map","magnetic field mapping","gaussmeter measurement"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"citation":["https://doi.org/10.1103/PhysRevAccelBeams.20.122401","https://doi.org/10.1063/5.0199053","https://doi.org/10.1109/TED.2023.3315250","https://doi.org/10.1016/j.nima.2026.171473","https://doi.org/10.1063/5.0060778","https://doi.org/10.1063/1.4934495"],"inLanguage":"en","dateModified":"2026-12-30"}
 </script>
 </head>
 <body>
-<header><div class="wrap"><nav>
+<header><div class="wrap"><nav aria-label="Main navigation">
   <a class="home" href="index.html">Dr. Nezah Balal</a>
-  <a href="accelerators.html">Accelerators</a>
-  <a href="radiation-sources.html">Klystron</a>
-  <a href="magnetics.html">Applied Magnetism</a>
-  <a href="antennas.html">Antennas</a><a href="radar.html">Radar</a>
-  <a href="simulations.html">Simulations</a>
-  <a href="he/magnetics.html" lang="he">עברית</a>
+  <div class="links">
+    <a href="accelerators.html">Accelerators</a>
+    <a href="radiation-sources.html">Radiation Sources</a>
+    <a aria-current="page" href="magnetics.html">Applied Magnetism</a>
+    <a href="antennas.html">Antennas</a>
+    <a href="radar.html">Radar</a>
+    <a href="simulations.html">Simulations</a>
+  </div>
+  <a class="lang" href="he/magnetics.html" lang="he">עברית</a>
 </nav></div></header>
 
 <main class="wrap">
@@ -64,22 +68,29 @@
     electrical discharge machining (EDM) and magnetized along its axis. Two helices with opposite magnetization are then
     screwed into one another.</p>
 
-  <table class="results">
-    <thead><tr><th scope="col">Prototype</th><th scope="col">Period</th><th scope="col">Inner diameter</th><th scope="col">Field on the axis</th></tr></thead>
+  <table class="results rows" id="fields">
+    <caption>Field on the axis of the assembled prototypes.</caption>
+    <thead><tr><th scope="col">Prototype</th><th scope="col">Period</th><th scope="col">Bore</th><th scope="col">Field on the axis</th><th scope="col">How it was obtained</th></tr></thead>
     <tbody>
-      <tr><td>Two NdFeB helices</td><td>20 mm</td><td>8 mm</td><td>0.53 T</td></tr>
-      <tr><td>Micro-undulator, two NdFeB helices</td><td>6 mm</td><td>1 mm</td><td>0.93 T</td></tr>
-      <tr><td>Hybrid micro-undulator, two NdFeB and two steel helices</td><td>6 mm</td><td>1 mm</td><td>1.5 T</td></tr>
+      <tr><th scope="row">Two NdFeB helices</th><td class="n" data-l="Period">20 mm</td><td class="n" data-l="Bore">8 mm</td><td class="n" data-l="Field on the axis">0.53 T</td><td data-l="How it was obtained">Analytical value, in agreement with CST and with a measurement on the axis</td></tr>
+      <tr><th scope="row">Micro-undulator, two NdFeB helices</th><td class="n" data-l="Period">6 mm</td><td class="n" data-l="Bore">1 mm</td><td class="n" data-l="Field on the axis">0.93 T ± 5%</td><td data-l="How it was obtained">CST calculation, checked against the field measured 5 mm from the axis</td></tr>
+      <tr><th scope="row">Hybrid micro-undulator, two NdFeB and two steel helices</th><td class="n" data-l="Period">6 mm</td><td class="n" data-l="Bore">1 mm</td><td class="n" data-l="Field on the axis">1.5 T ± 5%</td><td data-l="How it was obtained">CST calculation, checked against the field measured inside a single helix</td></tr>
     </tbody>
   </table>
-  <p>Measuring directly inside a 1 mm bore is difficult, so for the 6 mm prototypes the field on the axis was
-    determined by comparing Hall-probe measurements of the helices with a CST calculation. For the hybrid
-    prototype the accuracy is about 5%. The results appear in <a href="https://doi.org/10.1109/TED.2023.3315250">IEEE Trans. Electron Devices 70, 5911 (2023)</a> and in <a href="https://doi.org/10.1016/j.nima.2026.171473">Nucl. Instrum. Methods A 1088, 171473 (2026)</a>.</p>
+  <p>Direct measurement inside a 1 mm bore requires a very small sensor, so the field on the axis of the 6 mm prototypes was determined
+    indirectly. The results appear in <a href="https://doi.org/10.1109/TED.2023.3315250">IEEE Trans. Electron Devices 70, 5911 (2023)</a> and in <a href="https://doi.org/10.1016/j.nima.2026.171473">Nucl. Instrum. Methods A 1088, 171473 (2026)</a>.</p>
 
-  <figure style="max-width:640px;margin-inline:auto">
-    <img src="assets/photos/micro-undulator-hybrid-6mm.jpg" width="938" height="474" decoding="async" loading="lazy" alt="The assembled hybrid micro-undulator next to a millimeter ruler. The bright turns are the two NdFeB helices. The narrower steel helices sit inside the gaps between them. It is about 50 mm long.">
+  <figure style="max-width:520px;margin-inline:auto">
+    <img src="assets/photos/micro-undulator-hybrid-6mm.jpg" width="850" height="500" decoding="async" loading="lazy" alt="The assembled hybrid micro-undulator next to a millimeter ruler. The bright turns are the two NdFeB helices. The narrower steel helices sit inside the gaps between them. It is about 50 mm long.">
     <figcaption>The hybrid micro-undulator with a 6 mm period, next to a millimeter ruler. From: E. Magory et al.,
-      <a href="https://doi.org/10.1016/j.nima.2026.171473">Nucl. Instrum. Methods A 1088, 171473 (2026)</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>, cropped.</figcaption>
+      <a href="https://doi.org/10.18429/JACoW-IPAC2025-TUPS093">Proc. IPAC’25, TUPS093 (2025)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped.</figcaption>
+  </figure>
+
+  <figure style="max-width:760px;margin-inline:auto">
+    <img src="assets/photos/undulator-helix-field-measured-vs-cst.png" width="1439" height="758" decoding="async" loading="lazy" alt="Three plots of the field components Bx, By and Bz along the axis of one magnetized helix. The measured points follow the CST curves, with the largest differences near the two ends of the helix.">
+    <figcaption>Measured field (points) and CST calculation (lines) along one magnetized helix with a 20 mm period and an 8 mm bore.
+      The horizontal axis is in units of the period. The largest differences are near the ends of the helix. From: E. Bamberg et al.,
+      <a href="https://doi.org/10.1088/1742-6596/2687/3/032045">J. Phys.: Conf. Ser. 2687, 032045 (2024)</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</figcaption>
   </figure>
 
   <h2>Calculating fields and forces in magnet assemblies</h2>

@@ -6,7 +6,11 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 header{border-bottom:1px solid var(--line);background:#fff}
 nav{display:flex;gap:6px 18px;align-items:center;min-height:58px;padding:8px 0;flex-wrap:wrap}
 nav .home{font-weight:800;color:var(--ink);font-size:17px}
+nav .links{display:flex;flex-wrap:wrap;gap:6px 18px}
 nav a{color:var(--mut);font-size:14.5px;font-weight:600}
+nav .links [aria-current]{color:var(--acc);box-shadow:0 2px 0 var(--acc)}
+nav .links [aria-current]:hover{text-decoration:none}
+nav .lang{margin-inline-start:auto}
 h1{font-size:31px;line-height:1.22;margin:26px 0 8px;letter-spacing:-.2px}
 .sub{color:var(--acc);font-weight:700;font-size:15px;margin:0 0 6px;text-transform:uppercase;letter-spacing:.6px}
 h2{font-size:21px;margin:30px 0 10px}
@@ -15,7 +19,7 @@ p{margin:0 0 14px}.lead{font-size:18.5px;color:#2a3a45}
 .site-home{padding-block-start:30px}
 .site-home h1{margin-block-start:0}
 .site-home .lead{max-inline-size:68ch}
-figure{margin:22px 0}figure img{width:100%;border:1px solid var(--line);border-radius:10px;background:#0c1420}
+figure{margin:22px 0}figure img{width:100%;border:1px solid var(--line);border-radius:10px;background:#fff}
 figcaption{font-size:13px;color:var(--mut);margin-top:7px;text-align:center}
 main.wrap>.sub{margin-top:28px}main.wrap>.sub+h1{margin-top:4px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
@@ -43,8 +47,11 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0;color:var
 footer a{font-weight:600}
 .back{font-size:14px;color:var(--mut)}
 @media(max-width:600px){.grid,.capability-list{grid-template-columns:1fr}h1{font-size:25px}
-nav{gap:4px 12px;padding:9px 0}nav a{font-size:13.5px}nav .home{font-size:16px;width:100%}
-header nav a{padding-block:4px}.site-home{padding-block-start:22px}}
+header nav{gap:0 12px;padding:4px 0 0}header nav a{padding-block:10px}nav .home{font-size:16px}
+nav .links{order:3;flex:0 0 calc(100% + 22px);flex-wrap:nowrap;gap:20px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;margin-inline-end:-22px;padding-inline-end:22px;-webkit-mask-image:linear-gradient(to left,transparent,#000 34px);mask-image:linear-gradient(to left,transparent,#000 34px)}
+[dir="rtl"] nav .links{-webkit-mask-image:linear-gradient(to right,transparent,#000 34px);mask-image:linear-gradient(to right,transparent,#000 34px)}
+nav .links::-webkit-scrollbar{display:none}
+nav .links [aria-current]{box-shadow:inset 0 -3px 0 var(--acc)}.site-home{padding-block-start:22px}}
 
 /* Publications & FAQ (added 2026-08-16) */
 .publist{padding-inline-start:1.2em;margin:0 0 1em}
@@ -57,7 +64,7 @@ header nav a{padding-block:4px}.site-home{padding-block-start:22px}}
 figure img{height:auto}
 
 /* 2026-10-03: looping simulation videos replace GIFs */
-figure video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#0c1420}
+figure video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
 .card img.thumb{display:block;width:100%;height:auto;border-radius:8px;margin:0 0 10px;border:1px solid var(--line)}
 
 /* 2026-12-30: photo cards, results table, wide plots on phones */
@@ -65,9 +72,35 @@ figure video{display:block;width:100%;height:auto;border:1px solid var(--line);b
 .results{width:100%;border-collapse:collapse;margin:4px 0 16px;font-size:15px}
 .results th,.results td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
 .results thead th{color:var(--mut);font-size:13.5px}
-.results td+td{white-space:nowrap}
+.results:not(.text):not(.rows) td+td{white-space:nowrap}
+.results.text th{width:9em;color:var(--mut)}
 @media(max-width:600px){.grid.three{grid-template-columns:1fr}
 .wide{overflow-x:auto;direction:ltr;border-radius:10px}
 .wide>img,.wide>video{width:720px;max-width:none}
-.wide+figcaption::before{content:"Scroll the figure sideways. "}
-[dir="rtl"] .wide+figcaption::before{content:"אפשר לגלול את התמונה לצדדים. "}}
+.wide~figcaption::before{content:"Scroll the figure sideways. "}
+[dir="rtl"] .wide~figcaption::before{content:"אפשר לגלול את התמונה לצדדים. "}}
+
+/* 2026-12-30: animation button, figure versions for phones, compact cards */
+.sim-toggle{display:block;margin:8px 0 0;padding:6px 14px;min-height:36px;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--acc);font-family:inherit;font-size:13.5px;font-weight:600;line-height:1.4;cursor:pointer}
+.sim-toggle:hover{border-color:var(--acc);background:#edf6fa}
+.sim-toggle:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+.on-narrow{display:none}
+.note{font-size:14.5px;color:var(--mut)}
+@media(max-width:600px){.on-wide{display:none}.on-narrow{display:inline}
+.sim-toggle{min-height:42px}
+.site-home .card:has(.thumb){display:grid;grid-template-columns:116px 1fr;grid-template-rows:auto 1fr;gap:0 14px;padding:12px}
+.site-home .card img.thumb{grid-row:1/span 2;width:116px;height:100%;min-height:96px;max-height:132px;object-fit:cover;margin:0}
+.site-home .grid{gap:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 2026-12-30: tables with a source column; each row becomes a block on phones */
+.results caption{caption-side:top;text-align:start;color:var(--mut);font-size:14.5px;padding:0 0 6px}
+.results.rows tbody th{font-weight:600}
+@media(max-width:600px){.results.rows thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.results.rows,.results.rows caption,.results.rows tbody,.results.rows tr,.results.rows tbody th,.results.rows td{display:block}
+.results.rows tr{border-bottom:1px solid var(--line);padding:8px 0}
+.results.rows tbody th,.results.rows td{border:0;padding:2px 0}
+.results.rows td::before{content:attr(data-l) ": ";color:var(--mut)}}
+.steps{margin:0 0 1em;padding-inline-start:1.3em}
+.steps li{margin:.4em 0;line-height:1.55}
+.results.rows td.n{white-space:nowrap}

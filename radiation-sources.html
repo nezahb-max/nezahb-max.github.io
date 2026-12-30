@@ -26,20 +26,23 @@
 <meta name="theme-color" content="#0a5c8a">
 <meta name="author" content="Dr. Nezah Balal">
 <link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/site.js"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"Microwave radiation sources: klystron models in COMSOL and a 3D-printed model","description":"COMSOL models of an X-band klystron, from the resonant cavity and beam bunching to the electron gun and waveguide output, and the design of a 3D-printed four-cavity model at 4.9 GHz.","about":["Klystron","Vacuum electron devices","Resonant cavity","Electron gun","COMSOL simulation"],"author":{"@id":"https://nezahb-max.github.io/#person"},"url":"https://nezahb-max.github.io/radiation-sources.html","mainEntityOfPage":"https://nezahb-max.github.io/radiation-sources.html","image":"https://nezahb-max.github.io/assets/sim/klystron-xband-cutaway-beam-comsol.jpg","inLanguage":"en","dateModified":"2026-12-30"}
 </script>
 </head>
 <body>
-<header><div class="wrap"><nav>
+<header><div class="wrap"><nav aria-label="Main navigation">
   <a class="home" href="index.html">Dr. Nezah Balal</a>
-  <a href="accelerators.html">Accelerators</a>
-  <a href="radiation-sources.html">Klystron</a>
-  <a href="magnetics.html">Applied Magnetism</a>
-  <a href="antennas.html">Antennas</a>
-  <a href="radar.html">Radar</a>
-  <a href="simulations.html">Simulations</a>
-  <a href="he/radiation-sources.html" lang="he">עברית</a>
+  <div class="links">
+    <a href="accelerators.html">Accelerators</a>
+    <a aria-current="page" href="radiation-sources.html">Radiation Sources</a>
+    <a href="magnetics.html">Applied Magnetism</a>
+    <a href="antennas.html">Antennas</a>
+    <a href="radar.html">Radar</a>
+    <a href="simulations.html">Simulations</a>
+  </div>
+  <a class="lang" href="he/radiation-sources.html" lang="he">עברית</a>
 </nav></div></header>
 
 <main class="wrap">
@@ -63,7 +66,7 @@
       bunches that repeat at the signal frequency. The output cavity sits where the first harmonic of the beam current peaks, and the bunched
       current excites a field there that leaves through the waveguide.</p>
     <figure>
-      <div class="wide"><video autoplay muted loop playsinline poster="assets/sim/klystron-xband-bunching-comsol-poster.jpg" width="1800" height="440" aria-label="COMSOL animation: electrons of a 30 kV beam cross the cavity gap, gain or lose energy, and gather into bunches further along the drift region."><source src="assets/sim/klystron-xband-bunching-comsol.mp4" type="video/mp4"></video></div>
+      <div class="wide"><video class="sim" controls preload="none" muted loop playsinline poster="assets/sim/klystron-xband-bunching-comsol-poster.jpg" width="1800" height="440" aria-label="COMSOL animation: electrons of a 30 kV beam cross the cavity gap, gain or lose energy, and gather into bunches further along the drift region."><source src="assets/sim/klystron-xband-bunching-comsol.mp4" type="video/mp4"></video></div>
       <figcaption>Bunch formation in a 30 kV beam, COMSOL particle tracing in the field of the input cavity. Color shows
         the energy each electron gained or lost in the gap. The radial axis is stretched by a factor of four.</figcaption>
     </figure>
@@ -87,7 +90,7 @@
     <div class="grid">
       <figure>
         <img src="assets/sim/klystron-applegate-diagram-comsol.png" width="1339" height="945" decoding="async" loading="lazy" alt="Applegate diagram: axial position of electrons against time. Red trajectories of accelerated electrons and blue trajectories of decelerated electrons converge near the dashed line of the optimum bunching plane.">
-        <figcaption>Applegate diagram: accelerated electrons (red) catch up with decelerated ones (blue) near the bunching plane.</figcaption>
+        <figcaption>Applegate diagram for electrons near the axis (r = 0.2 mm): accelerated electrons (red) catch up with decelerated ones (blue). Dashed line: their bunching plane, 101 mm from the gap.</figcaption>
       </figure>
       <figure>
         <img src="assets/sim/klystron-bunching-harmonic-vs-theory-comsol.png" width="1339" height="906" decoding="async" loading="lazy" alt="First harmonic of the beam current against distance from the gap: COMSOL points lie on the 2J1(X) theory curves at radii 0.2 and 1.3 mm.">
@@ -134,7 +137,7 @@
   </section>
 
   <section id="printed-klystron">
-    <h2>3D-printed klystron model at 4.9 GHz</h2>
+    <h2>Design of a 3D-printed klystron model at 4.9 GHz</h2>
     <p>The model is designed for 3D printing in two halves. The body holds four resonant cavities along a common drift
       tube, and the inner surfaces receive a conductive coating. The first three cavities connect to a network analyzer
       through SMA connectors, and the fourth opens through an iris into a WR-187 waveguide. A screw in each cavity tunes
@@ -179,6 +182,5 @@
 </div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a9b2eaa64344cd7b48b491004ad8c1b"}'></script><!-- End Cloudflare Web Analytics -->
-<script>document.addEventListener("DOMContentLoaded",function(){var vs=document.querySelectorAll("video[data-lazy]");if(!("IntersectionObserver" in window)){vs.forEach(function(v){v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load()});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var v=e.target;v.querySelectorAll("source[data-src]").forEach(function(s){s.src=s.dataset.src});v.load();var p=v.play();if(p)p.catch(function(){});io.unobserve(v)}})},{rootMargin:"300px"});vs.forEach(function(v){io.observe(v)})});</script>
 </body>
 </html>
