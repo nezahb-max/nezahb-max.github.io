@@ -104,3 +104,6 @@ figure video{display:block;width:100%;height:auto;border:1px solid var(--line);b
 .steps{margin:0 0 1em;padding-inline-start:1.3em}
 .steps li{margin:.4em 0;line-height:1.55}
 .results.rows td.n{white-space:nowrap}
+.nw{white-space:nowrap}
+.credit{font-size:13px;color:var(--mut);margin:8px 0 0}
+.onpage{margin:22px 0 0;padding:10px 0;border-block:1px solid var(--line);font-size:14.5px;line-height:1.9}

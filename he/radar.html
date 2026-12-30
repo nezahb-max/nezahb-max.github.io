@@ -75,6 +75,8 @@
     </div>
   </div>
 
+  <p class="onpage"><a href="#height">מדידת גובה</a> · <a href="#measurements">מדידות</a> · <a href="#rcs">שטח חתך מכ״ם</a> · <a href="#micro-doppler">מיקרו־דופלר של רחפן</a> · <a href="#radome">מכ״ם מאחורי פגוש</a> · <a href="#publications">פרסומים</a></p>
+
   <h2 id="height">מדידת גובה במכ״ם <bdi dir="ltr">94&nbsp;GHz</bdi></h2>
   <p>המכ״ם רואה את הגג ואת הגלגלים של רכב מתקרב בזוויות שונות, ולכן היסט הדופלר של שני ההדים שונה. היחס בין
     ההיסטים תלוי רק בגאומטריה, ולכן אין צורך לדעת את המהירות.
@@ -97,19 +99,25 @@
     <figcaption>הגובה הנמדד מול הגובה האמיתי בשישה מקרים. הקו המקווקו: התאמה מלאה. מתוך: <bdi><a href="https://doi.org/10.3390/s26061921">N. Steinmetz et al., Sensors 26, 1921 (2026)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></bdi>. התמונה נחתכה.</figcaption>
   </figure>
 
-  <h2>מדידות ב־<bdi dir="ltr">94&nbsp;GHz</bdi></h2>
+  <h2 id="measurements">מדידות ב־<bdi dir="ltr">94&nbsp;GHz</bdi></h2>
   <p>האות הנדגם מעובד ב־<strong>MATLAB</strong>. התמרת פורייה בחלונות קצרים נותנת את הספקטרוגרמה, ומסננים מתואמים,
     שיטות שערוך ברזולוציה גבוהה ורשתות נוירונים מחלצים ממנה את מאפייני המטרה.</p>
   <table class="results rows" id="systems">
     <caption>ארבעה ניסויים שפורסמו במכ״ם גל רציף (CW) ב־<bdi dir="ltr">94&nbsp;GHz</bdi>.</caption>
-    <thead><tr><th scope="col">ניסוי</th><th scope="col">מערך</th><th scope="col">מרחק</th><th scope="col">פרסום</th></tr></thead>
+    <thead><tr><th scope="col">ניסוי</th><th scope="col">מערך</th><th scope="col">מרחק</th><th scope="col">תוצאה</th><th scope="col">פרסום</th></tr></thead>
     <tbody>
-      <tr><th scope="row">הבחנה בין אנשים הולכים, אנשים זוחלים וכלבים</th><td data-l="מערך">אנטנת שופר אחת עם עדשה וסירקולטור, <bdi dir="ltr">25&nbsp;dBi</bdi>, אלומה של 8°</td><td data-l="מרחק">הולכים 5 עד 30 מ׳, כלבים 5 עד 20 מ׳, זוחלים 5 עד 10 מ׳</td><td data-l="פרסום"><bdi dir="ltr"><a href="https://doi.org/10.3390/rs15184553">Remote Sensing 15, 4553 (2023)</a></bdi></td></tr>
-      <tr><th scope="row">תנועות גפיים</th><td data-l="מערך">שתי אנטנות שופר עם עדשה, <bdi dir="ltr">30&nbsp;dBi</bdi>, דגימה ב־<bdi dir="ltr">10 kS/s</bdi></td><td class="n" data-l="מרחק">3 עד 25 מ׳</td><td data-l="פרסום"><bdi dir="ltr"><a href="https://doi.org/10.3390/s20174660">Sensors 20, 4660 (2020)</a></bdi></td></tr>
-      <tr><th scope="row">גובה רכב, דגם מוקטן</th><td data-l="מערך">שני מחזירים פינתיים על עגלה, דגימה ב־<bdi dir="ltr">10 kS/s</bdi></td><td class="n" data-l="מרחק">0.8 עד 1.3 מ׳</td><td data-l="פרסום"><bdi dir="ltr"><a href="https://doi.org/10.3390/s26061921">Sensors 26, 1921 (2026)</a></bdi></td></tr>
-      <tr><th scope="row">רטט הקשור לדיבור</th><td data-l="מערך">גביש רוטט ודיבור אנושי, דגימה ב־<bdi dir="ltr">50 kS/s</bdi></td><td class="n" data-l="מרחק">עד 60 ס״מ</td><td data-l="פרסום"><bdi dir="ltr"><a href="https://doi.org/10.3390/rs17010091">Remote Sensing 17, 91 (2025)</a></bdi></td></tr>
+      <tr><th scope="row">הבחנה בין אנשים הולכים, אנשים זוחלים וכלבים</th><td data-l="מערך">אנטנת שופר אחת עם עדשה וסירקולטור, <bdi dir="ltr">25&nbsp;dBi</bdi>, אלומה של 8°</td><td data-l="מרחק">הולכים 5 עד 30 מ׳, כלבים 5 עד 20 מ׳, זוחלים 5 עד 10 מ׳</td><td data-l="תוצאה">אנשים הולכים: זיהוי נכון של 100% עד 20 מ׳ ושל 92% בין 20 ל־30 מ׳</td><td data-l="פרסום"><bdi dir="ltr"><a href="https://doi.org/10.3390/rs15184553">Remote Sensing 15, 4553 (2023)</a></bdi></td></tr>
+      <tr><th scope="row">תנועות גפיים</th><td data-l="מערך">שתי אנטנות שופר עם עדשה, <bdi dir="ltr">30&nbsp;dBi</bdi>, דגימה ב־<bdi dir="ltr">10 kS/s</bdi></td><td class="n" data-l="מרחק">3 עד 25 מ׳</td><td data-l="תוצאה">גובה של מבוגר ושל ילד בהליכה, שגיאה של 3% עד 9%</td><td data-l="פרסום"><bdi dir="ltr"><a href="https://doi.org/10.3390/s20174660">Sensors 20, 4660 (2020)</a></bdi></td></tr>
+      <tr><th scope="row">גובה רכב, דגם מוקטן</th><td data-l="מערך">שני מחזירים פינתיים על עגלה, דגימה ב־<bdi dir="ltr">10 kS/s</bdi></td><td class="n" data-l="מרחק">0.8 עד 1.3 מ׳</td><td data-l="תוצאה">שגיאת גובה ממוצעת 0.60 ס״מ</td><td data-l="פרסום"><bdi dir="ltr"><a href="https://doi.org/10.3390/s26061921">Sensors 26, 1921 (2026)</a></bdi></td></tr>
+      <tr><th scope="row">רטט הקשור לדיבור</th><td data-l="מערך">גביש רוטט ודיבור אנושי, דגימה ב־<bdi dir="ltr">50 kS/s</bdi></td><td class="n" data-l="מרחק">עד 60 ס״מ</td><td data-l="תוצאה">מתאם מרבי של 0.6 עם אות המיקרופון</td><td data-l="פרסום"><bdi dir="ltr"><a href="https://doi.org/10.3390/rs17010091">Remote Sensing 17, 91 (2025)</a></bdi></td></tr>
     </tbody>
   </table>
+
+  <figure id="blade" style="max-width:760px;margin-inline:auto">
+    <img src="../assets/photos/radar-single-blade-spectrogram-measured.jpg" width="1327" height="819" decoding="async" loading="lazy" alt="ספקטרוגרמה מדודה לאורך שנייה אחת, בין 1 ל־9 קילו־הרץ: כ־34 פסים אנכיים צרים ובהירים במרווחים שווים על רקע רועש כהה, שמגיעים לכ־8 קילו־הרץ.">
+    <figcaption>ספקטרוגרמה שנמדדה בתחום <bdi dir="ltr">W-band</bdi> מלהב מסתובב יחיד. בכל סיבוב מתקבלים שני הבזקים, וקצב הסיבוב שהותאם לאות
+      הוא <bdi dir="ltr">17.4&nbsp;Hz</bdi>. הקו הלבן: הקצה העליון של ההבזקים. מתוך: <bdi><a href="https://doi.org/10.3390/s26154851">Y. Balal et al., Sensors 26, 4851 (2026)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></bdi>. התמונה נחתכה.</figcaption>
+  </figure>
 
   <h2 id="rcs">שטח חתך מכ״ם (RCS)</h2>
   <p>שטח חתך המכ״ם קובע את ההספק המוחזר למכ״ם ואת יכולת הגילוי. אני מחשב אותו ב־COMSOL וב־MATLAB:
@@ -125,7 +133,7 @@
     <figcaption>‏RCS מונוסטטי כתלות בזווית עבור להב מסתובב ב־<bdi dir="ltr">94&nbsp;GHz</bdi> (אופטיקה פיזיקלית),
       החתימה הזוויתית שבבסיס סיווג מיקרו־דופלר של מטרות סובבות.</figcaption>
   </figure>
-  <p><a class="cta" href="videos/rotating-blade-rcs-94ghz.html">צפייה באנימציית שטח חתך המכ״ם של להב מסתובב ←</a></p>
+  <p><a href="videos/rotating-blade-rcs-94ghz.html">עוד על מודל הלהב המסתובב ←</a></p>
   <p><a href="comsol-rcs-drone-blade.html">מדריך מעשי לחישוב שטח חתך מכ״ם (RCS) ב־COMSOL ←</a></p>
 
   <h2 id="micro-doppler">סימולציית מיקרו־דופלר של רחפן ב־<bdi dir="ltr">94&nbsp;GHz</bdi></h2>
@@ -143,19 +151,14 @@
   <figure>
     <picture><source media="(max-width:600px)" srcset="../assets/sim/radar-drone-micro-doppler-herm-lines-narrow.png" width="620" height="1552"><img src="../assets/sim/radar-drone-micro-doppler-herm-lines.png" width="1400" height="710" decoding="async" loading="lazy" alt="ספקטרום בחלון ארוך של הרחפן המדומה: ארבעה מסרקי קווים משולבים במרווחים של 155, ‏164, ‏170 ו־181 הרץ, והספקטרום המלא התחום בדופלר של קצות הלהבים."></picture>
     <figcaption>קווי HERM מחלון של 0.5 שנייה של אותו אות: ארבעה מסרקים משולבים, אחד לכל רוטור,
-      במרווחים של 155, ‏164, ‏170 ו־<bdi dir="ltr">181&nbsp;Hz</bdi> (שני להבים כפול קצב הסיבוב).</figcaption>
+      במרווחים של 155, ‏164, ‏170 ו־<bdi dir="ltr">181&nbsp;Hz</bdi> (שני להבים כפול קצב הסיבוב). <a href="../assets/sim/radar-drone-micro-doppler-herm-lines.png">האיור בגודל מלא</a>.</figcaption>
   </figure>
 
   <p>המודל סוכם את ההחזרים ממפזרים נקודתיים לאורך להבים קשיחים (מכ״ם CW, רוטורים ב־4650 עד 5430 סל״ד).
     דופלר הקצה, מחזור ההבזקים ומרווח הקווים מתאימים לנוסחאות הקינמטיות. במאמר
     ב‑<bdi><a href="https://doi.org/10.3390/s26154851"><em>Sensors</em> 26, 4851 (2026)</a></bdi> נוסף כיפוף הלהבים, ומודל האות
-    נבדק מול מדידות של להב מסתובב יחיד בתחום <bdi dir="ltr">W-band</bdi>.</p>
+    נבדק מול <a href="#blade">מדידת הלהב</a> שמוצגת למעלה.</p>
 
-  <figure style="max-width:760px;margin-inline:auto">
-    <img src="../assets/photos/radar-single-blade-spectrogram-measured.jpg" width="1327" height="819" decoding="async" loading="lazy" alt="ספקטרוגרמה מדודה לאורך שנייה אחת, בין 1 ל־9 קילו־הרץ: כ־34 פסים אנכיים צרים ובהירים במרווחים שווים על רקע רועש כהה, שמגיעים לכ־8 קילו־הרץ.">
-    <figcaption>ספקטרוגרמה שנמדדה בתחום <bdi dir="ltr">W-band</bdi> מלהב מסתובב יחיד. בכל סיבוב מתקבלים שני הבזקים, וקצב הסיבוב שהותאם לאות
-      הוא <bdi dir="ltr">17.4&nbsp;Hz</bdi>. הקו הלבן: הקצה העליון של ההבזקים. מתוך: <bdi><a href="https://doi.org/10.3390/s26154851">Y. Balal et al., Sensors 26, 4851 (2026)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></bdi>. התמונה נחתכה.</figcaption>
-  </figure>
 
   <h2 id="radome">מכ״ם רכב מאחורי פגוש ב־<bdi dir="ltr">77&nbsp;GHz</bdi></h2>
   <p>מכ״ם רכב מותקן מאחורי פגוש מפלסטיק, שמתנהג כשכבה דיאלקטרית. כשהעובי שלו הוא כפולה
