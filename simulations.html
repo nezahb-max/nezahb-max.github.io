@@ -32,7 +32,9 @@
 <body>
 <header><div class="wrap"><nav>
   <a class="home" href="index.html">Dr. Nezah Balal</a>
-  <a href="accelerators.html">Accelerators</a><a href="magnetics.html">Applied Magnetism</a>
+  <a href="accelerators.html">Accelerators</a>
+  <a href="radiation-sources.html">Klystron</a>
+  <a href="magnetics.html">Applied Magnetism</a>
   <a href="antennas.html">Antennas</a><a href="radar.html">Radar</a>
   <a href="simulations.html">Simulations</a>
   <a href="he/simulations.html" lang="he">עברית</a>
@@ -45,13 +47,6 @@
     around antennas, Wi-Fi propagation through an apartment and how a car bumper affects radar transmission. The 10 GHz
     lens horn is also compared with <strong>CST Studio Suite</strong> and with measurements.</p>
 
-
-  <div class="example">
-    <strong>Learning COMSOL</strong>
-    <p><a href="he/comsol-intro.html" hreflang="he">COMSOL beginner guide in Hebrew</a>:
-      a free 52-page PDF with screenshots, five solved models, Java sources and CSV data.
-      The practical examples cover heat transfer, electrostatics, the magnetic field of a current loop and Joule heating.</p>
-  </div>
 
   <section id="wifi">
     <h2>Wi-Fi in an apartment with a safe room</h2>
@@ -99,7 +94,7 @@
       in front of the antenna.</p>
     <ul>
       <li>Focal-spot width (half power): <strong>about 27 mm</strong>, 0.9 wavelength</li>
-      <li>Measured and simulated focus: both about <strong>67 mm</strong> from the lens front surface, about 100 mm from the horn aperture</li>
+      <li>Distance of the focus from the horn aperture: <strong>95 ± 5 mm</strong> measured, 101.5 mm in the model</li>
     </ul>
     <p><a href="antennas.html#lens-horn">Design, measurements and publication →</a></p>
   </section>
@@ -132,7 +127,7 @@
   <section id="radome">
     <h2>77 GHz automotive radar behind a bumper</h2>
     <figure>
-      <video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/radar-radome-77ghz-thickness-sweep-poster.jpg" width="800" height="400" aria-label="Animation: left, the field of a 77 GHz radar array passing through a bumper panel of changing thickness; right, transmitted and reflected power against panel thickness."><source data-src="assets/sim/radar-radome-77ghz-thickness-sweep.mp4" type="video/mp4"></video>
+      <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/radar-radome-77ghz-thickness-sweep-poster.jpg" width="800" height="400" aria-label="Animation: left, the field of a 77 GHz radar array passing through a bumper panel of changing thickness; right, transmitted and reflected power against panel thickness."><source data-src="assets/sim/radar-radome-77ghz-thickness-sweep.mp4" type="video/mp4"></video></div>
       <figcaption>Left, the array field through the panel; right, transmitted and reflected power against thickness.
         COMSOL simulation.</figcaption>
     </figure>
@@ -158,7 +153,7 @@
   <section id="micro-doppler">
     <h2>Quadcopter micro-Doppler at 94 GHz</h2>
     <figure>
-      <video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/radar-drone-micro-doppler-94ghz-poster.jpg" width="760" height="370" aria-label="Animation: left, a top view of the four rotors of a quadcopter; right, the spectrogram of a 94 GHz radar return in which each blade crossing produces a vertical flash."><source data-src="assets/sim/radar-drone-micro-doppler-94ghz.mp4" type="video/mp4"></video>
+      <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/radar-drone-micro-doppler-94ghz-poster.jpg" width="760" height="370" aria-label="Animation: left, a top view of the four rotors of a quadcopter; right, the spectrogram of a 94 GHz radar return in which each blade crossing produces a vertical flash."><source data-src="assets/sim/radar-drone-micro-doppler-94ghz.mp4" type="video/mp4"></video></div>
       <figcaption>Left, the four rotors slowed 240 times. Right, the spectrogram, where each blade crossing produces a
         vertical flash.</figcaption>
     </figure>
@@ -191,9 +186,17 @@
       <p>Electron acceleration in a helical undulator driven by a terahertz wave, COMSOL model</p>
     </a>
     <a class="card" href="magnetics.html">
+      <figure style="margin:0 0 10px"><img src="assets/sim/gallery-thumb-helical-magnet-field.jpg" width="600" height="400" decoding="async" loading="lazy" alt="Computed transverse magnetic field in a lengthwise section through two opposite NdFeB helices. Arrows mark the magnetization."></figure>
       <h3>Applied magnetism</h3>
-      <p>Magnetostatic COMSOL models of permanent-magnet undulators and magnetic field maps</p>
+      <p>Computed field of a permanent-magnet undulator, with measured prototypes</p>
     </a>
+  </div>
+
+  <div class="example">
+    <strong>Learning COMSOL</strong>
+    <p><a href="he/comsol-intro.html" hreflang="he">COMSOL beginner guide in Hebrew</a>:
+      a free 52-page PDF with screenshots, five solved models, Java sources and CSV data.
+      The practical examples cover heat transfer, electrostatics, the magnetic field of a current loop and Joule heating.</p>
   </div>
 
   <p class="back"><a href="index.html">← All research projects</a></p>

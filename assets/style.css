@@ -17,8 +17,7 @@ p{margin:0 0 14px}.lead{font-size:18.5px;color:#2a3a45}
 .site-home .lead{max-inline-size:68ch}
 figure{margin:22px 0}figure img{width:100%;border:1px solid var(--line);border-radius:10px;background:#0c1420}
 figcaption{font-size:13px;color:var(--mut);margin-top:7px;text-align:center}
-.tags{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 4px}
-.tag{background:var(--code);color:var(--acc);font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:20px}
+main.wrap>.sub{margin-top:28px}main.wrap>.sub+h1{margin-top:4px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
 .card{display:block;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:16px 18px;color:inherit}
 .card:hover{border-color:var(--acc);text-decoration:none;box-shadow:0 3px 14px rgba(10,92,138,.08)}
@@ -60,3 +59,15 @@ figure img{height:auto}
 /* 2026-10-03: looping simulation videos replace GIFs */
 figure video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#0c1420}
 .card img.thumb{display:block;width:100%;height:auto;border-radius:8px;margin:0 0 10px;border:1px solid var(--line)}
+
+/* 2026-12-30: photo cards, results table, wide plots on phones */
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.results{width:100%;border-collapse:collapse;margin:4px 0 16px;font-size:15px}
+.results th,.results td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+.results thead th{color:var(--mut);font-size:13.5px}
+.results td+td{white-space:nowrap}
+@media(max-width:600px){.grid.three{grid-template-columns:1fr}
+.wide{overflow-x:auto;direction:ltr;border-radius:10px}
+.wide>img,.wide>video{width:720px;max-width:none}
+.wide+figcaption::before{content:"Scroll the figure sideways. "}
+[dir="rtl"] .wide+figcaption::before{content:"אפשר לגלול את התמונה לצדדים. "}}

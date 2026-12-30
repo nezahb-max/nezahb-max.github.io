@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Applied Magnetism &amp; Permanent-Magnet Undulators: Magnetostatic Simulation | Dr. Nezah Balal</title>
-<meta name="description" content="Design of permanent-magnet (NdFeB) helical undulators and applied magnet systems: magnetostatic field-map computation, on-axis field and harmonics, and tolerance studies in COMSOL and Radia.">
+<meta name="description" content="Design, fabrication and measurement of permanent-magnet (NdFeB) helical undulators: prototypes with a 6 mm period reach 0.93 T and 1.5 T on the axis. Magnetostatic simulation and Hall-probe field mapping.">
 <meta name="keywords" content="applied magnetism, permanent magnet undulator, NdFeB, Halbach array, Halbach undulator, magnetized helix, magnetostatic simulation, magnetic field map, helical undulator design, magnet system, COMSOL AC/DC, Radia, Nezah Balal">
 <link rel="canonical" href="https://nezahb-max.github.io/magnetics.html">
 <meta property="og:title" content="Applied Magnetism &amp; Permanent-Magnet Undulators: Magnetostatic Simulation">
-<meta property="og:description" content="Design of permanent-magnet (NdFeB) helical undulators and applied magnet systems: magnetostatic field-map computation, on-axis field and harmonics, and tolerance studies in COMSOL and Radia.">
+<meta property="og:description" content="Design, fabrication and measurement of permanent-magnet (NdFeB) helical undulators: prototypes with a 6 mm period reach 0.93 T and 1.5 T on the axis. Magnetostatic simulation and Hall-probe field mapping.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://nezahb-max.github.io/magnetics.html">
-<meta property="og:image" content="https://nezahb-max.github.io/assets/og/og-simulations.jpg">
+<meta property="og:image" content="https://nezahb-max.github.io/assets/og/og-magnetics.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Applied Magnetism &amp; Permanent-Magnet Undulators: Magnetostatic Simulation">
-<meta name="twitter:image" content="https://nezahb-max.github.io/assets/og/og-simulations.jpg">
+<meta name="twitter:image" content="https://nezahb-max.github.io/assets/og/og-magnetics.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="theme-color" content="#0a5c8a">
@@ -24,13 +24,15 @@
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/magnetics.html">
 <link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TechArticle","headline":"Magnetostatic Design of Permanent-Magnet Helical Undulators","about":["applied magnetism","permanent-magnet undulator","Halbach undulator","magnetostatic simulation","magnetic field map","magnetic field mapping","gaussmeter measurement"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"citation":["https://doi.org/10.1103/PhysRevAccelBeams.20.122401","https://doi.org/10.1063/5.0199053","https://doi.org/10.1063/5.0060778","https://doi.org/10.1063/1.4934495"],"inLanguage":"en","dateModified":"2026-12-30"}
+{"@context":"https://schema.org","@type":"TechArticle","headline":"Magnetostatic Design of Permanent-Magnet Helical Undulators","about":["applied magnetism","permanent-magnet undulator","Halbach undulator","magnetostatic simulation","magnetic field map","magnetic field mapping","gaussmeter measurement"],"author":{"@type":"Person","@id":"https://nezahb-max.github.io/#person","name":"Dr. Nezah Balal","identifier":"https://orcid.org/0000-0003-4382-4053","affiliation":{"@type":"CollegeOrUniversity","name":"Ariel University"}},"citation":["https://doi.org/10.1103/PhysRevAccelBeams.20.122401","https://doi.org/10.1063/5.0199053","https://doi.org/10.1109/TED.2023.3315250","https://doi.org/10.1016/j.nima.2026.171473","https://doi.org/10.1063/5.0060778","https://doi.org/10.1063/1.4934495"],"inLanguage":"en","dateModified":"2026-12-30"}
 </script>
 </head>
 <body>
 <header><div class="wrap"><nav>
   <a class="home" href="index.html">Dr. Nezah Balal</a>
-  <a href="accelerators.html">Accelerators</a><a href="magnetics.html">Applied Magnetism</a>
+  <a href="accelerators.html">Accelerators</a>
+  <a href="radiation-sources.html">Klystron</a>
+  <a href="magnetics.html">Applied Magnetism</a>
   <a href="antennas.html">Antennas</a><a href="radar.html">Radar</a>
   <a href="simulations.html">Simulations</a>
   <a href="he/magnetics.html" lang="he">עברית</a>
@@ -43,34 +45,58 @@
     where I design <strong>helical undulators and other assemblies made from permanent magnets (NdFeB)</strong>.
     I calculate the field with <strong>magnetostatic simulations</strong> and compare it with lab measurements.</p>
 
+  <div class="grid">
+    <figure>
+      <img src="assets/photos/undulator-ndfeb-helices.jpg" width="1500" height="1000" decoding="async" alt="Two silver-colored helical NdFeB magnets on a gray surface, partly screwed into one another.">
+      <figcaption>Two NdFeB helices, partly screwed into one another.</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/photos/undulator-helix-hall-probe.jpg" width="1500" height="1000" decoding="async" alt="A thin Hall probe, held on a motorized stage, enters the bore of a helical NdFeB magnet.">
+      <figcaption>A Hall probe on the field-mapping stage enters the bore of a helix.</figcaption>
+    </figure>
+  </div>
+
+  <h2 id="prototypes">Helical undulator prototypes</h2>
+  <p>An undulator is a magnet whose field changes direction periodically along its axis and makes fast electrons
+    radiate. In a helical undulator the field rotates around the axis. A short
+    period gives a shorter wavelength at the same electron energy, and a strong field on the axis raises the
+    radiated power. In our prototypes each magnet helix is cut from a single piece of NdFeB by wire
+    electrical discharge machining (EDM) and magnetized along its axis. Two helices with opposite magnetization are then
+    screwed into one another.</p>
+
+  <table class="results">
+    <thead><tr><th scope="col">Prototype</th><th scope="col">Period</th><th scope="col">Inner diameter</th><th scope="col">Field on the axis</th></tr></thead>
+    <tbody>
+      <tr><td>Two NdFeB helices</td><td>20 mm</td><td>8 mm</td><td>0.53 T</td></tr>
+      <tr><td>Micro-undulator, two NdFeB helices</td><td>6 mm</td><td>1 mm</td><td>0.93 T</td></tr>
+      <tr><td>Hybrid micro-undulator, two NdFeB and two steel helices</td><td>6 mm</td><td>1 mm</td><td>1.5 T</td></tr>
+    </tbody>
+  </table>
+  <p>Measuring directly inside a 1 mm bore is difficult, so for the 6 mm prototypes the field on the axis was
+    determined by comparing Hall-probe measurements of the helices with a CST calculation. For the hybrid
+    prototype the accuracy is about 5%. The results appear in <a href="https://doi.org/10.1109/TED.2023.3315250">IEEE Trans. Electron Devices 70, 5911 (2023)</a> and in <a href="https://doi.org/10.1016/j.nima.2026.171473">Nucl. Instrum. Methods A 1088, 171473 (2026)</a>.</p>
+
+  <figure style="max-width:640px;margin-inline:auto">
+    <img src="assets/photos/micro-undulator-hybrid-6mm.jpg" width="938" height="474" decoding="async" loading="lazy" alt="The assembled hybrid micro-undulator next to a millimeter ruler. The bright turns are the two NdFeB helices. The narrower steel helices sit inside the gaps between them. It is about 50 mm long.">
+    <figcaption>The hybrid micro-undulator with a 6 mm period, next to a millimeter ruler. From: E. Magory et al.,
+      <a href="https://doi.org/10.1016/j.nima.2026.171473">Nucl. Instrum. Methods A 1088, 171473 (2026)</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>, cropped.</figcaption>
+  </figure>
+
   <h2>Calculating fields and forces in magnet assemblies</h2>
-  <p>For a candidate magnet geometry, such as helices, ring sectors or Halbach arrays (including
-    <strong>Halbach undulators</strong>), the model
+  <p>For a candidate geometry, such as a helix, ring sectors or a Halbach array, the model
     computes the three-dimensional field, the on-axis amplitude and its spatial harmonics, and the
-    forces and torques on the assembly. Parametric sweeps then quantify how field amplitude and
-    quality respond to geometry and to realistic magnet tolerances, which is essential for a
-    manufacturable design.</p>
+    forces and torques on the assembly. Parametric sweeps then quantify how the field amplitude and
+    quality respond to geometry and to magnet tolerances. The calculations are done in COMSOL, CST and Radia.</p>
 
   <h2 id="field-mapping">Magnetic field mapping</h2>
-  <p>In the lab I map the field of magnet assemblies with a gaussmeter mounted on an XYZ
+  <p>In the lab I map the field of magnet assemblies with a gaussmeter whose Hall probe is mounted on an XYZ
     mapping system, which moves the probe along three axes around the assembly. The measured maps
     are compared with the magnetostatic simulation of the same geometry.</p>
 
-  <figure>
-    <img src="assets/photos/antenna-xyz-scanning-system.jpg" width="1400" height="1050" decoding="async" alt="The lab's XYZ scanning system: a motorized three-axis gantry on a table, here facing a 3D-printed horn antenna on a tripod.">
-    <figcaption>The lab's XYZ scanning system, shown here set up for an antenna measurement. From:
-      <a href="https://doi.org/10.3390/electronics14163191">A. Michael, N. Balal, Electronics 14, 3191 (2025)</a>, CC BY 4.0.</figcaption>
-  </figure>
-
   <h2>Applications of permanent-magnet systems</h2>
-  <p>This work supports compact permanent-magnet undulators for free-electron radiation sources and
-    inverse-FEL acceleration (see <a href="accelerators.html">compact accelerators</a>), including an
-    international industrial collaboration on undulator fabrication. The same magnetostatic workflow
-    applies to sensors, actuators and magnet systems generally.</p>
-
-  <div class="tags"><span class="tag">Permanent magnets (NdFeB)</span><span class="tag">Helical undulator</span>
-    <span class="tag">Halbach undulator &amp; array</span><span class="tag">Magnetostatics</span>
-    <span class="tag">Field map &amp; harmonics</span><span class="tag">COMSOL AC/DC · Radia</span></div>
+  <p>The undulators are intended for compact free-electron radiation sources and for inverse-FEL
+    acceleration (see <a href="accelerators.html">compact accelerators</a>). The same field and force
+    calculations apply to the magnets in sensors and actuators.</p>
 
   <h2 id="publications">Selected magnetics &amp; undulator publications</h2>
   <ul class="publist">
@@ -103,8 +129,9 @@
       <li>Three-dimensional magnetostatic modeling</li>
       <li>Permanent-magnet and Halbach-array design</li>
       <li>Field harmonics, forces, and torque evaluation</li>
-      <li>Tolerance and manufacturability studies</li>
-      <li>Comparison with field measurements</li>
+      <li>Tolerance studies</li>
+      <li>Magnet and steel helices cut by wire EDM</li>
+      <li>Hall-probe field mapping, compared with simulation</li>
     </ul>
   </section>
 

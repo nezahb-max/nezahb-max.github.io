@@ -34,6 +34,7 @@
 <header><div class="wrap"><nav>
   <a class="home" href="index.html">ד״ר נצח בלל</a>
   <a href="accelerators.html">מאיצים</a>
+  <a href="radiation-sources.html">קליסטרון</a>
   <a href="magnetics.html">מגנטיות יישומית</a>
   <a href="antennas.html">אנטנות</a>
   <a href="radar.html">מכ״ם</a>
@@ -53,11 +54,6 @@
     <img src="../assets/photos/printed-horn-antennas-five-bands.jpg" width="1600" height="815" decoding="async" alt="חמש אנטנות שופר כחולות מודפסות בתלת־ממד, מסודרות לפי גודל, עם מתאם גלבו ומחבר SMA בבסיס כל אחת.">
     <figcaption>אנטנות שופר שתוכננו והודפסו במעבדה לחמישה תחומי תדר, מ־<bdi dir="ltr">4.9</bdi> עד <bdi dir="ltr">15 GHz</bdi>. מימין לשמאל: WR-159, ‏WR-137, ‏WR-112, ‏WR-90 ו־WR-75. צילום: נריה בירנבאום.</figcaption>
   </figure>
-
-  <div class="example">
-    <strong>הדרכה לסימולציה של אנטנת שופר</strong>
-    <p><a href="comsol-horn-antenna.html">מדריך מעשי בעברית לאנטנת שופר ב־COMSOL</a>: בניית שופר פירמידלי, הגדרת ההזנה וחישוב השדה ועקום הקרינה, עם חוברת PDF ומודל פתור להורדה.</p>
-  </div>
 
   <h2 id="lens-horn">אנטנת שופר מודפסת עם עדשת מיקוד ב־10 גיגה־הרץ</h2>
   <p>האלומה של אנטנת שופר קונית מתרחבת מרגע שהגל יוצא מהפתח. עדשה דו־קמורה מ‑PTFE בפתח
@@ -83,8 +79,8 @@
   </div>
 
   <p>במודל ההספק על הציר מגיע לשיא 101.5 מ״מ מעבר לפתח השופר. רוחב הכתם בחצי הספק הוא כ־27 מ״מ
-    (0.9 אורך גל), לעומת 138 מ״מ בשופר ללא עדשה באותו מרחק. גם במדידה ההספק על הציר מגיע לשיא
-    כ־100 מ״מ מהפתח. המודל דו־ממדי וסימטרי סביב הציר, הדפנות בו מוליכות אידאליות והעדשה ללא הפסדים.</p>
+    (0.9 אורך גל), לעומת 138 מ״מ בשופר ללא עדשה באותו מרחק. במדידה ההספק על הציר מגיע לשיא
+    במרחק <bdi dir="ltr">95 ± 5</bdi> מ״מ מהפתח. המודל דו־ממדי וסימטרי סביב הציר, הדפנות בו מוליכות אידאליות והעדשה ללא הפסדים.</p>
 
   <figure>
     <img src="../assets/photos/antenna-lens-horn-pattern-sim-vs-measured-published.jpg" width="794" height="567" decoding="async" loading="lazy" alt="תבנית קרינה מנורמלת של השופר המודפס בלי העדשה ב‑10 גיגה־הרץ, בין ‎−20° ל־20°: סימולציה (קו) ומדידה עם קווי שגיאה (נקודות).">
@@ -129,7 +125,7 @@
     ל־11 גיגה־הרץ. הנחושת ממודלת כמוליך אידאלי בעובי אפס וההזנה כפורט מרוכז ללא מחבר.</p>
 
   <figure>
-    <img src="../assets/sim/antenna-vivaldi-efield-board-3-6-10ghz.png" width="1400" height="471" decoding="async" loading="lazy" alt="עוצמת השדה החשמלי המנורמלת במישור הלוח של אנטנת הוויוואלדי ב־3, ‏6 ו־10 גיגה־הרץ, עם קווי המתאר של שתי זרועות הנחושת.">
+    <div class="wide"><img src="../assets/sim/antenna-vivaldi-efield-board-3-6-10ghz.png" width="1400" height="471" decoding="async" loading="lazy" alt="עוצמת השדה החשמלי המנורמלת במישור הלוח של אנטנת הוויוואלדי ב־3, ‏6 ו־10 גיגה־הרץ, עם קווי המתאר של שתי זרועות הנחושת."></div>
     <figcaption><bdi>|E|</bdi> במישור הלוח ב־3, ‏6 ו־10 גיגה־הרץ (dB, מנורמל), עם קווי המתאר של שכבת הנחושת
       העליונה (קו רציף) והתחתונה (קו מקווקו).</figcaption>
   </figure>
@@ -139,9 +135,12 @@
     משנה את החתך לאורך 150 מ״מ, מגלבו מלבני תקני בתחום X ‏(<bdi dir="ltr">22.86 × 10.16</bdi> מ״מ) לגלבו עגול ברדיוס
     11.9 מ״מ. שני אבות טיפוס, אחד בהדפסת פלסטיק ואחד בהדפסת מתכת, נמדדו בנתח רשתות וקטורי
     בתחום 8 עד 12 גיגה־הרץ והושוו לסימולציה ב‑CST Microwave Studio.</p>
+  <p>ב־10 גיגה־הרץ נמדד <bdi>|S<sub>11</sub>|</bdi> של <strong><bdi dir="ltr">−20 dB</bdi></strong> באב הטיפוס מפלסטיק
+    ושל <strong><bdi dir="ltr">−18 dB</bdi></strong> באב הטיפוס ממתכת. בשניהם הערך נמוך מ־<bdi dir="ltr">−15 dB</bdi> בתחום 9 עד 11
+    גיגה־הרץ. הסימולציה, עם דפנות מוליכות אידאליות, חוזה פחות מ־<bdi dir="ltr">−30 dB</bdi> בתחום 8 עד 12 גיגה־הרץ.</p>
 
   <figure>
-    <img src="../assets/sim/antenna-mode-converter-cst-efield-10ghz.jpg" width="1029" height="303" decoding="async" loading="lazy" alt="חיצי השדה החשמלי ב‑CST Microwave Studio ב‑10 גיגה־הרץ בממיר האופנים: שדה אנכי, חזק במרכז, בכניסה המלבנית (משמאל) ותבנית האופן TE11 ביציאה העגולה (מימין).">
+    <div class="wide"><img src="../assets/sim/antenna-mode-converter-cst-efield-10ghz.jpg" width="1029" height="303" decoding="async" loading="lazy" alt="חיצי השדה החשמלי ב‑CST Microwave Studio ב‑10 גיגה־הרץ בממיר האופנים: שדה אנכי, חזק במרכז, בכניסה המלבנית (משמאל) ותבנית האופן TE11 ביציאה העגולה (מימין)."></div>
     <figcaption>CST Microwave Studio, ‏10 גיגה־הרץ: השדה החשמלי בכניסה המלבנית (משמאל, <bdi dir="ltr">z = 0</bdi>)
       וביציאה העגולה (מימין, <bdi dir="ltr">z = 150</bdi> מ״מ).
       <bdi>© 2025 IEEE. Reprinted from N. Balal, A. Michael, PIERS-Fall 2025,
@@ -163,11 +162,6 @@
   <p>המודל מספק את מקדם ההחזרה (פרמטרי S), תבניות קרינה בשדה קרוב ורחוק, הגבר, נצילות
     מפתח ורוחב סרט, עבור אנטנות שופר ו‑UWB, מעברים מגלבו למקרן וממירי אופנים. אנטנות שופר
     מודפסות בתחום Ka נמדדו ב־30 גיגה־הרץ מול אנטנת שופר מסחרית (PIERS-Spring 2025).</p>
-
-  <div class="tags"><span class="tag">אנטנות שופר</span><span class="tag">UWB</span>
-    <span class="tag">גלים מילימטריים</span><span class="tag">ממיר אופנים</span>
-    <span class="tag">תבנית קרינה</span><span class="tag">COMSOL · CST · HFSS</span>
-    <span class="tag">הדפסת תלת־ממד + אימות</span></div>
 
   <h2 id="publications">פרסומים נבחרים</h2>
   <ul class="publist">
@@ -202,6 +196,11 @@
 
   <div class="inquiry">
     <p>לשאלות טכניות ולשיתופי פעולה מחקריים: <a href="mailto:nezahb@ariel.ac.il">nezahb@ariel.ac.il</a></p>
+  </div>
+
+  <div class="example">
+    <strong>הדרכה לסימולציה של אנטנת שופר</strong>
+    <p><a href="comsol-horn-antenna.html">מדריך מעשי בעברית לאנטנת שופר ב־COMSOL</a>: בניית שופר פירמידלי, הגדרת ההזנה וחישוב השדה ועקום הקרינה, עם חוברת PDF ומודל פתור להורדה.</p>
   </div>
 
   <p class="back"><a href="index.html">→ כל תחומי המחקר</a></p>

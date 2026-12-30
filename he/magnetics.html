@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>מגנטיות יישומית ואונדולטורים ממגנטים קבועים | ד״ר נצח בלל</title>
-<meta name="description" content="תכנון אונדולטורים סליליים ממגנטים קבועים (NdFeB) ומערכות מגנטים במעבדה למערכות מגנטיות יישומיות באוניברסיטת אריאל: חישוב מפות שדה מגנטוסטטיות, שדה על הציר והרמוניות, ורגישות לסבולות, ב-COMSOL ו-Radia. ד״ר נצח בלל.">
+<meta name="description" content="תכנון אונדולטורים סליליים ממגנטים קבועים (NdFeB) ומערכות מגנטים במעבדה למערכות מגנטיות יישומיות באוניברסיטת אריאל: סימולציה, ייצור ומיפוי שדה. באבות טיפוס במחזור 6 מ״מ השדה על הציר הוא 0.93 ו־1.5 טסלה. ד״ר נצח בלל.">
 <meta name="keywords" content="מגנטיות יישומית, מעבדת מערכות מגנטיות אוניברסיטת אריאל, אונדולטור, מגנטים קבועים, NdFeB, מערך הלבך, סימולציה מגנטוסטטית, מפת שדה מגנטי, נצח בלל">
 <link rel="canonical" href="https://nezahb-max.github.io/he/magnetics.html">
 <link rel="alternate" hreflang="en" href="https://nezahb-max.github.io/magnetics.html">
 <link rel="alternate" hreflang="he" href="https://nezahb-max.github.io/he/magnetics.html">
 <link rel="alternate" hreflang="x-default" href="https://nezahb-max.github.io/magnetics.html">
 <meta property="og:title" content="מגנטיות יישומית ואונדולטורים ממגנטים קבועים">
-<meta property="og:description" content="מפות שדה מגנטוסטטיות, הרמוניות וסבולות של אונדולטורים סליליים, המעבדה למערכות מגנטיות יישומיות, אוניברסיטת אריאל.">
+<meta property="og:description" content="אבות טיפוס של אונדולטורים סליליים מ־NdFeB, סימולציה מגנטוסטטית ומיפוי שדה, המעבדה למערכות מגנטיות יישומיות, אוניברסיטת אריאל.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://nezahb-max.github.io/he/magnetics.html">
-<meta property="og:image" content="https://nezahb-max.github.io/assets/og/og-simulations.jpg">
+<meta property="og:image" content="https://nezahb-max.github.io/assets/og/og-magnetics.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://nezahb-max.github.io/assets/og/og-simulations.jpg">
+<meta name="twitter:image" content="https://nezahb-max.github.io/assets/og/og-magnetics.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <meta name="theme-color" content="#0a5c8a">
@@ -31,6 +31,7 @@
 <header><div class="wrap"><nav>
   <a class="home" href="index.html">ד״ר נצח בלל</a>
   <a href="accelerators.html">מאיצים</a>
+  <a href="radiation-sources.html">קליסטרון</a>
   <a href="magnetics.html">מגנטיות יישומית</a>
   <a href="antennas.html">אנטנות</a>
   <a href="radar.html">מכ״ם</a>
@@ -46,32 +47,85 @@
     באוניברסיטת אריאל אני מתכנן <strong>אונדולטורים סליליים ומכלולים ממגנטים קבועים (NdFeB)</strong>,
     מחשב את השדה בסימולציה מגנטוסטטית ומשווה אותו למדידות.</p>
 
+  <div class="grid">
+    <figure>
+      <img src="../assets/photos/undulator-ndfeb-helices.jpg" width="1500" height="1000" decoding="async" alt="שני מגנטי NdFeB סליליים בגוון כסוף על משטח אפור, מוברגים חלקית זה לתוך זה.">
+      <figcaption>שני סלילי NdFeB, מוברגים חלקית זה לתוך זה.</figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/photos/undulator-helix-hall-probe.jpg" width="1500" height="1000" decoding="async" alt="גשש הול דק על במה ממונעת נכנס לקדח של מגנט NdFeB סלילי.">
+      <figcaption>גשש הול על במת המיפוי נכנס לקדח של סליל.</figcaption>
+    </figure>
+  </div>
+
+  <h2 id="prototypes">אבות טיפוס של אונדולטורים סליליים</h2>
+  <p>אונדולטור הוא מגנט שכיוון השדה שלו משתנה במחזוריות לאורך הציר, והשדה גורם לאלקטרונים מהירים לפלוט קרינה.
+    באונדולטור סלילי השדה מסתובב סביב הציר. ככל שהמחזור קצר יותר, אורך הגל של הקרינה קצר יותר באותה אנרגיית
+    אלקטרונים, ושדה חזק על הציר מגדיל את הספק הקרינה. באבות הטיפוס שלנו כל סליל מגנטי
+    נחתך מגוש NdFeB יחיד בחיתוך חוט (wire EDM) וממוגנט לאורך הציר. לאחר מכן מבריגים זה לתוך זה
+    שני סלילים בעלי מגנוט הפוך.</p>
+
+  <table class="results">
+    <thead><tr><th scope="col">אב טיפוס</th><th scope="col">מחזור</th><th scope="col">קוטר פנימי</th><th scope="col">שדה על הציר</th></tr></thead>
+    <tbody>
+      <tr><td>שני סלילי NdFeB</td><td>20 מ״מ</td><td>8 מ״מ</td><td><bdi dir="ltr">0.53 T</bdi></td></tr>
+      <tr><td>מיקרו־אונדולטור, שני סלילי NdFeB</td><td>6 מ״מ</td><td>1 מ״מ</td><td><bdi dir="ltr">0.93 T</bdi></td></tr>
+      <tr><td>מיקרו־אונדולטור היברידי, שני סלילי NdFeB ושני סלילי פלדה</td><td>6 מ״מ</td><td>1 מ״מ</td><td><bdi dir="ltr">1.5 T</bdi></td></tr>
+    </tbody>
+  </table>
+  <p>קשה למדוד ישירות בתוך קדח של 1 מ״מ, ולכן באבות הטיפוס במחזור 6 מ״מ השדה על הציר נקבע על סמך השוואה בין מדידות
+    של הסלילים בגשש הול לבין חישוב ב־CST. באב הטיפוס ההיברידי הדיוק הוא כ־5%. התוצאות פורסמו
+    ב־<bdi dir="ltr"><a href="https://doi.org/10.1109/TED.2023.3315250">IEEE Trans. Electron Devices 70, 5911 (2023)</a></bdi> וב־<bdi dir="ltr"><a href="https://doi.org/10.1016/j.nima.2026.171473">Nucl. Instrum. Methods A 1088, 171473 (2026)</a></bdi>.</p>
+
+  <figure style="max-width:640px;margin-inline:auto">
+    <img src="../assets/photos/micro-undulator-hybrid-6mm.jpg" width="938" height="474" decoding="async" loading="lazy" alt="המיקרו־אונדולטור ההיברידי המורכב ליד סרגל מילימטרים. הכריכות הבהירות הן שני סלילי ה־NdFeB, וסלילי הפלדה הצרים יותר נמצאים במרווחים שביניהם. אורכו כ־50 מ״מ.">
+    <figcaption>המיקרו־אונדולטור ההיברידי במחזור 6 מ״מ, ליד סרגל מילימטרים. מתוך:
+      <bdi dir="ltr">E. Magory et al., <a href="https://doi.org/10.1016/j.nima.2026.171473">Nucl. Instrum. Methods A 1088, 171473 (2026)</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></bdi>. התמונה נחתכה.</figcaption>
+  </figure>
+
   <h2>חישוב שדות וכוחות במערכי מגנטים</h2>
   <p>עבור סלילים, מקטעי טבעת או מערכי הלבך המודל מחשב את השדה
     התלת־ממדי, את המשרעת על הציר ואת ההרמוניות המרחביות שלה, ואת הכוחות והמומנטים על המכלול.
     בסריקות פרמטריות בודקים כמה השדה משתנה כשמשנים את הגאומטריה או מביאים בחשבון סטיות בייצור.
-    העבודה משמשת לפיתוח אונדולטורים קומפקטיים למקורות קרינה ולהאצת IFEL, בין השאר במסגרת שיתוף פעולה
-    תעשייתי בינלאומי לייצור אונדולטורים.</p>
-
-
-  <p>להיכרות מעשית עם חישוב שדה מגנטי:
-    <a href="comsol-intro.html#magnet-example">מדריך COMSOL בעברית עם מודל של לולאת זרם</a>.
-    ההדרכה כוללת בניית מודל בעל סימטריה צירית, הגדרת הזרם ובדיקת השדה מול חוק ביו־סבר.</p>
+    החישובים נעשים ב־COMSOL, ב־CST וב־Radia. האונדולטורים מיועדים למקורות קרינה קומפקטיים ולהאצת
+    IFEL (ראו <a href="accelerators.html">מאיצים קומפקטיים</a>).</p>
 
   <h2 id="field-mapping">מיפוי שדה מגנטי</h2>
-  <p>במעבדה אני ממפה את השדה של מכלולי מגנטים בגאוסמטר המותקן על מערכת סריקה תלת־צירית
+  <p>במעבדה אני ממפה את השדה של מכלולי מגנטים בגאוסמטר שגשש ההול שלו מותקן על מערכת סריקה תלת־צירית
     (XYZ), שמזיזה את הגשש סביב המכלול. המפות הנמדדות מושוות לסימולציה המגנטוסטטית
     של אותה גאומטריה.</p>
 
-  <figure>
-    <img src="../assets/photos/antenna-xyz-scanning-system.jpg" width="1400" height="1050" decoding="async" alt="מערכת הסריקה XYZ של המעבדה: גשר ממונע בשלושה צירים על שולחן, כאן מול אנטנת שופר מודפסת על חצובה.">
-    <figcaption>מערכת הסריקה XYZ של המעבדה, כאן ערוכה למדידת אנטנה. מתוך:
-      <bdi><a href="https://doi.org/10.3390/electronics14163191">A. Michael, N. Balal, Electronics 14, 3191 (2025)</a>, CC BY 4.0</bdi></figcaption>
-  </figure>
-
-  <div class="tags"><span class="tag">מגנטים קבועים (NdFeB)</span><span class="tag">אונדולטור סלילי</span>
-    <span class="tag">מערך הלבך</span><span class="tag">מגנטוסטטיקה</span>
-    <span class="tag">מפת שדה והרמוניות</span><span class="tag">COMSOL · Radia</span></div>
+  <h2 id="publications">פרסומים נבחרים</h2>
+  <ul class="publist">
+    <li>אונדולטור סלילי המבוסס על חלוקה מחדש חלקית של שדה מגנטי אחיד.
+      <span lang="en" dir="ltr" style="display:block"><strong>Balal N</strong>, Bandurkin IV, Bratman VL, Fedotov AE. Helical undulator based on partial
+      redistribution of uniform magnetic field. <em>Physical Review Accelerators and Beams</em> 20, 122401 (2017).
+      <a href="https://doi.org/10.1103/PhysRevAccelBeams.20.122401">doi:10.1103/PhysRevAccelBeams.20.122401</a></span></li>
+    <li>מיקרו־אונדולטורים סליליים ממגנטים קבועים ללייזרי אלקטרונים חופשיים בתחום קרני X.
+      <span lang="en" dir="ltr" style="display:block">Magory E, Bratman VL, <strong>Balal N</strong>. Permanent helical micro-undulators for x-ray free
+      electron lasers. <em>Physics of Plasmas</em> 31, 053301 (2024).
+      <a href="https://doi.org/10.1063/5.0199053">doi:10.1063/5.0199053</a></span></li>
+    <li>ייצור ומחקר ניסויי של אבות טיפוס של אונדולטורים סליליים מ־NdFeB.
+      <span lang="en" dir="ltr" style="display:block"><strong>Balal N</strong>, Bamberg E, Bratman VL, Magory E. Fabrication and Experimental Study of
+      Prototype NdFeB Helical Undulators. <em>IEEE Transactions on Electron Devices</em> 70, 5911–5915 (2023).
+      <a href="https://doi.org/10.1109/TED.2023.3315250">doi:10.1109/TED.2023.3315250</a></span></li>
+    <li>מימוש אבות טיפוס של מיקרו־אונדולטורים ממגנטים קבועים.
+      <span lang="en" dir="ltr" style="display:block">Magory E, Bratman VL, Steiner A, <strong>Balal N</strong>. Implementation of Prototype Permanent
+      Microundulators. <em>Nuclear Instruments and Methods in Physics Research A</em> 1088, 171473 (2026).
+      <a href="https://doi.org/10.1016/j.nima.2026.171473">doi:10.1016/j.nima.2026.171473</a> · <a href="https://arxiv.org/abs/2509.06186">arXiv:2509.06186</a></span></li>
+    <li>המרה בין תנועה קווית לסיבוב במוליכים באמצעות שדה מגנטי סלילי.
+      <span lang="en" dir="ltr" style="display:block">Tokman MD, Bratman VL, Magori E, <strong>Balal N</strong>. Helical Field-Driven
+      Translational-Rotational Conversion in Conductors. <em>Physical Review E</em> 113, 034213 (2026).
+      <a href="https://doi.org/10.1103/tnpy-3t47">doi:10.1103/tnpy-3t47</a> · <a href="https://arxiv.org/abs/2509.10042">arXiv:2509.10042</a></span></li>
+    <li>נצילות קרינת אונדולטור בתחום הטרה־הרץ מחבילות אלקטרונים קצרות בשדה של סלילים ממוגנטים באופן קבוע.
+      <span lang="en" dir="ltr" style="display:block"><strong>Balal N</strong>, Bratman VL, Lurie Yu, Magory E. Efficiency of terahertz undulator radiation
+      from short electron bunches moving in the field of permanently magnetized helices. <em>Physics of Plasmas</em> 28, 093301 (2021).
+      <a href="https://doi.org/10.1063/5.0060778">doi:10.1063/5.0060778</a></span></li>
+    <li>הפחתת הדחייה הקולונית באמצעות אפקט המסה השלילית בקרינת אונדולטור בתחום הטרה־הרץ מחבילות אלקטרונים.
+      <span lang="en" dir="ltr" style="display:block"><strong>Balal N</strong>, Bandurkin IV, Bratman VL, Magory E, Savilov AV. Negative-mass mitigation of
+      Coulomb repulsion for terahertz undulator radiation of electron bunches. <em>Applied Physics Letters</em> 107, 163505 (2015).
+      <a href="https://doi.org/10.1063/1.4934495">doi:10.1063/1.4934495</a></span></li>
+  </ul>
 
   <section class="capabilities" aria-labelledby="magnetics-capabilities">
     <h2 id="magnetics-capabilities">תכנון מערכי מגנטים ובדיקתם</h2>
@@ -79,8 +133,9 @@
       <li>מידול מגנטוסטטי תלת־ממדי</li>
       <li>תכנון מערכי מגנטים קבועים ומערכי הלבך</li>
       <li>ניתוח הרמוניות שדה, כוחות ומומנטים</li>
-      <li>בחינת סבולות ייצור וישימות הנדסית</li>
-      <li>השוואה בין סימולציה למדידה</li>
+      <li>ניתוח השפעת סבולות הייצור</li>
+      <li>סלילי מגנט ופלדה בחיתוך חוט (EDM)</li>
+      <li>מיפוי שדה בגשש הול והשוואה לסימולציה</li>
     </ul>
   </section>
 

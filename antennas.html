@@ -32,7 +32,9 @@
 <body>
 <header><div class="wrap"><nav>
   <a class="home" href="index.html">Dr. Nezah Balal</a>
-  <a href="accelerators.html">Accelerators</a><a href="magnetics.html">Applied Magnetism</a>
+  <a href="accelerators.html">Accelerators</a>
+  <a href="radiation-sources.html">Klystron</a>
+  <a href="magnetics.html">Applied Magnetism</a>
   <a href="antennas.html">Antennas</a><a href="radar.html">Radar</a>
   <a href="simulations.html">Simulations</a>
   <a href="he/antennas.html" lang="he">עברית</a>
@@ -77,7 +79,8 @@
 
   <p>In the model the on-axis power peaks 101.5 mm in front of the aperture. The focal spot is about
     27 mm wide at half power (0.9 λ at 10 GHz), against 138 mm for the horn alone at the same
-    distance. The measured axial power also peaks about 100 mm from the aperture. The model is 2D
+    distance. In the measurement the axial power peaks 95 ± 5 mm from the
+    aperture. The model is 2D
     axisymmetric, with perfectly conducting walls and a lossless lens.</p>
 
   <figure>
@@ -125,7 +128,7 @@
     the feed as a lumped port without a connector.</p>
 
   <figure>
-    <img src="assets/sim/antenna-vivaldi-efield-board-3-6-10ghz.png" width="1400" height="471" decoding="async" loading="lazy" alt="Normalized electric-field magnitude in the board plane of the Vivaldi antenna at 3, 6 and 10 GHz, with the copper outlines of the two flares.">
+    <div class="wide"><img src="assets/sim/antenna-vivaldi-efield-board-3-6-10ghz.png" width="1400" height="471" decoding="async" loading="lazy" alt="Normalized electric-field magnitude in the board plane of the Vivaldi antenna at 3, 6 and 10 GHz, with the copper outlines of the two flares."></div>
     <figcaption>|E| in the board plane at 3, 6 and 10 GHz (dB, normalized), with the copper outlines
       of the top (solid) and bottom (dashed) layers.</figcaption>
   </figure>
@@ -136,9 +139,12 @@
     rectangular guide (22.86 × 10.16 mm) to a circular guide of 11.9 mm radius. Two prototypes, one
     printed in plastic and one in metal, were measured on a vector network analyzer from 8 to
     12 GHz and compared with CST Microwave Studio.</p>
+  <p>The measured |S<sub>11</sub>| at 10 GHz is <strong>−20 dB</strong> for the plastic prototype and
+    <strong>−18 dB</strong> for the metal one, and both stay below −15 dB from 9 to 11 GHz. The simulation,
+    with perfectly conducting walls, predicts less than −30 dB from 8 to 12 GHz.</p>
 
   <figure>
-    <img src="assets/sim/antenna-mode-converter-cst-efield-10ghz.jpg" width="1029" height="303" decoding="async" loading="lazy" alt="CST Microwave Studio electric-field arrows at 10 GHz in the mode converter: a vertical field, strongest at the center, across the rectangular input (left) and the TE11 pattern across the circular output (right).">
+    <div class="wide"><img src="assets/sim/antenna-mode-converter-cst-efield-10ghz.jpg" width="1029" height="303" decoding="async" loading="lazy" alt="CST Microwave Studio electric-field arrows at 10 GHz in the mode converter: a vertical field, strongest at the center, across the rectangular input (left) and the TE11 pattern across the circular output (right)."></div>
     <figcaption>CST Microwave Studio, 10 GHz: electric field at the rectangular input (left, z = 0)
       and at the circular output (right, z = 150 mm). © 2025 IEEE. Reprinted from N. Balal,
       A. Michael, PIERS-Fall 2025,
@@ -163,11 +169,6 @@
     antennas, waveguide-to-radiator transitions and rectangular-to-circular mode converters.
     3D-printed Ka-band horns were measured at 30 GHz against a commercial
     standard-gain horn (PIERS-Spring 2025).</p>
-
-  <div class="tags"><span class="tag">Horn antennas</span><span class="tag">UWB</span>
-    <span class="tag">mmWave</span><span class="tag">Waveguide mode converter</span>
-    <span class="tag">Radiation pattern</span><span class="tag">COMSOL · CST · HFSS</span>
-    <span class="tag">3D-printed &amp; validated</span></div>
 
   <h2 id="publications">Selected antenna publications</h2>
   <ul class="publist">

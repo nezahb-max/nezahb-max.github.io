@@ -32,7 +32,9 @@
 <body>
 <header><div class="wrap"><nav>
   <a class="home" href="index.html">Dr. Nezah Balal</a>
-  <a href="accelerators.html">Accelerators</a><a href="magnetics.html">Applied Magnetism</a>
+  <a href="accelerators.html">Accelerators</a>
+  <a href="radiation-sources.html">Klystron</a>
+  <a href="magnetics.html">Applied Magnetism</a>
   <a href="antennas.html">Antennas</a><a href="radar.html">Radar</a>
   <a href="simulations.html">Simulations</a>
   <a href="he/wifi-mamad.html" lang="he">עברית</a>
@@ -54,17 +56,15 @@
   </figure>
 
   <h2>Apartment layout and materials</h2>
-  <div class="grid">
-    <figure>
-      <img src="assets/sim/wifi-apartment-floorplan-materials.png" width="1400" height="1003" decoding="async" loading="lazy" alt="Model floor plan colored by material: living room with the access point, kitchen, two bedrooms, corridor and a reinforced-concrete safe room with rebar, blast door and steel shutter.">
-      <figcaption>Floor plan by material. Inset: safe-room door, rebar and wall layers.</figcaption>
-    </figure>
-    <figure>
-      <img src="assets/sim/wifi-apartment-permittivity-map-comsol.png" width="1400" height="1138" decoding="async" loading="lazy" alt="The same apartment inside COMSOL, colored by relative permittivity: concrete walls in a light color and rebar as dots inside the safe-room walls.">
-      <figcaption>The same geometry in COMSOL, colored by relative permittivity. Metal parts are perfect
+  <figure>
+    <div class="wide"><img src="assets/sim/wifi-apartment-floorplan-materials.png" width="1400" height="1003" decoding="async" loading="lazy" alt="Model floor plan colored by material: living room with the access point, kitchen, two bedrooms, corridor and a reinforced-concrete safe room with rebar, blast door and steel shutter."></div>
+    <figcaption>Floor plan by material. Inset: safe-room door, rebar and wall layers.</figcaption>
+  </figure>
+  <figure style="max-width:560px;margin-inline:auto">
+    <img src="assets/sim/wifi-apartment-permittivity-map-comsol.png" width="1400" height="1138" decoding="async" loading="lazy" alt="The same apartment inside COMSOL, colored by relative permittivity: concrete walls in a light color and rebar as dots inside the safe-room walls.">
+    <figcaption>The same geometry in COMSOL, colored by relative permittivity. Metal parts are perfect
         conductors and appear blank.</figcaption>
-    </figure>
-  </div>
+  </figure>
   <p>The model is a horizontal cross-section of a 10 m × 8 m apartment. Exterior walls are 20 cm concrete with
     glass windows. The safe-room walls are 25 cm concrete holding 148 vertical 12 mm rebar bars in two layers at
     about 15 cm pitch. The blast door, the window shutter and the kitchen refrigerator are steel. Interior
@@ -93,7 +93,7 @@
 
   <h2>How the door affects Wi-Fi reception</h2>
   <figure>
-    <img src="assets/sim/wifi-apartment-field-db-door-closed-vs-open.jpg" width="1400" height="620" decoding="async" loading="lazy" alt="Field-level maps of the apartment for both door states. With the door closed the safe room is dark, 34 dB below the reference. With the door open a beam enters through the doorway and the safe room averages 14 dB below the reference.">
+    <div class="wide"><img src="assets/sim/wifi-apartment-field-db-door-closed-vs-open.jpg" width="1400" height="620" decoding="async" loading="lazy" alt="Field-level maps of the apartment for both door states. With the door closed the safe room is dark, 34 dB below the reference. With the door open a beam enters through the doorway and the safe room averages 14 dB below the reference."></div>
     <figcaption>Field level in dB relative to the mean |E|² on a 1 m circle around the access point, on the same
       color scale in both maps. The number in the safe room is the room average.</figcaption>
   </figure>

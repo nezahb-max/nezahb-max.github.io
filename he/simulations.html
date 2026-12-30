@@ -34,6 +34,7 @@
 <header><div class="wrap"><nav>
   <a class="home" href="index.html">ד״ר נצח בלל</a>
   <a href="accelerators.html">מאיצים</a>
+  <a href="radiation-sources.html">קליסטרון</a>
   <a href="magnetics.html">מגנטיות יישומית</a>
   <a href="antennas.html">אנטנות</a>
   <a href="radar.html">מכ״ם</a>
@@ -48,13 +49,6 @@
   <p class="lead">סימולציות של אנטנות, של התפשטות גלים בדירה עם ממ״ד ושל מכ״ם, רובן ב־<bdi lang="en">COMSOL Multiphysics</bdi>.
     אנטנת השופר עם העדשה מושווית גם ל־<bdi lang="en">CST Studio Suite</bdi> ולמדידות.</p>
 
-
-  <div class="example">
-    <strong>מתחילים לעבוד עם קומסול?</strong>
-    <p><a href="comsol-intro.html">קורס COMSOL בעברית למתחילים</a> מסביר את יסודות המידול והעבודה בתוכנה,
-      עם מדריך PDF, צילומי מסך, הדגמה של השדה המגנטי של לולאת זרם וחמישה מודלים פתורים להורדה.</p>
-    <p>להמשך התרגול: <a href="comsol-horn-antenna.html">מדריך מעשי בעברית לאנטנת שופר ב־COMSOL</a>, עם הוראות בנייה, צילומי מסך, חישוב עקום קרינה ומודל פתור.</p>
-  </div>
 
   <section id="wifi">
     <h2>Wi-Fi בדירה עם ממ״ד</h2>
@@ -99,7 +93,7 @@
       ב־2025. העדשה הופכת את חזית הגל המתבדרת של השופר לחזית מתכנסת ומרכזת את ההספק בכתם קטן מול האנטנה.</p>
     <ul>
       <li>רוחב הכתם במוקד (חצי הספק): <strong>כ־27 מ״מ</strong>, 0.9 אורך גל</li>
-      <li>המוקד במדידה ובסימולציה: כ־<strong>67 מ״מ</strong> מהמשטח הקדמי של העדשה, כ־100 מ״מ מעבר לפתח השופר</li>
+      <li>מרחק המוקד מפתח השופר: <strong><bdi dir="ltr">95 ± 5</bdi> מ״מ</strong> במדידה, 101.5 מ״מ במודל</li>
     </ul>
     <p><a href="antennas.html#lens-horn">התכנון, המדידות והפרסום ←</a></p>
   </section>
@@ -132,7 +126,7 @@
   <section id="radome">
     <h2>מכ״ם רכב ב־<bdi dir="ltr">77 GHz</bdi> מאחורי פגוש</h2>
     <figure>
-      <video data-lazy autoplay muted loop playsinline preload="none" poster="../assets/sim/radar-radome-77ghz-thickness-sweep-poster.jpg" width="800" height="400" aria-label="אנימציה: משמאל השדה של מערך מכ״ם ב־77 GHz העובר דרך לוח פגוש שעוביו משתנה, מימין עקומות ההספק המועבר והמוחזר כתלות בעובי הלוח."><source data-src="../assets/sim/radar-radome-77ghz-thickness-sweep.mp4" type="video/mp4"></video>
+      <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="../assets/sim/radar-radome-77ghz-thickness-sweep-poster.jpg" width="800" height="400" aria-label="אנימציה: משמאל השדה של מערך מכ״ם ב־77 GHz העובר דרך לוח פגוש שעוביו משתנה, מימין עקומות ההספק המועבר והמוחזר כתלות בעובי הלוח."><source data-src="../assets/sim/radar-radome-77ghz-thickness-sweep.mp4" type="video/mp4"></video></div>
       <figcaption>משמאל השדה של המערך דרך הלוח, מימין ההספק המועבר והמוחזר כתלות בעובי. סימולציית COMSOL.</figcaption>
     </figure>
     <div class="grid">
@@ -157,7 +151,7 @@
   <section id="micro-doppler">
     <h2>מיקרו־דופלר של רחפן ב־<bdi dir="ltr">94 GHz</bdi></h2>
     <figure>
-      <video data-lazy autoplay muted loop playsinline preload="none" poster="../assets/sim/radar-drone-micro-doppler-94ghz-poster.jpg" width="760" height="370" aria-label="אנימציה: משמאל מבט־על על ארבעת הרוטורים של רחפן, מימין ספקטרוגרמה של אות מכ״ם ב־94 GHz שבה כל חציית להב יוצרת הבזק אנכי."><source data-src="../assets/sim/radar-drone-micro-doppler-94ghz.mp4" type="video/mp4"></video>
+      <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="../assets/sim/radar-drone-micro-doppler-94ghz-poster.jpg" width="760" height="370" aria-label="אנימציה: משמאל מבט־על על ארבעת הרוטורים של רחפן, מימין ספקטרוגרמה של אות מכ״ם ב־94 GHz שבה כל חציית להב יוצרת הבזק אנכי."><source data-src="../assets/sim/radar-drone-micro-doppler-94ghz.mp4" type="video/mp4"></video></div>
       <figcaption>משמאל ארבעת הרוטורים, מואטים פי 240. מימין הספקטרוגרמה, שבה כל חציית להב יוצרת הבזק אנכי.</figcaption>
     </figure>
     <p>סימולציה של אות מכ״ם CW בתדר <bdi dir="ltr">94 GHz</bdi> המוחזר מרחפן בעל ארבעה רוטורים. כל להב מיוצג כשורה של מפזרים
@@ -189,9 +183,17 @@
       <p>האצת אלקטרון באונדולטור סלילי בעזרת גל טרה־הרץ, מודל COMSOL</p>
     </a>
     <a class="card" href="magnetics.html">
+      <figure style="margin:0 0 10px"><img src="../assets/sim/gallery-thumb-helical-magnet-field.jpg" width="600" height="400" decoding="async" loading="lazy" alt="השדה המגנטי הרוחבי המחושב בחתך אורך דרך שני סלילי NdFeB במגנוט הפוך. החצים מסמנים את כיוון המגנוט."></figure>
       <h3>מגנטיות יישומית</h3>
-      <p>מודלים מגנטוסטטיים ב‑COMSOL של אונדולטורים ממגנטים קבועים ומפות שדה מגנטי</p>
+      <p>שדה מחושב של אונדולטור ממגנטים קבועים, ואבות טיפוס שנמדדו</p>
     </a>
+  </div>
+
+  <div class="example">
+    <strong>מדריכי COMSOL בעברית</strong>
+    <p><a href="comsol-intro.html">קורס COMSOL בעברית למתחילים</a> מסביר את יסודות המידול והעבודה בתוכנה,
+      עם מדריך PDF, צילומי מסך, הדגמה של השדה המגנטי של לולאת זרם וחמישה מודלים פתורים להורדה.</p>
+    <p>להמשך התרגול: <a href="comsol-horn-antenna.html">מדריך מעשי בעברית לאנטנת שופר ב־COMSOL</a>, עם הוראות בנייה, צילומי מסך, חישוב עקום קרינה ומודל פתור.</p>
   </div>
 
   <p class="back"><a href="index.html">→ כל תחומי המחקר</a></p>

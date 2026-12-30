@@ -32,7 +32,9 @@
 <body>
 <header><div class="wrap"><nav>
   <a class="home" href="index.html">Dr. Nezah Balal</a>
-  <a href="accelerators.html">Accelerators</a><a href="magnetics.html">Applied Magnetism</a>
+  <a href="accelerators.html">Accelerators</a>
+  <a href="radiation-sources.html">Klystron</a>
+  <a href="magnetics.html">Applied Magnetism</a>
   <a href="antennas.html">Antennas</a><a href="radar.html">Radar</a>
   <a href="simulations.html">Simulations</a>
   <a href="he/radar.html" lang="he">עברית</a>
@@ -60,7 +62,8 @@
           machine-learning methods support classification of vehicles and other targets, and detection of
           quadcopters (<em>Sensors</em> 2026).</li>
         <li><strong>Remote metrology:</strong> velocity-independent vehicle-height estimation from the
-          ratio of two Doppler components, for bridge-collision prevention (<em>Sensors</em> 2026).</li>
+          ratio of two Doppler components, for bridge-collision prevention
+          (<a href="#height">measured results</a>).</li>
         <li><strong>Condition monitoring:</strong> multi-fault detection on wind turbines and rotating
           machinery from their micro-Doppler spectra.</li>
         <li><strong>Human sensing:</strong> remote sensing of human micro-motion, including
@@ -70,6 +73,25 @@
       </ul>
     </div>
   </div>
+
+  <h2 id="height">Measuring height with a 94 GHz radar</h2>
+  <p>The radar sees the roof and the wheels of an approaching vehicle at different angles, so the two echoes
+    have different Doppler shifts. The ratio of the shifts depends only on the geometry. When the radar height and
+    the distance to the vehicle are known, the vehicle height can be calculated from it, and the speed is not
+    needed. We tested this on a scaled model in the laboratory: two corner reflectors on a cart that moves along
+    a track. A camera tracked the cart and supplied the distance. The height was calculated at the moment when the ratio
+    measured by the radar matched the ratio calculated from the camera tracking. For six
+    heights from 20 to 46 cm the average absolute error was <strong>0.60 cm</strong>, and every relative error
+    was below 3.3%.</p>
+
+  <figure>
+    <img src="assets/photos/radar-height-setup-94ghz.jpg" width="1341" height="491" decoding="async" loading="lazy" alt="Photo of the laboratory setup: the radar on a stand on the left, a camera in the middle, and two corner reflectors on a cart at the right end of a track. Red lines mark the two lines of sight.">
+    <figcaption>The setup: 94 GHz radar (left), camera (center) and two corner reflectors that represent the roof and the wheels (right). From: <bdi><a href="https://doi.org/10.3390/s26061921">N. Steinmetz et al., Sensors 26, 1921 (2026)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></bdi>, cropped.</figcaption>
+  </figure>
+  <figure style="max-width:600px;margin-inline:auto">
+    <img src="assets/photos/radar-height-measured-vs-true.png" width="1281" height="780" decoding="async" loading="lazy" style="background:#fff" alt="Measured height against true height for six test cases between 20 and 46 cm. The points lie close to the dashed line of perfect agreement.">
+    <figcaption>Measured against true height, six test cases. Dashed line: perfect agreement. From: <bdi><a href="https://doi.org/10.3390/s26061921">N. Steinmetz et al., Sensors 26, 1921 (2026)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></bdi>, cropped.</figcaption>
+  </figure>
 
   <h2>Processing 94 GHz radar signals</h2>
   <p>Work spans the full chain: waveform and antenna choices, time–frequency (spectrogram) analysis,
@@ -84,14 +106,14 @@
     classification. I compute RCS from full-wave electromagnetic scattering and, for electrically
     large targets, physical-optics (PO) methods, in COMSOL and MATLAB.</p>
 
-  <figure>
+  <figure style="max-width:440px;margin-inline:auto">
     <img src="assets/rcs-scattering-comsol-poster.jpg" width="1000" height="1000" decoding="async" loading="lazy" alt="Electric field of a plane wave scattering from a blade section in a 2D COMSOL model.">
     <figcaption>Plane-wave scattering from a blade section in a 2D COMSOL model: the electric field around the
       profile.</figcaption>
   </figure>
 
   <figure>
-    <video data-lazy autoplay muted loop playsinline preload="none" poster="assets/rcs-vs-angle-94ghz-poster.jpg" width="1210" height="528" aria-label="Monostatic radar cross-section (RCS) versus rotation angle of a rotating blade at 94 GHz, computed with a physical-optics model."><source data-src="assets/rcs-vs-angle-94ghz.mp4" type="video/mp4"></video>
+    <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="assets/rcs-vs-angle-94ghz-poster.jpg" width="1210" height="528" aria-label="Monostatic radar cross-section (RCS) versus rotation angle of a rotating blade at 94 GHz, computed with a physical-optics model."><source data-src="assets/rcs-vs-angle-94ghz.mp4" type="video/mp4"></video></div>
     <figcaption>Monostatic RCS versus aspect angle for a rotating blade at 94 GHz (physical optics):
       the angular signature that underlies micro-Doppler classification of rotating targets.</figcaption>
   </figure>
@@ -105,14 +127,14 @@
     of blades times the rotation rate.</p>
 
   <figure>
-    <video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/radar-drone-micro-doppler-94ghz-poster.jpg" width="760" height="370" aria-label="Animated spectrogram of a simulated quadcopter at 94 GHz: blade flashes up to about ±45 kHz appear when rotor blades cross perpendicular to the radar line of sight."><source data-src="assets/sim/radar-drone-micro-doppler-94ghz.mp4" type="video/mp4"></video>
+    <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/radar-drone-micro-doppler-94ghz-poster.jpg" width="760" height="370" aria-label="Animated spectrogram of a simulated quadcopter at 94 GHz: blade flashes up to about ±45 kHz appear when rotor blades cross perpendicular to the radar line of sight."><source data-src="assets/sim/radar-drone-micro-doppler-94ghz.mp4" type="video/mp4"></video></div>
     <figcaption>Left: the four rotors seen from above, slowed 240 times; a blade turns orange when it
       crosses perpendicular to the line of sight. Right: 0.75 ms spectrogram. The flashes reach ±38 to
       ±45 kHz around the body line and repeat every 5.5 to 6.5 ms for each rotor.</figcaption>
   </figure>
 
   <figure>
-    <img src="assets/sim/radar-drone-micro-doppler-herm-lines.png" width="1400" height="710" decoding="async" loading="lazy" alt="Long-window spectrum of the simulated quadcopter: four interleaved combs of lines with spacings of 155, 164, 170 and 181 Hz, and the full-band spectrum bounded by the blade-tip Doppler.">
+    <div class="wide"><img src="assets/sim/radar-drone-micro-doppler-herm-lines.png" width="1400" height="710" decoding="async" loading="lazy" alt="Long-window spectrum of the simulated quadcopter: four interleaved combs of lines with spacings of 155, 164, 170 and 181 Hz, and the full-band spectrum bounded by the blade-tip Doppler."></div>
     <figcaption>HERM lines from a 0.5 s window of the same signal: four interleaved combs, one per
       rotor, spaced 155, 164, 170 and 181 Hz (two blades times the rotation rate).</figcaption>
   </figure>
@@ -129,7 +151,7 @@
     so the matched thicknesses are 1.16, 2.32 and 3.48 mm.</p>
 
   <figure>
-    <video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/radar-radome-77ghz-thickness-sweep-poster.jpg" width="800" height="400" aria-label="COMSOL animation at 77 GHz: an 8-element radar array radiates through a bumper panel whose thickness sweeps from 1 to 4 mm, next to a plot of transmitted and reflected power versus thickness."><source data-src="assets/sim/radar-radome-77ghz-thickness-sweep.mp4" type="video/mp4"></video>
+    <div class="wide"><video data-lazy autoplay muted loop playsinline preload="none" poster="assets/sim/radar-radome-77ghz-thickness-sweep-poster.jpg" width="800" height="400" aria-label="COMSOL animation at 77 GHz: an 8-element radar array radiates through a bumper panel whose thickness sweeps from 1 to 4 mm, next to a plot of transmitted and reflected power versus thickness."><source data-src="assets/sim/radar-radome-77ghz-thickness-sweep.mp4" type="video/mp4"></video></div>
     <figcaption>Left: the field of an 8-element array passing through the panel as its thickness sweeps
       from 1 to 4 mm. Right: transmitted and reflected power for a plane wave, COMSOL (points) and
       analytic (lines). At mismatched thicknesses up to 22% of the power reflects.</figcaption>
@@ -156,11 +178,6 @@
     Chalmers University of Technology diploma thesis (E. P. Emilsson, 2017). The agreement with the
     analytic slab verifies the numerical solution; the material data are a separate source of
     uncertainty.</p>
-
-  <div class="tags"><span class="tag">94 GHz / W-band</span><span class="tag">Micro-Doppler</span>
-    <span class="tag">Radar cross-section (RCS)</span><span class="tag">EM scattering · physical optics</span>
-    <span class="tag">Target classification</span><span class="tag">Drone detection</span>
-    <span class="tag">Remote sensing</span><span class="tag">COMSOL · MATLAB · ML</span></div>
 
   <h2 id="publications">Selected radar publications</h2>
   <ul class="publist">
@@ -195,7 +212,7 @@
       <li>Target classification and performance evaluation</li>
       <li>Radar cross-section and scattering simulation</li>
       <li>MATLAB algorithm development and experimental-data analysis</li>
-      <li>Feasibility studies and proof-of-concept tests</li>
+      <li>Laboratory measurements at 94 GHz with an optical reference</li>
     </ul>
   </section>
 

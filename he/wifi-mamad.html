@@ -34,6 +34,7 @@
 <header><div class="wrap"><nav>
   <a class="home" href="index.html">ד״ר נצח בלל</a>
   <a href="accelerators.html">מאיצים</a>
+  <a href="radiation-sources.html">קליסטרון</a>
   <a href="magnetics.html">מגנטיות יישומית</a>
   <a href="antennas.html">אנטנות</a>
   <a href="radar.html">מכ״ם</a>
@@ -56,17 +57,15 @@
   </figure>
 
   <h2>מבנה הדירה וחומרי הבנייה</h2>
-  <div class="grid">
-    <figure>
-      <img src="../assets/sim/wifi-apartment-floorplan-materials-he.png" width="1400" height="1003" decoding="async" loading="lazy" alt="תוכנית הדירה במודל, צבועה לפי חומר: סלון עם נקודת הגישה, מטבח, שני חדרי שינה, מסדרון וממ״ד מבטון מזוין עם מוטות זיון, דלת הדף ותריס פלדה.">
-      <figcaption>תוכנית הדירה לפי חומרים. בהגדלה: דלת הממ״ד, מוטות הזיון ושכבות הקיר.</figcaption>
-    </figure>
-    <figure>
-      <img src="../assets/sim/wifi-apartment-permittivity-map-comsol.png" width="1400" height="1138" decoding="async" loading="lazy" alt="אותה דירה בתוך COMSOL, צבועה לפי הפרמיטיביות היחסית: קירות הבטון בצבע בהיר ומוטות הזיון כנקודות בקירות הממ״ד.">
-      <figcaption>אותה גאומטריה ב‑COMSOL, צבועה לפי הפרמיטיביות היחסית. חלקי המתכת מוגדרים כמוליך
+  <figure>
+    <div class="wide"><img src="../assets/sim/wifi-apartment-floorplan-materials-he.png" width="1400" height="1003" decoding="async" loading="lazy" alt="תוכנית הדירה במודל, צבועה לפי חומר: סלון עם נקודת הגישה, מטבח, שני חדרי שינה, מסדרון וממ״ד מבטון מזוין עם מוטות זיון, דלת הדף ותריס פלדה."></div>
+    <figcaption>תוכנית הדירה לפי חומרים. בהגדלה: דלת הממ״ד, מוטות הזיון ושכבות הקיר.</figcaption>
+  </figure>
+  <figure style="max-width:560px;margin-inline:auto">
+    <img src="../assets/sim/wifi-apartment-permittivity-map-comsol.png" width="1400" height="1138" decoding="async" loading="lazy" alt="אותה דירה בתוך COMSOL, צבועה לפי הפרמיטיביות היחסית: קירות הבטון בצבע בהיר ומוטות הזיון כנקודות בקירות הממ״ד.">
+    <figcaption>אותה גאומטריה ב‑COMSOL, צבועה לפי הפרמיטיביות היחסית. חלקי המתכת מוגדרים כמוליך
         מושלם ומוצגים ריקים.</figcaption>
-    </figure>
-  </div>
+  </figure>
   <p>המודל הוא חתך אופקי של דירה בגודל <bdi dir="ltr">10 × 8</bdi> מ׳. קירות החוץ עשויים בטון בעובי 20 ס״מ, עם חלונות זכוכית.
     קירות הממ״ד עשויים בטון בעובי 25 ס״מ, ובתוכם 148 מוטות זיון אנכיים בקוטר 12 מ״מ, בשתי שכבות ובמרווח
     של כ־15 ס״מ. דלת ההדף, תריס החלון והמקרר במטבח עשויים פלדה. המחיצות הפנימיות בנויות משני לוחות גבס
@@ -93,7 +92,7 @@
 
   <h2>השפעת מצב הדלת על הקליטה</h2>
   <figure>
-    <img src="../assets/sim/wifi-apartment-field-db-door-closed-vs-open-he.jpg" width="1400" height="620" decoding="async" loading="lazy" alt="מפות עוצמת השדה בדירה בשני מצבי הדלת. כשהדלת סגורה הממ״ד כהה, 34 dB מתחת לרמת הייחוס. כשהדלת פתוחה אלומה נכנסת דרך הפתח והרמה בממ״ד היא 14 dB מתחת לייחוס.">
+    <div class="wide"><img src="../assets/sim/wifi-apartment-field-db-door-closed-vs-open-he.jpg" width="1400" height="620" decoding="async" loading="lazy" alt="מפות עוצמת השדה בדירה בשני מצבי הדלת. כשהדלת סגורה הממ״ד כהה, 34 dB מתחת לרמת הייחוס. כשהדלת פתוחה אלומה נכנסת דרך הפתח והרמה בממ״ד היא 14 dB מתחת לייחוס."></div>
     <figcaption>עוצמת השדה ב‑dB ביחס לממוצע של |E|² על מעגל ברדיוס 1 מ׳ סביב נקודת הגישה, באותו סולם
       צבעים בשתי המפות. המספר בממ״ד הוא הרמה הממוצעת בחדר.</figcaption>
   </figure>
